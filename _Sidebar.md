@@ -18,17 +18,13 @@
 	- [Tag Numbering for AMRs](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tag-Numbering-for-AMRS)
 	- [Route Command Examples](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Command-Examples)
  6. Adding Devices to Botway
-	- Robots
-		- Pullbuddy AGV
-		- Fred AGV
-		- LilBuddy AMR
-		- Custom Robot
-	- Pushbuttons
-	- Stacklights
-	- Scissor Lift LHF
-	- Foot Pedals
-	- Motion Sensor
-	- Custom Sensors
+	- [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
+	- [Pushbuttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Pushbuttons)
+	- [Stacklights](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Stacklights)
+	- [Scissor Lift LHF](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Scissor-Lift-LFH)
+	- [Foot Pedals](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Foot-Pedals)
+	- [Motion Sensor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Motion-Sensor)
+	- [Custom Sensors](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Custom-Sensors)
  7. Creating Triggers
 	- Conditional Triggers
 	- Trigger Keywords
