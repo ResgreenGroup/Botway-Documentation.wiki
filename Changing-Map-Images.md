@@ -6,5 +6,5 @@
 2. Add the image to the images folder in your Botway<Version Num> folder.
     - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\images\
     - ![MapSaveLocation](https://user-images.githubusercontent.com/73597118/158664136-ab1aaf38-c9d8-4618-8f5a-7665faa5dff7.PNG)
-3. Change the map image under File/Settings in Botway.
+3. Change the map image under File/Settings in Botway to match your new map file name. 
     - ![MapSettings](https://user-images.githubusercontent.com/73597118/158664556-7ac8a93e-7bfe-453c-9f75-a82fd335e2cc.PNG)
