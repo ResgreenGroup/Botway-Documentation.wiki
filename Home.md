@@ -8,7 +8,7 @@
 	- [Botway](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-Botway)
 	- [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-Mosquitto-Broker)
 	- [Mqtt Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-Mqtt-Explorer)
- 3. [Network Requirements]https://github.com/ResgreenGroup/Botway-Documentation/wiki/Network-Requirements)
+ 3. [Network Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Network-Requirements)
  4. [Initial Administrator Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Initial-Administrator-Setup)
 	- Setting Access Level Passwords
 	- Changing Map Images
