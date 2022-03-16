@@ -37,10 +37,10 @@
 	- [Exporting Data in CSV format](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Exporting-Data-in-CSV)
 	- [What does the data mean?](https://github.com/ResgreenGroup/Botway-Documentation/wiki/What-does-the-data-mean%3F)
  9. Troubleshooting
-	- MQTT Issues
-	- Network Issues
-	- Command Issues
-	- Trigger Issues
-	- Errata
- 10. F.A.Q.
- 11. Appendix
+	- [MQTT Issues](https://github.com/ResgreenGroup/Botway-Documentation/wiki/MQTT-Issues)
+	- [Network Issues](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Network-Issues)
+	- [Command Issues](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Command-Issues)
+	- [Trigger Issues](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Trigger-Issues)
+	- [Errata](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Errata)
+ 10. [F.A.Q.](https://github.com/ResgreenGroup/Botway-Documentation/wiki/FAQ)
+ 11. [Appendix](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Appendix)
