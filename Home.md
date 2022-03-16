@@ -2,7 +2,7 @@
  RGGI's Public Wiki for Botway Documents, Guides, Etc.
 
 ## Table of Contents
- 1. System Requirements
+ 1. [System Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/System-Requirements)
  2. Software Requirements
 	- OpenJDK
 	- Botway
