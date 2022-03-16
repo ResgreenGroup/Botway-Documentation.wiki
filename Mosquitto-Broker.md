@@ -14,5 +14,4 @@
     - Save this file
 4. Open services (windows only) to restart the mosquitto broker manually to get the updated configuration
 ![Screenshot of Services in Windows to confirm Mosquitto Broker is running](https://user-images.githubusercontent.com/73597118/158651367-8f8c71d8-3e98-4b2c-93f0-c4cd28656b73.png)
-![ServicesMosquitto](https://user-images.githubusercontent.com/73597118/158651367-8f8c71d8-3e98-4b2c-93f0-c4cd28656b73.png)
 
