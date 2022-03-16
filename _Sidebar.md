@@ -26,11 +26,11 @@
 	- [Motion Sensor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Motion-Sensor)
 	- [Custom Sensors](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Custom-Sensors)
  7. Creating Triggers
-	- Conditional Triggers
-	- Trigger Keywords
-	- Actions
-	- Stacking Actions
-	- Delayed Actions
+	- [Conditional Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Conditional-Triggers)
+	- [Trigger Keywords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Trigger-Keywords)
+	- [Actions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Actions)
+	- [Stacking Actions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Stacking-Actions)
+	- [Delayed Actions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Delayed-Actions)
  8. Collecting Metrics
 	- Creating Cycle Definitions
 	- Viewing Data in Botway
