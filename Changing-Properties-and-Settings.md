@@ -3,7 +3,7 @@
     - NOTE: If you manually edit the file, outside of Botway, please restart Botway to see your changes reflected.
     - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\botway.properties
     - Default file: 
-```
+    - ```
 <properties rev="1">
    <cheatCode>1</cheatCode>
    <monitor>true</monitor>
