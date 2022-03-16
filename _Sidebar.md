@@ -17,9 +17,9 @@
 	- [Tag Numbering for RFID AGVS](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tag-Numbering-for-RFID-AGVS)
 	- [Tag Numbering for AMRs](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tag-Numbering-for-AMRS)
 	- [Route Command Examples](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Command-Examples)
-		- [PullBuddy AGV](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Command-Examples#PullBuddyAGV)
+		- [PullBuddy AGV](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Command-Examples#PullbuddyAGV)
 		- [Fred AGV](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Command-Examples#FredAGV)
-		- [LilBuddy AMR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Command-Examples#LilBuddyAGV)
+		- [LilBuddy AMR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Command-Examples#LilBuddyAMR)
 		- [Custom Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Command-Examples#CustomRobot)
  6. Adding Devices to Botway
 	- Robots
