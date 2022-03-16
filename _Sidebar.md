@@ -1,9 +1,9 @@
 1. [System Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/System-Requirements)
  2. Software Requirements
-	- [OpenJDK](https://github.com/ResgreenGroup/Botway-Documentation/wiki/OpenJDK)
-	- [Botway](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway)
-	- [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mosquitto-Broker)
-	- [Mqtt Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mqtt-Explorer)
+	- [Java 8 Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Java-8-Installation)
+	- [Botway Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway)
+	- [Mosquitto Broker Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mosquitto-Broker)
+	- [Mqtt Explorer Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mqtt-Explorer)
  3. [Network Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Network-Requirements)
  4. Initial Administrator Setup
 	- [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Setting-Access-Level-Passwords)
