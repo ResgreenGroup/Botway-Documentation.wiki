@@ -2,7 +2,8 @@
 1. "botway.properties" is an XML file used to control the configuration of Botway. Some items are also controllable via the File/Settings menu in Botway. You can edit either way.
     - NOTE: If you manually edit the file, outside of Botway, please restart Botway to see your changes reflected.
     - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\botway.properties
-    - Default file:```
+    - Default file: 
+```
 <properties rev="1">
    <cheatCode>1</cheatCode>
    <monitor>true</monitor>
@@ -69,7 +70,7 @@
 	   </device>
    </deviceInfo>
 </properties>
-                   ```
+```
 
 
 ![324751](https://user-images.githubusercontent.com/73597118/158660490-20482ed3-a171-4d34-91c3-5084571937a4.png)
