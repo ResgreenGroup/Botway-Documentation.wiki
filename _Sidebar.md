@@ -1,12 +1,12 @@
 1. [System Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/System-Requirements)
  2. Software Requirements
-	- [OpenJDK](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-OpenJDK)
-	- [Botway](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-Botway)
-	- [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-Mosquitto-Broker)
-	- [Mqtt Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-Mqtt-Explorer)
+	- [OpenJDK](https://github.com/ResgreenGroup/Botway-Documentation/wiki/OpenJDK)
+	- [Botway](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway)
+	- [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mosquitto-Broker)
+	- [Mqtt Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mqtt-Explorer)
  3. [Network Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Network-Requirements)
  4. Initial Administrator Setup
-	- [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Initial-Administrator-Setup-Setting-Access-Level-Passwords)
+	- [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Setting-Access-Level-Passwords)
 	- Changing Map Images
 	- Changing Properties and Settings
 	- Confirming Network/Server Communication
