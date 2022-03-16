@@ -11,11 +11,11 @@
 	- [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
 	- [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Confirming-Network-Server-Communication)
  5. Route Setup and Best Practices
-	- Route Naming Conventions
-	- Route Planning
-	- Route Layout in XML
-	- Tag Numbering - For RFID AGVS
-	- Tag Numbering - For AMRs
+	- [Route Naming Conventions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Naming-Conventions)
+	- [Route Planning](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Planning)
+	- [Route Layout in XML](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Route-Layout-in-XML)
+	- [Tag Numbering for RFID AGVS](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tag-Numbering-for-RFID-AGVS)
+	- [Tag Numbering for AMRs](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tag-Numbering-for-AMRS)
 	- Route/Tag Command Examples
 		- Pullbuddy AGV
 		- Fred AGV
