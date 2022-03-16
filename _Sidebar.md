@@ -7,9 +7,9 @@
  3. [Network Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Network-Requirements)
  4. Initial Administrator Setup
 	- [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Setting-Access-Level-Passwords)
-	- Changing Map Images
-	- Changing Properties and Settings
-	- Confirming Network/Server Communication
+	- [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Map-Images)
+	- [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
+	- [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Confirming-Network-Server-Communication)
  5. Route Setup and Best Practices
 	- Route Naming Conventions
 	- Route Planning
