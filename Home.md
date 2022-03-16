@@ -6,7 +6,7 @@
  2. [Software Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements)
 	- [OpenJDK](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-OpenJDK)
 	- [Botway](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-Botway)
-	- Mosquitto Broker
+	- [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-Mosquitto-Broker)
 	- Mqtt Explorer
  3. Network Requirements
  4. Initial Administrator Setup
