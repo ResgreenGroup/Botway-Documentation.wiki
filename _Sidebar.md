@@ -32,10 +32,10 @@
 	- [Stacking Actions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Stacking-Actions)
 	- [Delayed Actions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Delayed-Actions)
  8. Collecting Metrics
-	- Creating Cycle Definitions
-	- Viewing Data in Botway
-	- Exporting Data in CSV format
-	- What does the data mean?
+	- [Creating Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Creating-Cycle-Definitions)
+	- [Viewing Data in Botway](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Viewing-Data-in-Botway)
+	- [Exporting Data in CSV format](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Exporting-Data-in-CSV)
+	- [What does the data mean?](https://github.com/ResgreenGroup/Botway-Documentation/wiki/What-does-the-data-mean?)
  9. Troubleshooting
 	- MQTT Issues
 	- Network Issues
