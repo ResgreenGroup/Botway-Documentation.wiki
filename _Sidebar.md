@@ -35,7 +35,7 @@
 	- [Creating Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Creating-Cycle-Definitions)
 	- [Viewing Data in Botway](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Viewing-Data-in-Botway)
 	- [Exporting Data in CSV format](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Exporting-Data-in-CSV)
-	- [What does the data mean?](https://github.com/ResgreenGroup/Botway-Documentation/wiki/What-does-the-data-mean?)
+	- [What does the data mean?](https://github.com/ResgreenGroup/Botway-Documentation/wiki/What-does-the-data-mean%3F)
  9. Troubleshooting
 	- MQTT Issues
 	- Network Issues
