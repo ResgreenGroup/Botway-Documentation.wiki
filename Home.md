@@ -3,8 +3,8 @@
 
 ## Table of Contents
  1. [System Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/System-Requirements)
- 2. Software Requirements
-	- OpenJDK
+ 2. [Software Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements)
+	- [OpenJDK](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Software-Requirements-OpenJDK)
 	- Botway
 	- Mosquitto Broker
 	- Mqtt Explorer
