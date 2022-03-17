@@ -1,7 +1,7 @@
 ## Summary
 Botway has a variety of menus. Listed below are links to pages for each menu available as well as a basic description of the elements of each menu.
 
-### [Toolbar](#)
+### [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar)
 This is ALWAYS located at the very top of Botway. and contains the following:
 - Files
 - Help
