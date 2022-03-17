@@ -17,9 +17,17 @@ The Dashboard Tab is a main window in Botway. Either the Dashboard or the Monito
 - Status Log
 - Error Log
 
+Image:
+
+![BW Dashboard](https://user-images.githubusercontent.com/90460540/158869866-c1f5c134-9415-4ec1-9c8c-58faaea38810.PNG)
+
 ### [Monitor]()
 - Robot and Device Info
 - Message Board
+
+Image: 
+
+![BW Monitor](https://user-images.githubusercontent.com/90460540/158870064-b1e933c3-da21-490d-a49e-cdd29ab996af.PNG)
 
 ### [Login]()
 - Access Levels
