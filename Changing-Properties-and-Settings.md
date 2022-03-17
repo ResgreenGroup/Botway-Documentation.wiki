@@ -1,4 +1,23 @@
-# Changing the "botway.properties" File
+## Changing Settings
+Botway has a graphical settings menu that can safely edit many of the properties stored in "botway.properties". If you prefer to change the file manually skip this section. However we recommend using the settings menu.
+#### 1. Make sure you are logged in as Admin. The Login menu is located under File/Login.
+![BotwayLoginAdminSuccess](https://user-images.githubusercontent.com/90460540/158839544-976f8cbf-f72b-4867-9329-48d4f241f1fe.PNG)
+#### 2. Click Settings under File/Settings
+![BotwaySettingsDefault](https://user-images.githubusercontent.com/90460540/158839791-8fa42a44-198f-4ecb-9c85-6be093c2b0c4.PNG)
+#### 3. Change the Settings
+Below is an explanation for each of the settings you can control from the settings menu.
+* Logo Image
+    * You can change the Logo that is displayed in the upper section of Botway.
+    * ![LogoSetting](https://user-images.githubusercontent.com/90460540/158840598-0c7bfa63-c18e-420b-a584-0b515ae78a85.PNG)
+* Map Image
+    * You can change the Map image that is displayed behind your Tags on the Dashboard Tab.
+    * Instructions here: [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Map-Images)
+* Colors
+    * You can change the Color of the text for Vehicles(robots) and Tags
+* Job Queue
+
+
+## Changing the "botway.properties" File
 1. "botway.properties" is an XML file used to control the configuration of Botway. Some items are also controllable via the File/Settings menu in Botway. You can edit either way.
     - NOTE: If you manually edit the file, outside of Botway, please restart Botway to see your changes reflected.
     - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\botway.properties
