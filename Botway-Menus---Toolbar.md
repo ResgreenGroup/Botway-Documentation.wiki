@@ -7,6 +7,16 @@ Image:
 ***
 
 ### [Files](#)
+Files contains access to the [Login Menu]()/Logout Button and the [Settings Menu]()
+
+Image: While Logged In
+
+![BQ Files Logout](https://user-images.githubusercontent.com/90460540/158873843-5ac8febb-280f-4cf9-828a-98a95c70c5c4.PNG)
+
+Image: While Logged Out
+
+![BW Files Login](https://user-images.githubusercontent.com/90460540/158873899-4913b43f-326c-4535-a059-ccab5284abe4.PNG)
+***
 
 ### [Help](#)
 
