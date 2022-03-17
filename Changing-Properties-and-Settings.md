@@ -8,7 +8,6 @@ Botway has a graphical settings menu that can safely edit many of the properties
 Below is an explanation for each of the settings you can control from the settings menu.
 * Logo Image
     * You can change the Logo that is displayed in the upper section of Botway.
-    * ![LogoSetting](https://user-images.githubusercontent.com/90460540/158840598-0c7bfa63-c18e-420b-a584-0b515ae78a85.PNG)
 * Map Image
     * You can change the Map image that is displayed behind your Tags on the Dashboard Tab.
     * Instructions here: [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Map-Images)
