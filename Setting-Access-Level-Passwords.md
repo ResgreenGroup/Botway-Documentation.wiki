@@ -17,8 +17,11 @@ Access Levels are used in Botway to limit the access to settings or features to 
 ## First Time Login
 In order to change the default password or edit tags, triggers, etc you need to login. The login menu is located under File/Login. The default Admin password is **RGGI!!**
 
-1. ![BotwayLoginSmall](https://user-images.githubusercontent.com/90460540/158836515-4db6150e-c579-4157-95d6-e674094f7430.PNG)
-2. ![BotwayLoginDefault](https://user-images.githubusercontent.com/90460540/158836558-0d6c2cc7-33ee-4e15-8247-728018988301.PNG)
-3. ![BotwayLoginAdminSuccess](https://user-images.githubusercontent.com/90460540/158836604-cc327d26-4696-44e1-b5d1-00706fc20274.PNG)
+### 1. Select Login
+![BotwayLoginSmall](https://user-images.githubusercontent.com/90460540/158836515-4db6150e-c579-4157-95d6-e674094f7430.PNG)
+### 2. Enter the access level password for Admin
+![BotwayLoginDefault](https://user-images.githubusercontent.com/90460540/158836558-0d6c2cc7-33ee-4e15-8247-728018988301.PNG)
+### 3. Check that Settings and Edit menu are now unlocked and accessible
+![BotwayLoginAdminSuccess](https://user-images.githubusercontent.com/90460540/158836604-cc327d26-4696-44e1-b5d1-00706fc20274.PNG)
 
 ![324751](https://user-images.githubusercontent.com/73597118/158660490-20482ed3-a171-4d34-91c3-5084571937a4.png)
