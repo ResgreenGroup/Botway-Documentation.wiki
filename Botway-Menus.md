@@ -1,16 +1,17 @@
 ## Summary
 Botway has a variety of menus. Listed below are links to pages for each menu available as well as a basic description of the elements of each menu.
 
-### [Tool Bar]()
+### [Toolbar](#)
 This is ALWAYS located at the very top of Botway. and contains the following:
 - Files
 - Help
+- Main Window Tab Bar
 
 Image: 
 
 ![BWToolbar](https://user-images.githubusercontent.com/90460540/158868811-ef5cb7e3-0105-4cde-aeaf-2ef7e010d7b6.PNG)
 
-### [Dashboard]()
+### [Dashboard](#)
 The Dashboard Tab is a main window in Botway. Either the Dashboard or the Monitor tabs are the main portion of the display. The Dashboard Tab contains the following: 
 - Status Bar
 - Robot Tiles
@@ -22,7 +23,8 @@ Image:
 
 ![BW Dashboard](https://user-images.githubusercontent.com/90460540/158869866-c1f5c134-9415-4ec1-9c8c-58faaea38810.PNG)
 
-### [Monitor]()
+### [Monitor](#)
+The Monitor Tab serves as a useful debugging tool and shows all currently connected devices and robots. It contains the following:
 - Robot and Device Info
 - Message Board
 
@@ -30,10 +32,14 @@ Image:
 
 ![BW Monitor](https://user-images.githubusercontent.com/90460540/158870064-b1e933c3-da21-490d-a49e-cdd29ab996af.PNG)
 
-### [Login]()
-- Access Levels
+### [Login](#)
+The Login menu is accessed under Files in the [Toolbar](#). You can login by selecting an Access level and then typing in that access levels password. The Login menu will change to Logout when you are logged in. If you are not logged in as either Admin or Operator you will be a Monitor only.
 
-### [Settings]()
+Image: 
+
+![BW Login](https://user-images.githubusercontent.com/90460540/158871376-d71a1e58-5b62-430d-ac6d-17c2f4fe1870.PNG)
+
+### [Settings](#)
 - Logo Image
 - Map Settings
 - Job Queue Settings
