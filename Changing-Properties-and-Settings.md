@@ -25,6 +25,7 @@ Below is an explanation for each of the settings you can control from the settin
 * Login
     * You can change the passwords for each access level under the Login section. You must type the new password and confirm it.
     * The OK button will be greyed out if the new password and confirmation do NOT match.
+    * More Information: [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Setting-Access-Level-Passwords)
 
 
 ## Changing the "botway.properties" File
