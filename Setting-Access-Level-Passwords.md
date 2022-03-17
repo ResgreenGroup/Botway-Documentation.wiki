@@ -6,13 +6,13 @@ Access Levels are used in Botway to limit the access to settings or features to 
 | Dashboard Tab | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: |
 | Monitor Tab | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: |
 | Logs  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
-| Send Go, Stop, Route | :heavy_check_mark: | :heavy_check_mark: | :white_check_mark: |
-| Take Robot Offline | :heavy_check_mark: | :heavy_check_mark: | :white_check_mark: |
-| Tag Layout | :heavy_check_mark: | ❌ | :white_check_mark: |
-| Edit Buttons | :heavy_check_mark: | ❌ | :white_check_mark: |
-| Edit Trigger | :heavy_check_mark: | ❌ | :white_check_mark: |
-| Edit Cycle Defs. | :heavy_check_mark: | ❌ | :white_check_mark: |
-| Settings Menu | :heavy_check_mark: | ❌ | :white_check_mark: |
+| Send Go, Stop, Route | :heavy_check_mark: | :heavy_check_mark: | ❌ |
+| Take Robot Offline | :heavy_check_mark: | :heavy_check_mark: | ❌ |
+| Tag Layout | :heavy_check_mark: | ❌ | ❌ |
+| Edit Buttons | :heavy_check_mark: | ❌ | ❌ |
+| Edit Trigger | :heavy_check_mark: | ❌ | ❌ |
+| Edit Cycle Defs. | :heavy_check_mark: | ❌ | ❌ |
+| Settings Menu | :heavy_check_mark: | ❌ | ❌ |
 
 RGGI!!
 ![BotwayLoginMenu](https://user-images.githubusercontent.com/90460540/158833157-c59ec721-4f96-467b-868f-bf0dd8a9bdfa.PNG)
