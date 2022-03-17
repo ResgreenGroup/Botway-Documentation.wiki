@@ -2,7 +2,7 @@
 1. Access the "botway.properties" file in your Botway folder
     - More Information Here: [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
     - Confirm or edit the IP address and Port listed under the <mqtt> tag
-    - NOTE: If your Broker and Botway are located on the same computer the default address of 127.0.0.1 (localhost) will work. Otherwise you must change the <host> tag to your Broker computer's IP address.
+    - NOTE: If your Broker and Botway are located on the same computer the default address of 127.0.0.1 (localhost) will work. Otherwise you must change the "<host>" tag to your Broker computer's IP address.
     - ```
       <mqtt>
         <host>127.0.0.1</host>
