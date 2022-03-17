@@ -6,7 +6,7 @@ Botway has a variety of menus. Listed below are links to pages for each menu ava
 This is ALWAYS located at the very top of Botway. and contains the following:
 - Files
 - Help
-- Main Window Tab Bar
+- Display Tab Bar
 
 Image: 
 
