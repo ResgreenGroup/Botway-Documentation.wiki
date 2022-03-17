@@ -1,1 +1,14 @@
+## Setting a MQTT Broker address for Botway
+1. Access the "botway.properties" file in your Botway folder
+    - More Information Here: [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
+    - Confirm or edit the IP address and Port listed under the <mqtt> tag
+    - ```
+      <mqtt>
+        <host>127.0.0.1</host>
+        <port>1883</port>
+        <user/>
+        <pass/>
+      </mqtt>
+      ```
+
 ![324751](https://user-images.githubusercontent.com/73597118/158660490-20482ed3-a171-4d34-91c3-5084571937a4.png)
