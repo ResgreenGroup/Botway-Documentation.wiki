@@ -43,6 +43,7 @@ Using the same example Route 1A let's break it down further with 1 Tag.
 ```
 * Route id represents the Route name. Routes can be Alphanumeric strings that are unique.
 * Tag id represents the Tag name. Tag names match the name of the Tags scanned by an AGV or by the waypoint names for an AMR. 
-* Cmd is used to store the command you want to send to the robot when that Route and Tag combination are sent to Botway by that type of robots [Tag Read](#).
+* Cmd is used to store the commands you want to send to a robot when that Route and Tag combination are sent to Botway via the robots [TagRead](#) topic.
+* The Pullbuddy tag is used to set the specific elements of the command that will be sent to any pullbuddy that scans RIFD Tag A2 while on Route 1A
 
 ![324751](https://user-images.githubusercontent.com/73597118/158660490-20482ed3-a171-4d34-91c3-5084571937a4.png)
