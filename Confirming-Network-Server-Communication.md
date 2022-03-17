@@ -13,5 +13,7 @@
       ```
 2. Save the file and restart Botway.
 3. Look for the connection confirmation in the Monitor Tab
+![BotwayMqttConnect Success](https://user-images.githubusercontent.com/90460540/158850322-6cd73182-8c2a-4485-baff-ee73c82baeaa.PNG)
+
 
 ![324751](https://user-images.githubusercontent.com/73597118/158660490-20482ed3-a171-4d34-91c3-5084571937a4.png)
