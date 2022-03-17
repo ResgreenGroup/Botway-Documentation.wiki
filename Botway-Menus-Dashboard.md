@@ -31,6 +31,10 @@ The Status Bar resides at the top of the [Dashboard](https://github.com/Resgreen
     * Charge Time Total
     * Travel Time Total
     * Stopped Time Total
+
+Image: 
+
+![BW Status Bar](https://user-images.githubusercontent.com/90460540/158882094-b96cedd4-3a5b-4625-b76b-737e6c847fcb.PNG)
 ***
 
 ### <a name="RobotTiles">Robot Tiles</a>
