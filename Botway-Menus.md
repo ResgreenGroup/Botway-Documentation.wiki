@@ -4,9 +4,9 @@ Botway has a variety of menus. Listed below are links to pages for each menu ava
 
 ### [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
 This is ALWAYS located at the very top of Botway. and contains the following:
-- Files
-- Help
-- Display Tab Bar
+- [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files)
+- [Help](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Help)
+- [Display Tab Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#DisplayTabBar)
 
 Image: 
 
