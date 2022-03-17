@@ -7,7 +7,7 @@ Image:
 ![BWToolbar](https://user-images.githubusercontent.com/90460540/158873325-5bdc9288-b289-4a29-b6b7-6ccf33bea6b4.PNG)
 ***
 
-### [Files](#)
+### [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar---Files)
 Files contains access to the [Login Menu]()/Logout Button and the [Settings Menu]()
 
 Image: While Logged In
@@ -19,7 +19,7 @@ Image: While Logged Out
 ![BW Files Login](https://user-images.githubusercontent.com/90460540/158873899-4913b43f-326c-4535-a059-ccab5284abe4.PNG)
 ***
 
-### [Help](#)
+### [Help](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar---Help)
 Help contains access to the About Page and a link to the Wiki!
 
 Image:
@@ -27,7 +27,7 @@ Image:
 ![BW Help](https://user-images.githubusercontent.com/90460540/158874256-d37e2142-4709-4472-bc1f-39efd5233398.PNG)
 ***
 
-### [Display Tab Bar](#)
+### [Display Tab Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar---Display-Tab-Bar)
 The Display Tab Bar controls which display is currently active. Displays take up the rest of the Botway window except for the [Toolbar](#). There are currently 2 Display Tabs. The [Monitor](#) and [Dashboard](#) tabs are selectable and when clicked will change the window layout.
 
 Image: Monitor Selected
