@@ -44,6 +44,7 @@ The Settings menu is accessed under Files in the [Toolbar](#). You can only acce
 - Logo Image
 - Map Settings
 - Job Queue Settings
+- Monitor Settings
 - Log Settings
 - Login Settings
 
