@@ -15,6 +15,16 @@ Below is an explanation for each of the settings you can control from the settin
 * Colors
     * You can change the Color of the text for Vehicles(robots) and Tags
 * Job Queue
+    * Completed Rows represents the number of Completed Jobs to be displayed at the top of the job queue.
+    * Colors can be set for the various Job statuses Queued, Active, Staged or Completed.
+* Monitor
+    * The Monitor Tab can be enabled or disabled by the Show Monitor setting.
+    * Lines controls the maximum number of lines to keep in the monitor window before throwing away the oldest messages (does NOT affect logs)
+* Logs
+    * Status Log Lines and Error Log Lines controls how many lines are visible in the log windows. The actual Log files do NOT truncate.
+* Login
+    * You can change the passwords for each access level under the Login section. You must type the new password and confirm it.
+    * The OK button will be greyed out if the new password and confirmation do NOT match.
 
 
 ## Changing the "botway.properties" File
