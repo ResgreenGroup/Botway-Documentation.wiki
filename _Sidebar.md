@@ -1,4 +1,4 @@
-*Quick Links:
+* Quick Links:
     * [Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
         * [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
         * [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
