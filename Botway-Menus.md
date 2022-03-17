@@ -6,7 +6,7 @@ This is ALWAYS located at the very top of Botway. and contains the following:
 - Files
 - Help
 - Image: 
-![BWToolbar](https://user-images.githubusercontent.com/90460540/158868572-8a59febe-f285-44c5-8fbe-681d4b509cb6.PNG)
+![BWToolbar](https://user-images.githubusercontent.com/90460540/158868811-ef5cb7e3-0105-4cde-aeaf-2ef7e010d7b6.PNG)
 
 ### [Dashboard]()
 - Status Bar
