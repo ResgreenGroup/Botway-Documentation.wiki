@@ -8,7 +8,7 @@ Image:
 ***
 
 ### [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar---Files)
-Files contains access to the [Login Menu]()/Logout Button and the [Settings Menu]()
+Files contains access to the [Login Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Login)/Logout Button and the [Settings Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Settings)
 
 Image: While Logged In
 
