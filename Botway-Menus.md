@@ -1,18 +1,23 @@
 ## Summary
 Botway has a variety of menus. Listed below are links to pages for each menu available as well as a basic description of the elements of each menu.
 
-### Tool Bar
+### [Tool Bar]()
 - Files
 - Help
-### Dashboard
-- Upper Bar
+### [Dashboard]()
+- Status Bar
 - Map View
 - Status Log
 - Error Log
-### Monitor
+### [Monitor]()
 - Robot and Device Info
 - Message Board
-### Login
+### [Login]()
 - Access Levels
-### Settings
--
+### [Settings]()
+- Logo Image
+- Map Settings
+- Job Queue Settings
+- Log Settings
+- Login Settings
+
