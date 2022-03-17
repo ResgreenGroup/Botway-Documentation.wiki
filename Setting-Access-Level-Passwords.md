@@ -3,16 +3,16 @@ Access Levels are used in Botway to limit the access to settings or features to 
 
 | Privilege | Admin  | Operator | Monitor |
 | ------------- | ------------- | ------------- | ------------- |
-| Dashboard Tab | Content Cell | Content Cell  | Content Cell |
-| Monitor Tab | Content Cell | Content Cell  | Content Cell |
-| Logs  | Content Cell  | Content Cell | Content Cell |
-| Tag Layout | Content Cell | Content Cell | Content Cell |
-| Edit Buttons | Content Cell | Content Cell | Content Cell |
-| Edit Trigger | Content Cell | Content Cell | Content Cell |
-| Edit Cycle Defs. | Content Cell | Content Cell | Content Cell |
-| Send Go, Stop, Route | Content Cell | Content Cell | Content Cell |
-| Take Robot Offline | Content Cell | Content Cell | Content Cell |
-| Settings Menu | Content Cell | Content Cell | Content Cell |
+| Dashboard Tab | - [x] | - [x]  | - [x] |
+| Monitor Tab | - [x] | - [x]  | - [x] |
+| Logs  | - [x]  | - [x] | - [x] |
+| Tag Layout | - [x] | - [ ] | - [ ] |
+| Edit Buttons | - [x] | - [ ] | - [ ] |
+| Edit Trigger | - [x] | - [ ] | - [ ] |
+| Edit Cycle Defs. | - [x] | - [ ] | - [ ] |
+| Send Go, Stop, Route | - [x] | - [x] | - [ ] |
+| Take Robot Offline | - [x] | - [x] | - [ ] |
+| Settings Menu | - [x] | - [ ] | - [ ] |
 
 RGGI!!
 ![BotwayLoginMenu](https://user-images.githubusercontent.com/90460540/158833157-c59ec721-4f96-467b-868f-bf0dd8a9bdfa.PNG)
