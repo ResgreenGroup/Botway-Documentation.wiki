@@ -1,5 +1,5 @@
 ## Summary
-Botway's [Toolbar](#) is located at the very TOP of the screen at all times. The [Toolbar](#) lets you select from [Files](#) and [Help](#). The [Toolbar](#) also contains the [Display Tab Bar](#) where you can control which [Display Tab](#) is currently active.
+Botway's [Toolbar](#) is located at the very TOP of the screen at all times. The [Toolbar](#) lets you select from [Files](#) and [Help](#). The [Toolbar](#) also contains the [Display Tab Bar](#) where you can control which Display Tab is currently active.
 
 Image:
 
