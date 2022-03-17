@@ -40,10 +40,16 @@ Image:
 ![BW Login](https://user-images.githubusercontent.com/90460540/158871376-d71a1e58-5b62-430d-ac6d-17c2f4fe1870.PNG)
 
 ### [Settings](#)
+The Settings menu is accessed under Files in the [Toolbar](#). You can only access Settings while logged in as Admin. The Settings menu lets you edit the following:
 - Logo Image
 - Map Settings
 - Job Queue Settings
 - Log Settings
 - Login Settings
+
+Image:
+
+![BotwaySettingsDefault](https://user-images.githubusercontent.com/90460540/158871829-9fcdacaa-70bc-4646-bfab-77773246ca12.PNG)
+
 
 
