@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar)
 ## Summary
-Botway's [Toolbar](#) is located at the very TOP of the screen at all times. The [Toolbar](#) lets you select from [Files](#) and [Help](#). The [Toolbar](#) also contains the [Display Tab Bar](#) where you can control which Display Tab is currently active.
+Botway's [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar) is located at the very TOP of the screen at all times. The [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar) lets you select from [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar---Files) and [Help](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar---Help). The [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar) also contains the [Display Tab Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar---Display-Tab-Bar) where you can control which Display Tab is currently active.
 
 Image:
 
@@ -28,7 +28,7 @@ Image:
 ***
 
 ### [Display Tab Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar---Display-Tab-Bar)
-The Display Tab Bar controls which display is currently active. Displays take up the rest of the Botway window except for the [Toolbar](#). There are currently 2 Display Tabs. The [Monitor](#) and [Dashboard](#) tabs are selectable and when clicked will change the window layout.
+The Display Tab Bar controls which display is currently active. Displays take up the rest of the Botway window except for the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar). There are currently 2 Display Tabs. The [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Monitor) and [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Dashboard) tabs are selectable and when clicked will change the window layout.
 
 Image: Monitor Selected
 
