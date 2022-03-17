@@ -13,6 +13,7 @@ Image:
 ### [Dashboard]()
 The Dashboard Tab is a main window in Botway. Either the Dashboard or the Monitor tabs are the main portion of the display. The Dashboard Tab contains the following: 
 - Status Bar
+- Robot Tiles
 - Map View
 - Status Log
 - Error Log
