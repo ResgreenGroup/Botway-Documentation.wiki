@@ -56,11 +56,11 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
 * Map Display Toolbar
 * Map Display Area
 
-Image: Map Display Area (No Active Vehicles)
+Image: Map Display (No Active Vehicles)
 
 ![BW Map View Empty](https://user-images.githubusercontent.com/90460540/159028976-709ae1b3-6738-4614-82ff-70b8bf4530f3.PNG)
 
-Image: Map Display Area (Several Vehicles)
+Image: Map Display (Several Vehicles)
 
 ![BW Map View Full](https://user-images.githubusercontent.com/90460540/159029459-4c03c99c-b88e-4640-bdfd-7b2a834eb904.PNG)
 ***
