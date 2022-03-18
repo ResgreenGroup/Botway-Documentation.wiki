@@ -102,11 +102,17 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
 
             ![BW Edit Buttons](https://user-images.githubusercontent.com/90460540/159042325-34c96ca2-d90f-47e4-8180-e1b7f34a4e4e.PNG)
             * Edit Buttons
-                * The Cancel button removes any changes you made while in Edit Mode. This is normally "Greyed-Out" unless you are currently in Edit Mode.
+                * Edit [Buttons](#) opens the [Button Configuration Menu](#).
+                * More information about the [Button Configuration Menu](#) is available on it's specific page.
+                * This is normally "Greyed-Out" unless you are currently in Edit Mode.
             * Edit Triggers
-                * The Cancel button removes any changes you made while in Edit Mode. This is normally "Greyed-Out" unless you are currently in Edit Mode.
+                * Edit [Triggers](#) opens the [Trigger Configuration Menu](#).
+                * More information about the [Trigger Configuration Menu](#) is available on it's specific page.
+                * This is normally "Greyed-Out" unless you are currently in Edit Mode.
             * Edit Cycle Definitions
-                * The Cancel button removes any changes you made while in Edit Mode. This is normally "Greyed-Out" unless you are currently in Edit Mode.
+                * Edit [Cycle Definitions](#) opens the [Cycle Configuration Menu](#).
+                * More information about the [Cycle Configuration Menu](#) is available on it's specific page.
+                * This is normally "Greyed-Out" unless you are currently in Edit Mode.
 * Map Display Area
     * Map
     * Tags
