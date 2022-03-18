@@ -7,20 +7,20 @@ Image:
 ![BW Status Bar](https://user-images.githubusercontent.com/90460540/158882094-b96cedd4-3a5b-4625-b76b-737e6c847fcb.PNG)
 ***
 
-## Command Buttons
+## <a name="CommandButtons">Command Buttons</a>
 * Go
 * Stop
 * Set Route
 * Take Offline
 
-## Robot Info
+## <a name="RobotInfo">Robot Info</a>
 * Robot ID Number
 * Communication Method
 * First Communication
 * Last Communication
 * Battery Minimum
 
-## Cycle Info
+## <a name="CycleInfo">Cycle Info</a>
 * Cycles Completed
 * Cycle Total Time
 * Cycle Time Minimum
