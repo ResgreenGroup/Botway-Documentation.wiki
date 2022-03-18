@@ -1,12 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)->[Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
-## Summary
-The [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display) contains the Map, Status Logs, Error Logs, Job Queue, Traffic Status and more. Most users will use the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) for everything they need to do in Botway. When [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) is selected from the [Display Tab Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus---Toolbar#DisplayTabBar) the layout of the main window in Botway will change to [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) mode.
-
-Image:
-
-![BW Dashboard](https://user-images.githubusercontent.com/90460540/158880675-5dc67d2d-1de9-4695-8a10-4f71191de467.PNG)
-
-***
+### <a name="MapDisplay" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display">Map Display</a>
+The [Map Display](#) shows the current map, all undocked [Tags](#) and allows access to most of the windows an operator will ever need. The [Map Display](#) is broken up into the follow areas of interest:
 * Map Display Toolbar
     * The Map Display Toolbar contains controls for creating, editing and deleting [Tags](#). It also contains access to the edit menus for [Buttons](#), [Triggers](#) and [Cycle Definitions](#). Items on the toolbar are restricted to Admins only. In order to enable editing you must click the [Edit Button](). When you enter edit mode the toolbar will change as shown below:
     * Image: Edit Mode NOT active
