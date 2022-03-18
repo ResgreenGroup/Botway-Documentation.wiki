@@ -90,13 +90,23 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
             ![BW Add Tag](https://user-images.githubusercontent.com/90460540/159040751-c15f7d8d-35a6-48ae-b418-ebbfbae281b0.PNG)
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Remove Tags
-            * The Cancel button removes any changes you made while in Edit Mode. This is normally "Greyed-Out" unless you are currently in Edit Mode.
-        * Edit Buttons
-            * The Cancel button removes any changes you made while in Edit Mode. This is normally "Greyed-Out" unless you are currently in Edit Mode.
-        * Edit Triggers
-            * The Cancel button removes any changes you made while in Edit Mode. This is normally "Greyed-Out" unless you are currently in Edit Mode.
-        * Edit Cycle Definitions
-            * The Cancel button removes any changes you made while in Edit Mode. This is normally "Greyed-Out" unless you are currently in Edit Mode.
+            * The Remove Tags button opens a dialog box to enter [Tag](#) numbers to remove. 
+            * [Tags](#) can be removed individually, comma separated or using multiple lines. Example Below:
+            * Image: Removing Tags Example
+
+            ![BW Remove Tags](https://user-images.githubusercontent.com/90460540/159041841-0a4ea3ae-e5db-4948-8700-ad94412b9484.PNG)
+            * This is normally "Greyed-Out" unless you are currently in Edit Mode.
+        * Special Menus
+            * There are 3 buttons at the far right of the [Map Display Toolbar](#). Each one opens a configuration menu that is too detailed to show here. For more information visit the individual pages for each one shown below:
+            * Image: Special Menu Buttons
+
+            ![BW Edit Buttons](https://user-images.githubusercontent.com/90460540/159042325-34c96ca2-d90f-47e4-8180-e1b7f34a4e4e.PNG)
+            * Edit Buttons
+                * The Cancel button removes any changes you made while in Edit Mode. This is normally "Greyed-Out" unless you are currently in Edit Mode.
+            * Edit Triggers
+                * The Cancel button removes any changes you made while in Edit Mode. This is normally "Greyed-Out" unless you are currently in Edit Mode.
+            * Edit Cycle Definitions
+                * The Cancel button removes any changes you made while in Edit Mode. This is normally "Greyed-Out" unless you are currently in Edit Mode.
 * Map Display Area
     * Map
     * Tags
