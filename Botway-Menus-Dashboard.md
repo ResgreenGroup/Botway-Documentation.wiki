@@ -9,13 +9,13 @@ Image:
 ***
 
 ### <a name="StatusBar" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar">Status Bar</a>
-The [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar) resides at the top of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) display. It shows the following information for the currently selected [Robot](#) in [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#RobotTiles):
+The [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar) resides at the top of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) display. It shows the following information for the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) in [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#RobotTiles):
 * [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons)
     * There are 4 [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons) that act as shortcuts to send Go, Stop, New Routes to a [Robot](#) or to take a [Robot](#) offline.
 * [Robot Info](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#RobotInfo)
-    * There is basic information about the currently selected [Robot](#) shown to the left side of the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar) next to the [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons)
+    * There is basic information about the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) shown to the left side of the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar) next to the [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons)
 * [Cycle Info](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CycleInfo)
-    * There are [Cycle](#) metrics displayed for the currently selected [Robot](#) on the right side of the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar).
+    * There are [Cycle](#) metrics displayed for the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) on the right side of the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar).
 
 Image: 
 
@@ -23,7 +23,7 @@ Image:
 ***
 
 ### <a name="RobotTiles" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles">Robot Tiles</a>
-Every [Robot](#) connected to Botway will have a Tile on the left side of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard). Tiles show basic status about the robot at a glance. Tiles are selectable. The currently selected tile also controls the data source for the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusBar), [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusLog) and [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#ErrorLog). 
+Every [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) connected to Botway will have a Tile on the left side of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard). Tiles show basic status about the robot at a glance. Tiles are selectable. The currently selected tile also controls the data source for the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusBar), [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusLog) and [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#ErrorLog). 
 
 Image: Robot Tiles
 
