@@ -126,8 +126,40 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
         ![layout-3aWhiteBG](https://user-images.githubusercontent.com/73597118/158663554-abdd87a1-fbaf-4536-bc5a-fb2e0227f44c.png)
     * Tags
         * Docked Tags
+            * When a new [Tag](#) is created it automatically is placed in the [Dock](#).
+            * To show the [Dock](#) you must be in Edit Mode and must toggle the [Show Dock Checkbox](#).
+            * [Tags](#) are shrunk to save space in the [Dock](#), but will grow to full size when placed outside of the [Dock](#).
         * Active Tags
+            * When a [Tag](#) is placed on the [Map](#) it becomes Active.
+            * Active [Tags](#) can be placed anywhere on the [Map](#) by clicking and dragging them to the proper position.
+            * You can change the location of the [Tag](#) text by right clicking on a [Tag](#) on the [Map](#) while in Edit Mode.
+                * It will snap between the Top, Right, Bottom, Left sides with each right click.
+                * The color of the [Tag](#) number text can be changed by Admin users in the [Settings](#) menu.
         * Traffic Tags
+            * You can create [Traffic Stops](#) by double clicking on any active [Tag](#) on the map while in Edit Mode.
+            * When a [Tag](#) is in Traffic Mode the [Tag](#) number is highlighted Blue.
+            * To exit Traffic Mode you single-click on the original [Tag](#) that started Traffic Mode.
+            * Below is a Step-by-Step example of creating a new [Traffic Group](#)
+                * Double-click on the [Tag](#) that you want to become a [Traffic Stop](#).
+                
+                Image: Entering Traffic Mode for a [Tag](#)
+
+                ![BW Map Traffic Start](https://user-images.githubusercontent.com/90460540/159091962-32ce8055-b443-4d15-859b-f5a8952fba06.PNG)
+                * Single-click on any [Tags](#) that the original [Tag](#) will check for controlling the new [Traffic Stop](#).
+                
+                Image: Add a [Tag](#) to the [Locklist](#)
+
+                ![BW Traffic Add](https://user-images.githubusercontent.com/90460540/159091973-adedc819-bbb9-4271-bf68-6f592eb70226.PNG)
+                * Single-click on the original [Tag](#) to exit Traffic Mode.
+                
+                Image: Exit Traffic Mode and see the New Traffic Stop
+
+                ![BW traffic New](https://user-images.githubusercontent.com/90460540/159091984-d31b1bc6-7ffc-4dd4-8d7b-1de9bac41006.PNG)
+                * You can see the new [Traffic Stop](#) in the [Traffic Status](#) area of the Dashboard.
+                
+                Image: Traffic Status showing a new [Traffic Stop](#)
+
+                ![BW Traffic Status New Example](https://user-images.githubusercontent.com/90460540/159092108-9c26fe61-2590-4182-a188-a78b659217b0.PNG)
     * Active Robots
     * Traffic Status
     * Icon Table
