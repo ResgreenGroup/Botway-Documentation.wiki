@@ -8,17 +8,22 @@ Image:
 ***
 
 ### Command Buttons
+
     * Go
     * Stop
     * Set Route
     * Take Offline
+
 ### Robot Info
+
     * Robot ID Number
     * Communication Method
     * First Communication
     * Last Communication
     * Battery Minimum
+
 ### Cycle Info
+
     * Cycles Completed
     * Cycle Total Time
     * Cycle Time Minimum
