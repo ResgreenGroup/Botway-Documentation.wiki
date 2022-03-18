@@ -10,27 +10,12 @@ Image:
 
 ### <a name="StatusBar" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar">Status Bar</a>
 The [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar) resides at the top of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) display. It shows the following information for the currently selected [Robot](#) in [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#RobotTiles):
-* Command Buttons
-    * Go
-    * Stop
-    * Set Route
-    * Take Offline
-* Robot Info
-    * Robot ID Number
-    * Communication Method
-    * First Communication
-    * Last Communication
-    * Battery Minimum
-* Cycle Info
-    * Cycles Completed
-    * Cycle Total Time
-    * Cycle Time Minimum
-    * Cycle Time Maximum
-    * Cycle Time Average
-    * Error Time Total
-    * Charge Time Total
-    * Travel Time Total
-    * Stopped Time Total
+* [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons)
+    * There are 4 [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons) that act as shortcuts to send Go, Stop, New Routes to a [Robot](#) or to take a [Robot](#) offline.
+* [Robot Info](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#RobotInfo)
+    * There is basic information about the currently selected [Robot](#) shown to the left side of the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar) next to the [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons)
+* [Cycle Info](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CycleInfo)
+    * There are [Cycle](#) metrics displayed for the currently selected [Robot](#) on the right side of the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar).
 
 Image: 
 
