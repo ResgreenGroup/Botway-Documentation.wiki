@@ -61,15 +61,15 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
     * Image: Edit Mode active
     ![BW Map Toolbar Edit](https://user-images.githubusercontent.com/90460540/159035693-0499881a-f690-48cf-aa01-ee9c174c0020.PNG)
 
-    * Edit
-    * Cancel
-    * Show Dock
-    * Zoom
-    * Add Tags
-    * Remove Tags
-    * Edit Buttons
-    * Edit Triggers
-    * Edit Cycle Definitions
+        * Edit
+        * Cancel
+        * Show Dock
+        * Zoom
+        * Add Tags
+        * Remove Tags
+        * Edit Buttons
+        * Edit Triggers
+        * Edit Cycle Definitions
 * Map Display Area
     * Map
     * Tags
