@@ -37,7 +37,7 @@ Image:
 ![BW Monitor](https://user-images.githubusercontent.com/90460540/158870064-b1e933c3-da21-490d-a49e-cdd29ab996af.PNG)
 
 ### [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
-The Login menu is accessed under Files in the [Toolbar](#). You can login by selecting an Access level and then typing in that access levels password. The Login menu will change to Logout when you are logged in. If you are not logged in as either Admin or Operator you will be a Monitor only.
+The Login menu is accessed under [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). You can login by selecting an Access level and then typing in that access levels password. The [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login) menu will change to Logout when you are logged in. If you are not logged in as either Admin or Operator you will be a Monitor only.
 
 Image: 
 
@@ -45,12 +45,12 @@ Image:
 
 ### [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
 The [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu is accessed under [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). You can only access [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) while logged in as Admin. The [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu lets you edit the following:
-- Logo Image
-- Map Settings
-- Job Queue Settings
-- Monitor Settings
-- Log Settings
-- Login Settings
+- [Logo Image](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#LogoImage)
+- [Map Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#MapSettings)
+- [Job Queue Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#JobQueueSettings)
+- [Monitor Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#MonitorSettings)
+- [Log Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#LogSettings)
+- [Login Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#LoginSettings)
 
 Image:
 
