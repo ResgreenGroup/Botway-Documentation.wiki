@@ -52,8 +52,15 @@ Image: Robot Tile Diagram
 ***
 
 ### <a name="MapView">Map View</a>
-The [Map View](#) displays the current map, all undocked [Tags](#) and allows access to most of the windows an operator will ever need. The map view is broken up into the follow areas of interest:
+The [Map View](#) displays the current map, all undocked [Tags](#) and allows access to most of the windows an operator will ever need. The [Map View](#) is broken up into the follow areas of interest:
 * Map View Toolbar
+    * Image: Edit Mode NOT active
+
+    ![BW Map Toolbar NonEdit](https://user-images.githubusercontent.com/90460540/159035618-d38d68af-a199-45a7-9457-67de20145e6e.PNG)
+
+    * Image: Edit Mode active
+    
+    ![BW Map Toolbar Edit](https://user-images.githubusercontent.com/90460540/159035693-0499881a-f690-48cf-aa01-ee9c174c0020.PNG)
     * Edit
     * Cancel
     * Show Dock
@@ -77,10 +84,6 @@ Image: Map Display Area (No Active Vehicles)
 Image: Map Display Area (Several Vehicles)
 
 ![BW Map View Full](https://user-images.githubusercontent.com/90460540/159029459-4c03c99c-b88e-4640-bdfd-7b2a834eb904.PNG)
-
-Image: Map Display Edit Mode Active
-
-![BW Edit Mode Enabled](https://user-images.githubusercontent.com/90460540/159030465-307fa2cd-ee17-4d3b-b9f9-8c325f3cff73.PNG)
 ***
 
 ### <a name="StatusLog">Status Log</a>
