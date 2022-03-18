@@ -28,18 +28,12 @@ Every [Robot](#) connected to Botway will have a Tile on the left side of the [D
 Image: Robot Tiles
 
 ![BW Robot Tiles](https://user-images.githubusercontent.com/90460540/158883862-709a5c51-5b21-4dbe-9a5f-fc5b13cacc37.PNG)
-
-Tiles show the Robot ID number, current Tag number, current Route number, current voltage and the current State of the Robot.
-
-Image: Robot Tile Diagram
-
-![BW Robot Tile Single](https://user-images.githubusercontent.com/90460540/158884147-7165b228-061c-4de3-87e0-a589af92077a.PNG)
 ***
 
 ### <a name="MapDisplay" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display">Map Display</a>
-The [Map Display](#) shows the current map, all undocked [Tags](#) and allows access to most of the windows an operator will ever need. The [Map Display](#) is broken up into the follow areas of interest:
-* Map Display Toolbar
-* Map Display Area
+The [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display) shows the current map, all undocked [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and allows access to most of the windows an operator will ever need. The [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display) is broken up into the follow areas of interest:
+* [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar)
+* [Map Display Area](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayArea)
 
 Image: Map Display (No Active Vehicles)
 
