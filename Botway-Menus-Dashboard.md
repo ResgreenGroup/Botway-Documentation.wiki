@@ -51,9 +51,10 @@ Image: Robot Tile Diagram
 ![BW Robot Tile Single](https://user-images.githubusercontent.com/90460540/158884147-7165b228-061c-4de3-87e0-a589af92077a.PNG)
 ***
 
-### <a name="MapView">Map View</a>
-The [Map View](#) displays the current map, all undocked [Tags](#) and allows access to most of the windows an operator will ever need. The [Map View](#) is broken up into the follow areas of interest:
-* Map View Toolbar
+### <a name="MapDisplay">Map Display</a>
+The [Map Display](#) shows the current map, all undocked [Tags](#) and allows access to most of the windows an operator will ever need. The [Map Display](#) is broken up into the follow areas of interest:
+* Map Display Toolbar
+    * The Map Display Toolbar contains controls for creating, editing and deleting [Tags](#). It also contains access to the edit menus for [Buttons](#), [Triggers](#) and [Cycle Definitions](#). Items on the toolbar are restricted to Admins only. In order to enable editing you must click the [Edit Button](). When you enter edit mode the toolbar will change as shown below:
     * Image: Edit Mode NOT active
 
     ![BW Map Toolbar NonEdit](https://user-images.githubusercontent.com/90460540/159035618-d38d68af-a199-45a7-9457-67de20145e6e.PNG)
@@ -61,15 +62,15 @@ The [Map View](#) displays the current map, all undocked [Tags](#) and allows ac
     * Image: Edit Mode active
     
     ![BW Map Toolbar Edit](https://user-images.githubusercontent.com/90460540/159035693-0499881a-f690-48cf-aa01-ee9c174c0020.PNG)
-    * Edit
-    * Cancel
-    * Show Dock
-    * Zoom
-    * Add Tags
-    * Remove Tags
-    * Edit Buttons
-    * Edit Triggers
-    * Edit Cycle Definitions
+        * Edit
+        * Cancel
+        * Show Dock
+        * Zoom
+        * Add Tags
+        * Remove Tags
+        * Edit Buttons
+        * Edit Triggers
+        * Edit Cycle Definitions
 * Map Display Area
     * Map
     * Tags
