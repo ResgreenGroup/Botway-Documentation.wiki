@@ -70,17 +70,30 @@ The [Map View](#) displays the current map, all undocked [Tags](#) and allows ac
     * Traffic Status
     * Icon Table
 
-Image: Map Display View (No Active Vehicles)
+Image: Map Display Area (No Active Vehicles)
 
 ![BW Map View Empty](https://user-images.githubusercontent.com/90460540/159028976-709ae1b3-6738-4614-82ff-70b8bf4530f3.PNG)
 
-Image: Map Display View (Several Vehicles)
+Image: Map Display Area (Several Vehicles)
 
 ![BW Map View Full](https://user-images.githubusercontent.com/90460540/159029459-4c03c99c-b88e-4640-bdfd-7b2a834eb904.PNG)
+
+Image: Map Display Edit Mode Active
+
+![BW Edit Mode Enabled](https://user-images.githubusercontent.com/90460540/159030465-307fa2cd-ee17-4d3b-b9f9-8c325f3cff73.PNG)
 ***
 
-### <a name="StatusLog">Status log</a>
+### <a name="StatusLog">Status Log</a>
 ***
 
-### <a name="ErrorLog">Error log</a>
+### <a name="ErrorLog">Error Log</a>
+***
+
+### <a name="Job Queue">Job Queue</a>
+***
+
+### <a name="ASAR">ASAR</a>
+***
+
+### <a name="TrafficStatus">Traffic Status</a>
 ***
