@@ -70,11 +70,17 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Show Dock
             * The Show Dock checkbox shows or hides the [Tag](#) dock. 
-            * The Dock is located on the left side of the Map and holds any [Tags](#) not placed on the [Map](#). 
+            * The Dock is located on the left side of the Map and holds any [Tags](#) not placed on the [Map](#).
+            * Image: Show Dock Checkbox
+
+            ![BW Show Dock](https://user-images.githubusercontent.com/90460540/159041565-a36a01b3-d9f7-4842-bd3d-b083fbf15e6e.PNG)
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Zoom
             * The Zoom Selector changes the size of all [Tag](#) icons on the [Map](#). 
-            * Changing the Zoom does NOT affect the position of a [Tag](#), only the size of the icon. 
+            * Changing the Zoom does NOT affect the position of a [Tag](#), only the size of the icon.
+            * Image: Zoom Selector
+
+            ![BW Zoom Selector](https://user-images.githubusercontent.com/90460540/159041642-272812f2-6e46-4c91-bdb4-5962b68eaf80.PNG)
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Add Tags
             * The Add Tags button opens a dialog box to enter new [Tag](#) numbers. 
