@@ -56,22 +56,20 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
 * Map Display Toolbar
     * The Map Display Toolbar contains controls for creating, editing and deleting [Tags](#). It also contains access to the edit menus for [Buttons](#), [Triggers](#) and [Cycle Definitions](#). Items on the toolbar are restricted to Admins only. In order to enable editing you must click the [Edit Button](). When you enter edit mode the toolbar will change as shown below:
     * Image: Edit Mode NOT active
-
     ![BW Map Toolbar NonEdit](https://user-images.githubusercontent.com/90460540/159035618-d38d68af-a199-45a7-9457-67de20145e6e.PNG)
 
     * Image: Edit Mode active
-    
     ![BW Map Toolbar Edit](https://user-images.githubusercontent.com/90460540/159035693-0499881a-f690-48cf-aa01-ee9c174c0020.PNG)
 
-        * Edit
-        * Cancel
-        * Show Dock
-        * Zoom
-        * Add Tags
-        * Remove Tags
-        * Edit Buttons
-        * Edit Triggers
-        * Edit Cycle Definitions
+    * Edit
+    * Cancel
+    * Show Dock
+    * Zoom
+    * Add Tags
+    * Remove Tags
+    * Edit Buttons
+    * Edit Triggers
+    * Edit Cycle Definitions
 * Map Display Area
     * Map
     * Tags
