@@ -121,9 +121,9 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
             * View a guide [here](#) on how to create a map from an existing blueprint.
             * View a guide [here](#) on how to create a map from scratch.
         * You can change the [Map](#) image in [Settings](#) while logged in as Admin.
-        * Image: Example Map Image
+        * Image: Example Map Image. NOTE: This example has a white background. You can use a transparent background for your map.
         
-        ![layout-3a](https://user-images.githubusercontent.com/90460540/159089538-a8a1640f-7e46-4cd1-9b54-07e1d6032592.png)
+        ![layout-3aWhiteBG](https://user-images.githubusercontent.com/73597118/158663554-abdd87a1-fbaf-4536-bc5a-fb2e0227f44c.png)
     * Tags
         * Docked Tags
         * Active Tags
