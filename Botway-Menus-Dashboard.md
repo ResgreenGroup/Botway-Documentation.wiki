@@ -52,6 +52,31 @@ Image: Robot Tile Diagram
 ***
 
 ### <a name="MapView">Map View</a>
+The [Map View](#) displays the current map, all undocked [Tags](#) and allows access to most of the windows an operator will ever need. The map view is broken up into the follow areas of interest:
+* Map View Toolbar
+    * Edit
+    * Cancel
+    * Show Dock
+    * Zoom
+    * Add Tags
+    * Remove Tags
+    * Edit Buttons
+    * Edit Triggers
+    * Edit Cycle Definitions
+* Map Display Area
+    * Map
+    * Tags
+    * Active Robots
+    * Traffic Status
+    * Icon Table
+
+Image: Map Display View (No Active Vehicles)
+
+![BW Map View Empty](https://user-images.githubusercontent.com/90460540/159028976-709ae1b3-6738-4614-82ff-70b8bf4530f3.PNG)
+
+Image: Map Display View (Several Vehicles)
+
+![BW Map View Full](https://user-images.githubusercontent.com/90460540/159029459-4c03c99c-b88e-4640-bdfd-7b2a834eb904.PNG)
 ***
 
 ### <a name="StatusLog">Status log</a>
