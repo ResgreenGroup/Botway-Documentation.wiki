@@ -1,32 +1,15 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)->[Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles)
 ## Summary
-The [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles) reside at the left of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) display. It shows the following information for the currently selected [Robot](#) in [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles):
+Every [Robot](#) connected to Botway will have a Tile on the left side of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard). Tiles show basic status about the robot at a glance. Tiles are selectable. The currently selected tile also controls the data source for the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusBar), [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusLog) and [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#ErrorLog). 
 
-Image: 
+Image: Robot Tiles
 
-![BW Status Bar](https://user-images.githubusercontent.com/90460540/158882094-b96cedd4-3a5b-4625-b76b-737e6c847fcb.PNG)
+![BW Robot Tiles](https://user-images.githubusercontent.com/90460540/158883862-709a5c51-5b21-4dbe-9a5f-fc5b13cacc37.PNG)
+
+Tiles show the Robot ID number, current Tag number, current Route number, current voltage and the current State of the Robot.
 ***
 
-## Command Buttons
-* Go
-* Stop
-* Set Route
-* Take Offline
+## Robot Tiles
+Image: Robot Tile Diagram
 
-## Robot Info
-* Robot ID Number
-* Communication Method
-* First Communication
-* Last Communication
-* Battery Minimum
-
-## Cycle Info
-* Cycles Completed
-* Cycle Total Time
-* Cycle Time Minimum
-* Cycle Time Maximum
-* Cycle Time Average
-* Error Time Total
-* Charge Time Total
-* Travel Time Total
-* Stopped Time Total
+![BW Robot Tile Single](https://user-images.githubusercontent.com/90460540/158884147-7165b228-061c-4de3-87e0-a589af92077a.PNG)
