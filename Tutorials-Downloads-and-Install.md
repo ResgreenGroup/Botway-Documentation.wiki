@@ -13,7 +13,7 @@ Image: Java Installation Screenshot
 ![image-20210616154846-8_1623829859642l](https://user-images.githubusercontent.com/73597118/158655985-33d46dd0-0f6d-45a3-be49-3001a593f303.png)
 ***
 
-### <a name="Mosquitto">Step 2. Mosquitto Broker Install Instructions
+### <a name="Mosquitto">Step 2. Mosquitto Broker Install Instructions</a>
 
 1. Download Mosquitto Broker from the link below
     - [https://mosquitto.org/download/](https://mosquitto.org/download/)
@@ -37,7 +37,7 @@ Image: Screenshot of Services in Windows to confirm Mosquitto Broker is running
 ![Screenshot of Services in Windows to confirm Mosquitto Broker is running](https://user-images.githubusercontent.com/73597118/158651367-8f8c71d8-3e98-4b2c-93f0-c4cd28656b73.png)
 ***
 
-### <a name="Explorer">Step 3. MQTT Explorer Install Instructions
+### <a name="Explorer">Step 3. MQTT Explorer Install Instructions</a>
 
 1. Download and install MQTT Explorer
     - https://github.com/thomasnordquist/MQTT-Explorer/releases/download/v0.3.5/MQTT-Explorer-Setup-0.3.5.exe
