@@ -7,11 +7,13 @@ The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botw
     * Time
         * The time the report was received in the format MMDDYYYY-THH:MM:SS
     * Vehicle
-        * The [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) display name for the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) that sent the report.
+        * The [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) display name for the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) that sent the [Status Report]().
     * Cycle
-        * The current Cycle number the bot is on
+        * The current [Cycle]() number the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) is on for metrics
     * Tag
-        * The current [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) number the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) sent in it's [Status Report]()
+        * The current [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) number the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) at the time [Status Report]() was received.
     * Route
+        * The current [Route]() number the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) at the time [Status Report]() was received.
     * Battery
+        * The current Voltage of the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) at the time [Status Report]() was received.
     * Current Status
