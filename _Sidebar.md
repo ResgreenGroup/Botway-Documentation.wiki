@@ -19,14 +19,17 @@
 </details>
 
 [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
+
 [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
+
 [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
+
 <details>
   <summary>More</summary>
 
-    * [PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy)
-    * [Fred/Freddie](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-Fred)
-    *  [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
+  * [PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy)
+  * [Fred/Freddie](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-Fred)
+  * [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
 </details>
 
 # Tutorials
