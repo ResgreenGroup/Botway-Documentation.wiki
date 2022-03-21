@@ -115,3 +115,4 @@
       * [Errata](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Errata)
   7. [F.A.Q.](https://github.com/ResgreenGroup/Botway-Documentation/wiki/FAQ)
   8. [Appendix](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Appendix)
+</details>
