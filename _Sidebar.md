@@ -1,5 +1,5 @@
 # Quick Links:
-[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
+## [Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
 <details>
   <summary>More</summary>
 
@@ -18,11 +18,11 @@
    * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
 </details>
 
-[Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
+## [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 
-[Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
+## [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
 
-[Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
+## [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 
 <details>
   <summary>More</summary>
@@ -32,7 +32,7 @@
   * [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
 </details>
 
-# Tutorials
+## Tutorials
 * <details>
     <summary>More</summary>
   
