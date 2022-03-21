@@ -40,26 +40,27 @@
       <summary>Steps Here</summary>
 
       1. Downloads and Install
-         * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Java-8-Installation)
-         * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mosquitto-Broker)
-         * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mqtt-Explorer)
+         * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Java)
+         * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Mosquitto)
+         * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Explorer)
       2. BotWay Initial Configuration
-         * [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Setting-Access-Level-Passwords)
-         * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
-         * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Map-Images)
-         * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Confirming-Network-Server-Communication)
+         * [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#AccessLevels)
+         * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#PropsSettings)
+         * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#MapImages)
+         * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#ConfirmNetwork)
       </details>
 
     ### Customizing Maps, Routes, Tags
     * <details>
       <summary>Steps Here</summary>
 
-      1. [Adding Tags to the Map]()
-      2. [Adding Tags to Routes]()
-      3. [Adding Commands to a Route]()
-      4. [Adding BotWay Accessories]()
-      5. [Adding Conditional Triggers]()
-      6. [Adding Cycle Definitions]()
+      1. [Adding Tags to the Map](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Adding-Tags-to-the-Map)
+      2. [Creating Traffic Stops](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Creating-Traffic-Stops)
+      3. [Adding Tags to Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Adding-Tags-to-Routes)
+      4. [Adding Commands to Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Adding-Commands-to-Routes)
+      5. [Adding BotWay Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Adding-BotWay-Accessories)
+      6. [Adding Conditional Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Adding-Conditional-Triggers)
+      7. [Adding Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Adding-Cycle-Definitions)
       </details>
 
 </details>
