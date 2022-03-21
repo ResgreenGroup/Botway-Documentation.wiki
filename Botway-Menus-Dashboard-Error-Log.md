@@ -5,7 +5,7 @@ The [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botwa
     * report Id
     * Time
     * Vehicle
-    * Cycle
+    * [Cycle](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycle)
     * Tag
     * Route
     * Battery
