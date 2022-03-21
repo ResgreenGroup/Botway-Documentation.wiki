@@ -21,6 +21,7 @@
   ## Initial Setup
   <details>
     <summary>More</summary>
+
     1. Downloads and Install
        * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Java-8-Installation)
        * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mosquitto-Broker)
