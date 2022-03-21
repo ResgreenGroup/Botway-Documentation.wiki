@@ -14,6 +14,20 @@
         * [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
         * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
 
+# Tutorials
+<details>
+  <summary>More</summary>
+  
+  ## Initial Setup
+  1. Downloads
+     * Java 8 JRE
+     * Mosquitto Broker
+     * MQTT Explorer
+  2. list
+     * With some
+     * Sub bullets
+</details>
+
 1. [System Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/System-Requirements)
  2. Software Requirements
 	- [Java 8 Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Java-8-Installation)
