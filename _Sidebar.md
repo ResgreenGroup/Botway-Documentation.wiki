@@ -1,33 +1,33 @@
 # Quick Links:
-* [Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
-* <details>
-    <summary>More</summary>
+[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
+<details>
+  <summary>More</summary>
 
-      * [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
-      * [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
-          * [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar)
-          * [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles)
-          * [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
-          * [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log)
-          * [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log)
-          * [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue)
-          * [ASAR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR)
-          * [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
-      * [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
-      * [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
-      * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
-  </details>
+    * [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
+    * [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
+        * [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar)
+        * [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles)
+        * [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
+        * [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log)
+        * [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log)
+        * [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue)
+        * [ASAR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR)
+        *  [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
+    * [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
+    * [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
+    * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
+</details>
 
-* [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
-* [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
-* [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
-* <details>
-    <summary>More</summary>
+[Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
+[Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
+[Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
+<details>
+  <summary>More</summary>
 
-      * [PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy)
-      * [Fred/Freddie](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-Fred)
-      * [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
-  </details>
+    * [PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy)
+    * [Fred/Freddie](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-Fred)
+    *  [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
+</details>
 
 # Tutorials
 * <details>
@@ -72,7 +72,7 @@
       6. [Adding Cycle Definitions]()
       </details>
 
-  </details>
+</details>
 
 1. [System Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/System-Requirements)
  2. Software Requirements
