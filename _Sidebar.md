@@ -18,9 +18,9 @@
 <details>
   <summary>More</summary>
   
-  ## Initial Setup
+  ### Initial Setup
   * <details>
-    <summary>More</summary>
+    <summary>Steps Here</summary>
 
     1. Downloads and Install
        * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Java-8-Installation)
@@ -31,9 +31,18 @@
        * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
        * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Map-Images)
        * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Confirming-Network-Server-Communication)
-       * Adding Tags to the Map
-       * Adding Tags to Routes
-       * Adding Commands to a Route/Tag Pair
+       </details>
+
+  ### Customizing Maps, Routes, Tags
+  * <details>
+    <summary>Details</summary>
+
+    1. [Adding Tags to the Map]()
+    2. [Adding Tags to Routes]()
+    3. [Adding Commands to a Route]()
+    4. [Adding BotWay Accessories]()
+    5. [Adding Conditional Triggers]()
+    6. [Adding Cycle Definitions]()
        </details>
 
 </details>
