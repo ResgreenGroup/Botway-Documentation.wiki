@@ -9,7 +9,7 @@ The [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botwa
     * Tag
     * Route
     * Battery
-    * Current Status
+    * Error
 
 Image: Error Log Example
 
