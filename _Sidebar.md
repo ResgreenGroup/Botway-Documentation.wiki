@@ -19,13 +19,22 @@
   <summary>More</summary>
   
   ## Initial Setup
-  1. Downloads
-     * Java 8 JRE
-     * Mosquitto Broker
-     * MQTT Explorer
-  2. list
-     * With some
-     * Sub bullets
+  <details>
+    <summary>More</summary>
+    1. Downloads and Install
+       * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Java-8-Installation)
+       * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mosquitto-Broker)
+       * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mqtt-Explorer)
+    2. BotWay Initial Configuration
+       * [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Setting-Access-Level-Passwords)
+       * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
+       * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Map-Images)
+       * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Confirming-Network-Server-Communication)
+       * Adding Tags to the Map
+       * Adding Tags to Routes
+       * Adding Commands to a Route/Tag Pair
+       </details>
+
 </details>
 
 1. [System Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/System-Requirements)
