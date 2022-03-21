@@ -1,78 +1,78 @@
 # Quick Links:
 * [Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
-<details>
-  <summary>More</summary>
+* <details>
+    <summary>More</summary>
 
-    * [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
-    * [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
-        * [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar)
-        * [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles)
-        * [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
-        * [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log)
-        * [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log)
-        * [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue)
-        * [ASAR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR)
-        * [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
-    * [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
-    * [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
-    * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
-    </details>
+      * [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
+      * [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
+          * [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar)
+          * [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles)
+          * [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
+          * [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log)
+          * [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log)
+          * [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue)
+          * [ASAR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR)
+          * [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
+      * [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
+      * [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
+      * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
+  </details>
 
 * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 * [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
 * [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
-<details>
-  <summary>More</summary>
+* <details>
+    <summary>More</summary>
 
-    * [PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy)
-    * [Fred/Freddie](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-Fred)
-    * [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
-    </details>
+      * [PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy)
+      * [Fred/Freddie](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-Fred)
+      * [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
+  </details>
 
 # Tutorials
-<details>
-  <summary>More</summary>
+* <details>
+    <summary>More</summary>
   
-  ### Initial Setup
-  * <details>
-    <summary>Steps Here</summary>
+    ### Initial Setup
+    * <details>
+      <summary>Steps Here</summary>
 
-    1. Downloads and Install
-       * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Java-8-Installation)
-       * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mosquitto-Broker)
-       * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mqtt-Explorer)
-    2. BotWay Initial Configuration
-       * [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Setting-Access-Level-Passwords)
-       * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
-       * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Map-Images)
-       * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Confirming-Network-Server-Communication)
-       </details>
+      1. Downloads and Install
+         * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Java-8-Installation)
+         * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mosquitto-Broker)
+         * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Mqtt-Explorer)
+      2. BotWay Initial Configuration
+         * [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Setting-Access-Level-Passwords)
+         * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
+         * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Map-Images)
+         * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Confirming-Network-Server-Communication)
+      </details>
 
-  ### Customizing Maps, Routes, Tags
-  * <details>
-    <summary>Steps Here</summary>
+    ### Customizing Maps, Routes, Tags
+    * <details>
+      <summary>Steps Here</summary>
 
-    1. [Adding Tags to the Map]()
-    2. [Adding Tags to Routes]()
-    3. [Adding Commands to a Route]()
-    4. [Adding BotWay Accessories]()
-    5. [Adding Conditional Triggers]()
-    6. [Adding Cycle Definitions]()
-       </details>
+      1. [Adding Tags to the Map]()
+      2. [Adding Tags to Routes]()
+      3. [Adding Commands to a Route]()
+      4. [Adding BotWay Accessories]()
+      5. [Adding Conditional Triggers]()
+      6. [Adding Cycle Definitions]()
+      </details>
 
-  ### Customizing Maps, Routes, Tags
-  * <details>
-    <summary>Steps Here</summary>
+    ### Customizing Maps, Routes, Tags
+    * <details>
+      <summary>Steps Here</summary>
 
-    1. [Adding Tags to the Map]()
-    2. [Adding Tags to Routes]()
-    3. [Adding Commands to a Route]()
-    4. [Adding BotWay Accessories]()
-    5. [Adding Conditional Triggers]()
-    6. [Adding Cycle Definitions]()
-       </details>
+      1. [Adding Tags to the Map]()
+      2. [Adding Tags to Routes]()
+      3. [Adding Commands to a Route]()
+      4. [Adding BotWay Accessories]()
+      5. [Adding Conditional Triggers]()
+      6. [Adding Cycle Definitions]()
+      </details>
 
-</details>
+  </details>
 
 1. [System Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/System-Requirements)
  2. Software Requirements
