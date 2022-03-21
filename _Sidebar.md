@@ -62,18 +62,6 @@
       6. [Adding Cycle Definitions]()
       </details>
 
-    ### Customizing Maps, Routes, Tags
-    * <details>
-      <summary>Steps Here</summary>
-
-      1. [Adding Tags to the Map]()
-      2. [Adding Tags to Routes]()
-      3. [Adding Commands to a Route]()
-      4. [Adding BotWay Accessories]()
-      5. [Adding Conditional Triggers]()
-      6. [Adding Cycle Definitions]()
-      </details>
-
 </details>
 
 ## Other Links
