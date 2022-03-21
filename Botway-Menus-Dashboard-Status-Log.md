@@ -18,3 +18,7 @@ The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botw
         * The current Voltage of the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) at the time [Status Report]() was received.
     * Status
         * Represents the current [Operational State] of the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) at the time [Status Report]() was received.
+
+Image: Example Status Log
+
+![BW Status Log](https://user-images.githubusercontent.com/90460540/159362050-dc3a3a97-16bc-4153-8aa7-32b0d9966002.PNG)
