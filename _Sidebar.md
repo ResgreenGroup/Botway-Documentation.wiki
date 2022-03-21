@@ -19,7 +19,7 @@
   <summary>More</summary>
   
   ## Initial Setup
-  <details>
+  * <details>
     <summary>More</summary>
 
     1. Downloads and Install
