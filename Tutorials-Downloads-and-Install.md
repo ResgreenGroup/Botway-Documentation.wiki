@@ -50,7 +50,4 @@ Image: Screenshot of Services in Windows to confirm Mosquitto Broker is running
              - All new MQTT messages, topics, etc will show up here in explorer.
              - You can select a topic by clicking on it to view more data. More extensive video guide for MQTT Explorer here:
                  - [http://mqtt-explorer.com/video.mp4](http://mqtt-explorer.com/video.mp4)
-Image: Java Installation Screenshot
-
-![image-20210616154846-8_1623829859642l](https://user-images.githubusercontent.com/73597118/158655985-33d46dd0-0f6d-45a3-be49-3001a593f303.png)
 ***
