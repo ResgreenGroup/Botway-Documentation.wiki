@@ -57,5 +57,3 @@ Image:
 
 ![BotwaySettingsDefault](https://user-images.githubusercontent.com/90460540/158871829-9fcdacaa-70bc-4646-bfab-77773246ca12.PNG)
 
-
-
