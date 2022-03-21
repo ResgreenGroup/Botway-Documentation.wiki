@@ -3,7 +3,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ## Summary
 In order for BotWay to work properly there is some initial setup needed. If you are using a preconfigured Computer Image or Kiosk from RGGI it will be preconfigured already and tested.
 
-### Step 1. Java 8 Install Instructions
+### <a name="Java">Step 1. Java 8 Install Instructions</a>
 
 [Download Java 8 from Oracle](https://www.oracle.com/java/technologies/downloads/#jre8-windows)
 - This will require you to sign into an Oracle Account. This is normal for JRE installation. You can create an account for free!
@@ -13,7 +13,7 @@ Image: Java Installation Screenshot
 ![image-20210616154846-8_1623829859642l](https://user-images.githubusercontent.com/73597118/158655985-33d46dd0-0f6d-45a3-be49-3001a593f303.png)
 ***
 
-### Step 2. Mosquitto Broker Install Instructions
+### <a name="Mosquitto">Step 2. Mosquitto Broker Install Instructions
 
 1. Download Mosquitto Broker from the link below
     - [https://mosquitto.org/download/](https://mosquitto.org/download/)
@@ -37,7 +37,7 @@ Image: Screenshot of Services in Windows to confirm Mosquitto Broker is running
 ![Screenshot of Services in Windows to confirm Mosquitto Broker is running](https://user-images.githubusercontent.com/73597118/158651367-8f8c71d8-3e98-4b2c-93f0-c4cd28656b73.png)
 ***
 
-### Step 3. MQTT Explorer Install Instructions
+### <a name="Explorer">Step 3. MQTT Explorer Install Instructions
 
 1. Download and install MQTT Explorer
     - https://github.com/thomasnordquist/MQTT-Explorer/releases/download/v0.3.5/MQTT-Explorer-Setup-0.3.5.exe
