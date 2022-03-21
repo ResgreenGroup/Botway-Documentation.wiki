@@ -8,15 +8,17 @@ In order for BotWay to work properly there is some initial setup needed. If you 
 [Download Java 8 from Oracle](https://www.oracle.com/java/technologies/downloads/#jre8-windows)
 - This will require you to sign into an Oracle Account. This is normal for JRE installation. You can create an account for free!
 - Run through the default installation procedure
-- ![image-20210616154846-8_1623829859642l](https://user-images.githubusercontent.com/73597118/158655985-33d46dd0-0f6d-45a3-be49-3001a593f303.png)
+Image: Java Installation Screenshot
 
+![image-20210616154846-8_1623829859642l](https://user-images.githubusercontent.com/73597118/158655985-33d46dd0-0f6d-45a3-be49-3001a593f303.png)
+***
 
 ### Step 2. Mosquitto Broker Install Instructions
 
-1. Download mosquitto broker from the link below
+1. Download Mosquitto Broker from the link below
     - [https://mosquitto.org/download/](https://mosquitto.org/download/)
     - Select the appropriate version (probably windows x64)
-2. Install the mosquitto broker software
+2. Install the Mosquitto broker software
     - No settings need to be changed
 3. Open and edit the mosquitto.conf file
     - Usual location: C:\Program Files\mosquitto\
@@ -28,5 +30,19 @@ In order for BotWay to work properly there is some initial setup needed. If you 
            allow_anonymous true
            ```
     - Save this file
-4. Open services (windows only) to restart the mosquitto broker manually to get the updated configuration
+4. Open services (windows only) to restart the Mosquitto broker manually to get the updated configuration
+
+Image: Screenshot of Services in Windows to confirm Mosquitto Broker is running
+
 ![Screenshot of Services in Windows to confirm Mosquitto Broker is running](https://user-images.githubusercontent.com/73597118/158651367-8f8c71d8-3e98-4b2c-93f0-c4cd28656b73.png)
+***
+
+### Step 3. MQTT Explorer Install Instructions
+
+[Download Java 8 from Oracle](https://www.oracle.com/java/technologies/downloads/#jre8-windows)
+- This will require you to sign into an Oracle Account. This is normal for JRE installation. You can create an account for free!
+- Run through the default installation procedure
+Image: Java Installation Screenshot
+
+![image-20210616154846-8_1623829859642l](https://user-images.githubusercontent.com/73597118/158655985-33d46dd0-0f6d-45a3-be49-3001a593f303.png)
+***
