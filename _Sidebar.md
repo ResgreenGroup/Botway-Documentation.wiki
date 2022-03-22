@@ -41,13 +41,13 @@
 
       1. Downloads and Install
          * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Java)
-         * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Mosquitto)
-         * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Explorer)
+         * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Mosquitto)
+         * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Explorer)
       2. BotWay Initial Configuration
          * [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#AccessLevels)
-         * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#PropsSettings)
-         * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#MapImages)
-         * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#ConfirmNetwork)
+         * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#PropsSettings)
+         * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#MapImages)
+         * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#ConfirmNetwork)
       </details>
 
     ### Customizing Maps, Routes, Tags
