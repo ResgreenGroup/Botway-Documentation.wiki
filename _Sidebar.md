@@ -31,6 +31,15 @@
   * [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
 </details>
 
+## [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
+<details>
+  <summary>More</summary>
+
+  * [Creating Traffic Stops](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#CreatingStops)
+  * [Checking Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#CheckingTraffic)
+  * [Best Practices](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#BestPractices)
+</details>
+
 ## [Communication Standards](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
 <details>
   <summary>More</summary>
