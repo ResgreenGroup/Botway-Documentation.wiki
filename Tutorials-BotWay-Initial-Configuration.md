@@ -24,8 +24,6 @@ In order to change the default password or edit tags, triggers, etc you need to 
 4. Change the default Admin password by entering and confirming a new password under the Admin Login section and click OK to save it.
 
 ![LoginPasswordChange](https://user-images.githubusercontent.com/90460540/158838345-d942a77e-ca41-40d5-a784-e33634917411.PNG)
-
-![324751](https://user-images.githubusercontent.com/73597118/158660490-20482ed3-a171-4d34-91c3-5084571937a4.png)
 ***
 
 ### Step 2. Mosquitto Broker Install <a name="Mosquitto">Instructions</a>
