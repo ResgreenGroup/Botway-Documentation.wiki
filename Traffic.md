@@ -11,7 +11,7 @@ BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple cli
 4. [Tag]() 100 is in [Tag]() 200's **Locklist**.
 5. AGV2 will remain Holding/Stopped until cleared to "Go" by BotWay
 6. AGV1 arrives at it's next location and [Tag]() 100 is clear of all [Robots]()
-5. BotWay sends a GO to AGV2.
+5. BotWay sends a GO Command to AGV2.
 6. Repeat every-time Any AGV arrives at [Tag]() 200.
 
 ### Creating a New Traffic Stop
