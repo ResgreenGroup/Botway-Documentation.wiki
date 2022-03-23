@@ -147,7 +147,7 @@ Below is an explanation for each of the settings you can control from the settin
     - NOTE: You must re-adjust your Tag locations on screen after changing your background image.
 ***
 
-### Step 4. Changing Map <a name="MapImages">Images</a>
+### Step 4. Confirming Nwtwork/Server <a name="ConfirmNetwork">Communication</a>
 
 1. Access the "botway.properties" file in your Botway folder
     - More Information Here: [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
