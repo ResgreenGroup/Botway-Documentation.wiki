@@ -49,7 +49,7 @@
   * [RGGI and MRIS](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards-RGGI-MRIS)
 </details>
 
-## [Tutorials]()
+## [Tutorials](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials)
 * <details>
     <summary>More</summary>
   
@@ -68,7 +68,7 @@
          * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#ConfirmNetwork)
       </details>
 
-    ### [Customizing Maps, Routes, Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-)
+    ### [Customizing Maps, Routes, Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway)
     * <details>
       <summary>Steps Here</summary>
 
