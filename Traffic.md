@@ -71,12 +71,12 @@ BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple cli
                 ![TrafficLightRed](https://user-images.githubusercontent.com/90460540/159684117-c175a410-6242-4c70-ab5a-c25fa5467b69.png)
 
     2. All **Traffic Stops**
-* All **Traffic Stops** are shown in the [Traffic Status]() area of the [Dashboard]().
-* There are 4 states here as well that directly correspond to the individual **Traffic Stops** icon colors.
-* The [Tag]() number in the first column of the table is the **Traffic Stop**.
-* Additional columns in that same row are used to list the dependent [Tags]() that form the **Locklist**.
+        * All **Traffic Stops** are shown in the [Traffic Status]() area of the [Dashboard]().
+        * There are 4 states here as well that directly correspond to the individual **Traffic Stops** icon colors.
+        * The [Tag]() number in the first column of the table is the **Traffic Stop**.
+        * Additional columns in that same row are used to list the dependent [Tags]() that form the **Locklist**.
                 
-Image: The [Traffic Status]() Table
+        Image: The [Traffic Status]() Table
 
-![BW Traffic Status New Example](https://user-images.githubusercontent.com/90460540/159092108-9c26fe61-2590-4182-a188-a78b659217b0.PNG)
+        ![BW Traffic Status New Example](https://user-images.githubusercontent.com/90460540/159092108-9c26fe61-2590-4182-a188-a78b659217b0.PNG)
 ***
