@@ -40,3 +40,57 @@ BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple cli
 
     ![BW Traffic Status New Example](https://user-images.githubusercontent.com/90460540/159092108-9c26fe61-2590-4182-a188-a78b659217b0.PNG)
 ***
+
+### Checking Traffic <a name="CheckingTraffic">Status</a>
+* You can see the current status of Traffic in 2 different ways.
+    1. Individual **Traffic Stop**
+        * To view the current status of an individual **Traffic Stop** look at it's icon on the [Map Display].
+        * There are 4 different states the **Traffic Stop** can have.
+            * Traffic Empty
+                * If there is NOT a [Robot]() at the **Traffic Stop** the [Tag]() icon will be "Empty" as shown in the image below.
+                * Image:
+                
+                ![TrafficLightOff](https://user-images.githubusercontent.com/90460540/159683081-e726ff7a-a7d8-43d6-9c3b-aac32c4455f9.png)
+
+            * Traffic Clear
+                * If there is a [Robot]() at the **Traffic Stop** and there are NOT other [Robots] at any dependent [Tags]() the icon will be "Green" as shown in the image below.
+                * Image:
+                
+                ![TrafficLightGreen](https://user-images.githubusercontent.com/90460540/159683571-c95549aa-cdb2-407b-8a99-aaecbe113dae.png)
+
+            * Traffic Warning
+                * If there is a [Robot]() at the **Traffic Stop**, but it is "Waiting" at the [Tag]() the icon will be "Yellow" as shown in the image below.
+                * Image:
+                
+                ![TrafficLightYellow](https://user-images.githubusercontent.com/90460540/159683978-3d22792d-7dfe-4797-91f3-4414cc73e752.png)
+
+            * Traffic Stopped
+                * If there is a [Robot]() at the **Traffic Stop** and another [Robot]() at any dependent [Tags]() the icon will be "Red" as shown in the image below.
+                * Image:
+                
+                ![TrafficLightRed](https://user-images.githubusercontent.com/90460540/159684117-c175a410-6242-4c70-ab5a-c25fa5467b69.png)
+
+    2. All **Traffic Stops**
+* To exit Traffic Mode you single-click on the original [Tag](#) that started Traffic Mode.
+* Below is a Step-by-Step example of creating a new [Traffic Group](#)
+    * Double-click on the [Tag](#) that you want to become a [Traffic Stop](#).
+                
+    Image: Entering Traffic Mode for a [Tag](#)
+
+    ![BW Map Traffic Start](https://user-images.githubusercontent.com/90460540/159091962-32ce8055-b443-4d15-859b-f5a8952fba06.PNG)
+    * Single-click on any [Tags](#) that the original [Tag](#) will check for controlling the new [Traffic Stop](#).
+                
+    Image: Add a [Tag](#) to the [Locklist](#)
+
+    ![BW Traffic Add](https://user-images.githubusercontent.com/90460540/159091973-adedc819-bbb9-4271-bf68-6f592eb70226.PNG)
+    * Single-click on the original [Tag](#) to exit Traffic Mode.
+                
+    Image: Exit Traffic Mode and see the New Traffic Stop
+
+    ![BW traffic New](https://user-images.githubusercontent.com/90460540/159091984-d31b1bc6-7ffc-4dd4-8d7b-1de9bac41006.PNG)
+    * You can see the new [Traffic Stop](#) in the [Traffic Status](#) area of the Dashboard.
+                
+    Image: Traffic Status showing a new [Traffic Stop](#)
+
+    ![BW Traffic Status New Example](https://user-images.githubusercontent.com/90460540/159092108-9c26fe61-2590-4182-a188-a78b659217b0.PNG)
+***
