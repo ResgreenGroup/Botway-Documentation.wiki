@@ -1,1 +1,1 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Tutorials](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Communication Standards](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
