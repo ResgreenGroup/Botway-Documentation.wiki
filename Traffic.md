@@ -71,26 +71,12 @@ BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple cli
                 ![TrafficLightRed](https://user-images.githubusercontent.com/90460540/159684117-c175a410-6242-4c70-ab5a-c25fa5467b69.png)
 
     2. All **Traffic Stops**
-* To exit Traffic Mode you single-click on the original [Tag](#) that started Traffic Mode.
-* Below is a Step-by-Step example of creating a new [Traffic Group](#)
-    * Double-click on the [Tag](#) that you want to become a [Traffic Stop](#).
+* All **Traffic Stops** are shown in the [Traffic Status]() area of the [Dashboard]().
+* There are 4 states here as well that directly correspond to the individual **Traffic Stops** icon colors.
+* The [Tag]() number in the first column of the table is the **Traffic Stop**.
+* Additional columns in that same row are used to list the dependent [Tags]() that form the **Locklist**.
                 
-    Image: Entering Traffic Mode for a [Tag](#)
+Image: The [Traffic Status]() Table
 
-    ![BW Map Traffic Start](https://user-images.githubusercontent.com/90460540/159091962-32ce8055-b443-4d15-859b-f5a8952fba06.PNG)
-    * Single-click on any [Tags](#) that the original [Tag](#) will check for controlling the new [Traffic Stop](#).
-                
-    Image: Add a [Tag](#) to the [Locklist](#)
-
-    ![BW Traffic Add](https://user-images.githubusercontent.com/90460540/159091973-adedc819-bbb9-4271-bf68-6f592eb70226.PNG)
-    * Single-click on the original [Tag](#) to exit Traffic Mode.
-                
-    Image: Exit Traffic Mode and see the New Traffic Stop
-
-    ![BW traffic New](https://user-images.githubusercontent.com/90460540/159091984-d31b1bc6-7ffc-4dd4-8d7b-1de9bac41006.PNG)
-    * You can see the new [Traffic Stop](#) in the [Traffic Status](#) area of the Dashboard.
-                
-    Image: Traffic Status showing a new [Traffic Stop](#)
-
-    ![BW Traffic Status New Example](https://user-images.githubusercontent.com/90460540/159092108-9c26fe61-2590-4182-a188-a78b659217b0.PNG)
+![BW Traffic Status New Example](https://user-images.githubusercontent.com/90460540/159092108-9c26fe61-2590-4182-a188-a78b659217b0.PNG)
 ***
