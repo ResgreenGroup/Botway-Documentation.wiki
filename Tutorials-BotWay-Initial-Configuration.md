@@ -26,41 +26,108 @@ In order to change the default password or edit tags, triggers, etc you need to 
 ![LoginPasswordChange](https://user-images.githubusercontent.com/90460540/158838345-d942a77e-ca41-40d5-a784-e33634917411.PNG)
 ***
 
-### Step 2. Mosquitto Broker Install <a name="Mosquitto">Instructions</a>
+### Step 2. Changing Properties and <a name="PropsSettings">Settings</a>
 
-1. Download Mosquitto Broker from the link below
-    - [https://mosquitto.org/download/](https://mosquitto.org/download/)
-    - Select the appropriate version (probably windows x64)
-2. Install the Mosquitto broker software
-    - No settings need to be changed
-3. Open and edit the mosquitto.conf file
-    - Usual location: C:\Program Files\mosquitto\
-    - We need to edit our file to have the following lines uncommented or added.
-         - NOTE: The default file is very long but it is all commented out. You can choose to just copy and paste the settings below overwriting everything or just add the 3 lines below under the section titled Listeners
-         - ```
-           listener 1883 0.0.0.0
-           protocol mqtt
-           allow_anonymous true
-           ```
-    - Save this file
-4. Open services (windows only) to restart the Mosquitto broker manually to get the updated configuration
+#### Changing Settings
+BotWay has a graphical settings menu that can safely edit many of the properties stored in "botway.properties". If you prefer to change the file manually skip this section. However we recommend using the settings menu.
+#### 1. Make sure you are logged in as Admin. The Login menu is located under File/Login.
+![BotwayLoginAdminSuccess](https://user-images.githubusercontent.com/90460540/158839544-976f8cbf-f72b-4867-9329-48d4f241f1fe.PNG)
+#### 2. Click Settings under File/Settings
+![BotwaySettingsDefault](https://user-images.githubusercontent.com/90460540/158839791-8fa42a44-198f-4ecb-9c85-6be093c2b0c4.PNG)
+#### 3. Change the Settings
+Below is an explanation for each of the settings you can control from the settings menu.
+* Logo Image
+    * You can change the Logo that is displayed in the upper section of BotWay.
+* Map Image
+    * You can change the Map image that is displayed behind your Tags on the Dashboard Tab.
+    * Instructions here: [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Map-Images)
+* Colors
+    * You can change the Color of the text for Vehicles(robots) and Tags
+* Job Queue
+    * Completed Rows represents the number of Completed Jobs to be displayed at the top of the job queue.
+    * Colors can be set for the various Job statuses Queued, Active, Staged or Completed.
+* Monitor
+    * The Monitor Tab can be enabled or disabled by the Show Monitor setting.
+    * Lines controls the maximum number of lines to keep in the monitor window before throwing away the oldest messages (does NOT affect logs)
+* Logs
+    * Status Log Lines and Error Log Lines controls how many lines are visible in the log windows. The actual Log files do NOT truncate.
+* Login
+    * You can change the passwords for each access level under the Login section. You must type the new password and confirm it.
+    * The OK button will be greyed out if the new password and confirmation do NOT match.
+    * More Information: [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Setting-Access-Level-Passwords)
 
-Image: Screenshot of Services in Windows to confirm Mosquitto Broker is running
 
-![Screenshot of Services in Windows to confirm Mosquitto Broker is running](https://user-images.githubusercontent.com/73597118/158651367-8f8c71d8-3e98-4b2c-93f0-c4cd28656b73.png)
-***
-
-### Step 3. MQTT Explorer Install <a name="Explorer">Instructions</a>
-
-1. Download and install MQTT Explorer
-    - https://github.com/thomasnordquist/MQTT-Explorer/releases/download/v0.3.5/MQTT-Explorer-Setup-0.3.5.exe
-2. Start MQTT Explorer
-    ![MqttExplorerSetup1](https://user-images.githubusercontent.com/73597118/158654301-f021764c-dd20-4c4c-b219-4f4fa615a7ec.png)
-    - Be sure to fill in a Name for the connection, the Host IP (if MQTT explorer is running on the same computer as Mosquitto Broker or your Custom Broker you can use localhost or 127.0.0.1 for the host address)
-        - Hit connect
-             - You should now be connected to your MQTT broker and see $SYS
-             ![MqttExplorerSetup2](https://user-images.githubusercontent.com/73597118/158654331-9dab2f7f-7d71-4b5b-b84f-fe14c3bbf483.png)
-             - All new MQTT messages, topics, etc will show up here in explorer.
-             - You can select a topic by clicking on it to view more data. More extensive video guide for MQTT Explorer here:
-                 - [http://mqtt-explorer.com/video.mp4](http://mqtt-explorer.com/video.mp4)
+#### Changing the "botway.properties" File
+1. "botway.properties" is an XML file used to control the configuration of Botway. Some items are also controllable via the File/Settings menu in Botway. You can edit either way.
+    - NOTE: If you manually edit the file, outside of Botway, please restart Botway to see your changes reflected.
+    - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\botway.properties
+    - Default file: 
+    - ```
+      <properties rev="1">
+          <cheatCode>1</cheatCode>
+          <monitor>true</monitor>
+          <monitorLimit>300</monitorLimit>
+          <statusLogDisplayLines>55</statusLogDisplayLines>
+          <errorLogDisplayLines>55</errorLogDisplayLines>
+          <zoom>0.89</zoom>
+          <mainRightSplit>1128</mainRightSplit>
+          <logo>images\Logo.png</logo>
+          <image>images\layout-3a.png</image>
+          <mapHeaderColor>-16776961</mapHeaderColor>
+          <mapFooterColor>-10066330</mapFooterColor>
+          <jobsCompletedRows>5</jobsCompletedRows>
+          <jobsQueuedColor>-3355444</jobsQueuedColor>
+          <jobsActiveColor>-16711936</jobsActiveColor>
+          <jobsStagedColor>-3342592</jobsStagedColor>
+          <jobsCompletedColor>-6710887</jobsCompletedColor>
+          <asar>true</asar>
+          <asarRows>2</asarRows>
+          <asarColumns>8</asarColumns>
+          <asarInColor>-3342388</asarInColor>
+          <asarOutColor>-3355393</asarOutColor>
+          <mqtt>
+              <host>127.0.0.1</host>
+              <port>1883</port>
+	      <user/>
+	      <pass/>
+          </mqtt>
+          <robotInfo>
+	      <robot>
+	          <type>AGV</type>
+	      </robot>
+	      <robot>
+		  <type>AMR</type>
+	      </robot>
+	      <robot>
+		  <type>BigBuddy</type>
+	      </robot>
+	      <robot>
+		  <type>PullBuddy</type>
+	      </robot>
+	      <robot>
+		  <type>LilBuddy</type>
+	      </robot>
+	      <robot>
+		  <type>Fred</type>
+	      </robot>
+          </robotInfo>
+          <deviceInfo>
+	      <devi ce>
+		  <type>Button</type>
+	      </device>
+	      <device>
+		  <type>StackLight</type>
+	      </device>
+	      <device>
+		  <type>LedBar</type>
+	      </device>
+	      <device>
+		  <type>Lift</type>
+	      </device>
+	      <device>
+		  <type>ProxSensor</type>
+	      </device>
+          </deviceInfo>
+      </properties> 
+      ```
 ***
