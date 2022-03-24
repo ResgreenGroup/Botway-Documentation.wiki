@@ -31,6 +31,17 @@
   * [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
 </details>
 
+## [Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories)
+<details>
+  <summary>More</summary>
+
+  * [Pushbutton](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-Pushbutton)
+  * [Stacklight](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-Stacklight)
+  * [Scissor Lift](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-ScissorLift)
+  * [Proximity Sensor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-ProxSensor)
+  * [Foot Pedal](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-FootPedal)
+</details>
+
 ## [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
 <details>
   <summary>More</summary>
