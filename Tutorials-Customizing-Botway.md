@@ -1,21 +1,21 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Tutorials](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials)->[Customizing Botway](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway)
 
 ## Summary
-BotWay let's the user add and customize [Tags](), [Traffic Stops](), [Routes](), [Triggers]() and [Cycles](). Below are tutorials for each of the customizable items in BotWay. If you are instead looking for an explanation of how [Tags]() and [Routes]() correlate you should visit the individual pages for those topics. Below are guided tutorials for the most common actions done in BotWay by users.
+BotWay let's the user add and customize [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags), [Traffic Stops](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic), [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes), [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) and [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles). Below are tutorials for each of the customizable items in BotWay. If you are instead looking for an explanation of how [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) correlate you should visit the individual pages for those topics. Below are guided tutorials for the most common actions done in BotWay by users.
 
 ### Adding Tags to the <a name="AddTagsMap">Map</a>
-To add new [Tags] to BotWay users will use the [Map Display]() on the [Dashboard]() in Edit Mode and use the "Add Tags" button.
-1. Login in as Admin under [Files]() on the [Toolbar]().
+To add new [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to BotWay users will use the [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display) on the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) in Edit Mode and use the "Add Tags" button.
+1. Login in as Admin under [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) on the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar).
 2. Enter Edit Mode and click on the Add Tags button.
-3. Enter new [Tag]() numbers into the dialog box.
-    * [Tags](#) can be added individually, comma separated or using multiple lines. Example Below:
+3. Enter new [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) numbers into the dialog box.
+    * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) can be added individually, comma separated or using multiple lines. Example Below:
     * Image: Adding Tags Example
 
     ![BW Add Tag](https://user-images.githubusercontent.com/90460540/159040751-c15f7d8d-35a6-48ae-b418-ebbfbae281b0.PNG)
-4. Click OK and then return to the [Map Display]().
-5. New [Tags]() are added to the Dock or directly onto the map and can be moved by dragging them around with the mouse.
-6. The text label for the tags can be rotated around by right clicking a [Tag]().
-7. When you are done placing and arranging [Tags]() hit Save on the [Map Display Toolbar]() to exit Edit Mode and save your new [Tags](). 
+4. Click OK and then return to the [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display).
+5. New [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) are added to the Dock or directly onto the map and can be moved by dragging them around with the mouse.
+6. The text label for the tags can be rotated around by right clicking a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags).
+7. When you are done placing and arranging [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) hit Save on the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar) to exit Edit Mode and save your new [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). 
 ***
 
 ### Creating Traffic <a name="CreateTraffic">Stops</a>
