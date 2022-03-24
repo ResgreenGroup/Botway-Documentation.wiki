@@ -19,10 +19,13 @@ To add new [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tag
 ***
 
 ### Creating Traffic <a name="CreateTraffic">Stops</a>
-1.
-2.
-3.
-4.
+To add new [Traffic Stops](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic) to BotWay users will use the [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display) on the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) in Edit Mode and double click on a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to edit it.
+1. Login in as Admin under [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) on the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar).
+2. Enter Edit Mode and double-click on the [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) that will be the new Traffic Stop.
+3. Double-click on any other dependent [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to add them to the Locklist.
+4. Double-click on the original [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to exit the edit mode for Traffic.
+5. Confirm the icon for the [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) has changed and it is added to the [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#CheckingTraffic) display.
+6. For more details and a picture guide visit this page: [https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
 ***
 
 ### Adding Tags to <a name="AddTagsRoute">Routes</a>
