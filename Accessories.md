@@ -1,4 +1,4 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories)
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)
 
 ## Summary
 BotWay is able to communicate with accessory devices via MQTT and following our custom [communication protocol](). RGGI has made several wireless accessory devices that can be added directly to BotWay. Below is a list of the accessories available currently and links to more information about them.
