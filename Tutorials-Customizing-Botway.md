@@ -12,7 +12,7 @@ To add new [Tags] to BotWay users will use the [Map Display]() on the [Dashboard
     * Image: Adding Tags Example
 
     ![BW Add Tag](https://user-images.githubusercontent.com/90460540/159040751-c15f7d8d-35a6-48ae-b418-ebbfbae281b0.PNG)
-4. Click OK and then return to the [Map Display}().
+4. Click OK and then return to the [Map Display]().
 5. New [Tags]() are added to the Dock or directly onto the map and can be moved by dragging them around with the mouse.
 6. The text label for the tags can be rotated around by right clicking a [Tag]().
 7. When you are done placing and arranging [Tags]() hit Save on the [Map Display Toolbar]() to exit Edit Mode and save your new [Tags](). 
