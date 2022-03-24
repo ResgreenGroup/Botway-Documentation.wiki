@@ -4,46 +4,60 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 BotWay is able to communicate with accessory devices via MQTT and following our custom [communication protocol](). RGGI has made several wireless accessory devices that can be added directly to BotWay. Below is a list of the accessories available currently and links to more information about them.
 
 ### Wireless <a name="Pushbutton">Pushbuttons</a>
-1. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-2. Suspendisse scelerisque, nunc id tempor ultricies, mauris augue posuere augue, ut porttitor odio est ut velit.
-3. Sed ut odio finibus, volutpat leo vitae, convallis ipsum. Proin sit amet massa lorem.
-4. Praesent sit amet convallis ex. Pellentesque maximus, quam quis iaculis eleifend, velit tortor feugiat lacus, ut iaculis nisl lectus non dui.
-5. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
-6. Suspendisse tincidunt metus metus, a mollis dui feugiat ut.
+BotWay uses wireless buttons to add Jobs to the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue), Release a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from a Hold/Wait or [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) an Action.
+
+Image:
+
+
+1. Buttons can be configured in 1-4 buttons per button box.
+2. Buttons are added to BotWay using the Edit Buttons button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
+3. Link to Device Page: [Wireless Pushbutton Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton)
+4. Link to Store Page: [Wireless Pushbutton RGGI Store](https://resgreengroup.com)
 ***
 
 ### Wireless <a name="Stacklights">Stacklights</a>
-1. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-2. Suspendisse scelerisque, nunc id tempor ultricies, mauris augue posuere augue, ut porttitor odio est ut velit.
-3. Sed ut odio finibus, volutpat leo vitae, convallis ipsum. Proin sit amet massa lorem.
-4. Praesent sit amet convallis ex. Pellentesque maximus, quam quis iaculis eleifend, velit tortor feugiat lacus, ut iaculis nisl lectus non dui.
-5. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
-6. Suspendisse tincidunt metus metus, a mollis dui feugiat ut.
+BotWay uses wireless Stacklights to signal statuses, warnings, or other custom patterns when [Trigger Actions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) are sent to it from BotWay.
+
+Image:
+
+
+1. Stacklights have 3 lit sections Red, Yellow and Green as well as a Piezo Buzzer.
+2. Stacklights are added to BotWay using [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) that have actions that target the Stacklight.
+3. Link to Device Page: [Wireless Stacklight Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Stacklight)
+4. Link to Store Page: [Wireless Stacklight RGGI Store](https://resgreengroup.com)
 ***
 
 ### Wireless <a name="ScissorLift">Scissor Lifts</a>
-1. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-2. Suspendisse scelerisque, nunc id tempor ultricies, mauris augue posuere augue, ut porttitor odio est ut velit.
-3. Sed ut odio finibus, volutpat leo vitae, convallis ipsum. Proin sit amet massa lorem.
-4. Praesent sit amet convallis ex. Pellentesque maximus, quam quis iaculis eleifend, velit tortor feugiat lacus, ut iaculis nisl lectus non dui.
-5. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
-6. Suspendisse tincidunt metus metus, a mollis dui feugiat ut.
+BotWay can control wireless scissor lifts using [Trigger Actions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers). Lifts can be controlled to go to fully extended, fully retracted or to a set percentage of the total height of the lift.
+
+Image:
+
+
+1. Scissor Lifts have their own internal power supply that powers the Lift without being tethered to a [Robot]().
+2. Link to Device Page: [Wireless Scissor Lift Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton)
+3. Link to Store Page: [Wireless Scissor Lift RGGI Store](https://resgreengroup.com)
 ***
 
 ### Wireless <a name="ProxSensor">Proximity Sensors</a>
-1. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-2. Suspendisse scelerisque, nunc id tempor ultricies, mauris augue posuere augue, ut porttitor odio est ut velit.
-3. Sed ut odio finibus, volutpat leo vitae, convallis ipsum. Proin sit amet massa lorem.
-4. Praesent sit amet convallis ex. Pellentesque maximus, quam quis iaculis eleifend, velit tortor feugiat lacus, ut iaculis nisl lectus non dui.
-5. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
-6. Suspendisse tincidunt metus metus, a mollis dui feugiat ut.
+BotWay uses wireless buttons to add Jobs to the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue), Release a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from a Hold/Wait or [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) an Action.
+
+Image:
+
+
+1. Buttons can be configured in 1-4 buttons per button box.
+2. Buttons are added to BotWay using the Edit Buttons button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
+3. Link to Device Page: [Wireless Pushbutton Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton)
+4. Link to Store Page: [Wireless Pushbutton RGGI Store](https://resgreengroup.com)
 ***
 
 ### Wireless <a name="FootPedal">Foot Pedals</a>
-1. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-2. Suspendisse scelerisque, nunc id tempor ultricies, mauris augue posuere augue, ut porttitor odio est ut velit.
-3. Sed ut odio finibus, volutpat leo vitae, convallis ipsum. Proin sit amet massa lorem.
-4. Praesent sit amet convallis ex. Pellentesque maximus, quam quis iaculis eleifend, velit tortor feugiat lacus, ut iaculis nisl lectus non dui.
-5. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.
-6. Suspendisse tincidunt metus metus, a mollis dui feugiat ut.
+BotWay uses wireless buttons to add Jobs to the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue), Release a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from a Hold/Wait or [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) an Action.
+
+Image:
+
+
+1. Buttons can be configured in 1-4 buttons per button box.
+2. Buttons are added to BotWay using the Edit Buttons button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
+3. Link to Device Page: [Wireless Pushbutton Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton)
+4. Link to Store Page: [Wireless Pushbutton RGGI Store](https://resgreengroup.com)
 ***
