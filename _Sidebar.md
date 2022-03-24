@@ -68,15 +68,15 @@
 * <details>
     <summary>More</summary>
   
-    ### [Initial Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration)
+    ### Initial Setup
     * <details>
       <summary>Steps Here</summary>
 
-      1. Downloads and Install
+      1. [Downloads and Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install)
          * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Java)
          * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Mosquitto)
          * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Explorer)
-      2. BotWay Initial Configuration
+      2. [BotWay Initial Configuration](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration)
          * [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#AccessLevels)
          * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#PropsSettings)
          * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#MapImages)
