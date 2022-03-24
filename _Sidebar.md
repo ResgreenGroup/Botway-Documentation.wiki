@@ -40,6 +40,9 @@
   * [Best Practices](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#BestPractices)
 </details>
 
+## [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
+
+
 ## [Communication Standards](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
 <details>
   <summary>More</summary>
