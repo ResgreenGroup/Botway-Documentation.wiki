@@ -42,6 +42,7 @@
 
 ## [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
 
+## [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
 
 ## [Communication Standards](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
 <details>
