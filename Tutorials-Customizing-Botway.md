@@ -30,24 +30,90 @@ To add new [Traffic Stops](https://github.com/ResgreenGroup/Botway-Documentation
 ***
 
 ### Adding Tags to <a name="AddTagsRoute">Routes</a>
-1.
-2.
-3.
-4.
+Currently to create [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) users must edit the routeData.xml file manually. This is due to the Commands users can add to the route varying. The routeData.xml file is located in the data folder of your BotWay version. [XML](https://www.w3schools.com/xml/xml_whatis.asp) is a type of markup language used by BotWay in multiple files to help it organize and save data. The typical format of the routeData.xml is shown below:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<routeList rev="1">
+	<route id="routeNumberHere">
+		<tag id="tagNumberHere">
+			<cmd>
+				<PullBuddy>{route:"10",tag:"100",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
+				<Fred>{route:"10",tag:"100",maneuver:"2",feature:"0",laser:"0",speed:"1",direction:"2"}</Fred>
+			</cmd>
+		</tag>
+        </route>
+</routeList>
+```
+Items are broken into xml tags with ids or data nested in between the tags. To create your own route follow the steps below
+1. Open the routeData.xml file and edit it.
+2. All routes must be located between the opening and closing routeList tags like so:
+```
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<routeList rev="1">
+	<route id="route1">
+        </route>
+        <route id="route2">
+        </route>
+        <route id="route3">
+        </route>
+</routeList>
+```
+    * Multiple routes can exist in the routeData.xml file, but they all are part of 1 routeList.
+3. All routes must have an id that matches the actual route name.
+4. [Tags]() are next in the hierarchy and are placed between the opening and closing tags of a route like so:
+```
+<route id="10">
+		<tag id="100">
+		</tag>
+		<tag id="105">
+		</tag>
+		<tag id="107">
+		</tag>
+		<tag id="108">
+		</tag>
+		<tag id="217">
+		</tag>
+		<tag id="110">
+		</tag>
+		<tag id="115">
+		</tag>
+		<tag id="120">
+		</tag>
+		
+	</route>
+```
+5. All tag id's must match the real [Tag]() numbers used for waypoints or RFID tags and the tags must be between the opening and closing tags of their route.
+6. Save the file overwriting the existing one.
 ***
 
 ### Adding Commands to <a name="AddCmdRoute">Routes</a>
-1.
-2.
-3.
-4.
+After you have a [Route]() populated with your [Tags]() you can set commands for BotWay to send to a [Robot]() that arrives at that Tag/Route combination while running. Again this is done by manually editing the routeData.xml file. Commands are placed between the opening and closing tags of a [Tag]() in a [Route]().
+1. Open the routeData.xml file and edit it.
+2. Locate a [Tag]() within a [Route]() that you will be adding your commands to.
+3. In between the opening and closing tags of the [Tag]() add cmd tags like so:
+```
+<route id="10">
+		<tag id="100">
+			<cmd>
+				<PullBuddy>{route:"10",tag:"100",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
+				<PullBuddy>{route:"10",tag:"100",tapeSide:"R",fScan:"0",rScan:"0",speed:"400",direction:"F",pin:"U",action:"N",value:"0"}</PullBuddy>
+				<Fred>{route:"10",tag:"100",maneuver:"2",feature:"0",laser:"0",speed:"1",direction:"2"}</Fred>
+			</cmd>
+		</tag>
+</route>
+```
+    * The above example shows 3 cmds that will be sent when a [Robot]() arrives at [Tag]() 100 while on [Route]() 10.
+    * Two commands will only be sent to PullBuddy robots and One command will be sent to Fred robots located at that Tag/Route combination.
+    * Single commands be used or if Multiple commands are used they are sent in sequential order.
+4. Save the file and exit
 ***
 
 ### Adding BotWay <a name="AddAccessories">Accessories</a>
-1.
-2.
-3.
-4.
+1. Link to Pushbutton Setup instructions: [Pushbutton BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-Pushbutton#SetupBotWay)
+2. Link to Stacklight Setup instructions: [Stacklight BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-Stacklight#SetupBotWay)
+3. Link to Scissor Lift Setup instructions: [Scissor Lift BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-ScissorLift#SetupBotWay)
+4. Link to Proximity Sensor Setup instructions: [Proximity Sensor BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-ProxSensor#SetupBotWay)
+5. Link to Foot Pedal Setup instructions: [Foot Pedal BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-FootPedal#SetupBotWay)
 ***
 
 ### Adding Conditional <a name="AddTriggers">Triggers</a>
