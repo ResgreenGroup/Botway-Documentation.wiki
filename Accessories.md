@@ -58,6 +58,6 @@ Image:
 
 1. Foot pedals can be configured in 1-4 pedals per pedal box.
 2. Foot pedals are added to BotWay using the Edit Buttons button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
-3. Link to Device Page: [Wireless Foot Pedal Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton)
+3. Link to Device Page: [Wireless Foot Pedal Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-FootPedal)
 4. Link to Store Page: [Wireless Foot Pedal RGGI Store](https://resgreengroup.com)
 ***
