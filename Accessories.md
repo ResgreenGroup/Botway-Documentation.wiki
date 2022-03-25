@@ -39,25 +39,25 @@ Image:
 ***
 
 ### Wireless <a name="ProxSensor">Proximity Sensors</a>
-BotWay uses wireless buttons to add Jobs to the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue), Release a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from a Hold/Wait or [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) an Action.
+BotWay utilizes IR Proximity Sensors to [Trigger] actions for other connected devices or control [Traffic]() for [Tags](). IR Proximity Sensors talk wirelessly over MQTT to BotWay and can be used to detect People entering or staying in a zone. 
 
 Image:
 
 
-1. Buttons can be configured in 1-4 buttons per button box.
-2. Buttons are added to BotWay using the Edit Buttons button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
-3. Link to Device Page: [Wireless Pushbutton Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton)
-4. Link to Store Page: [Wireless Pushbutton RGGI Store](https://resgreengroup.com)
+1. Proximity Sensors have a range of up to 20 feet (6 meters) 110° x 70° detection range.
+2. Sensors are added to BotWay using the Edit Triggers button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
+3. Link to Device Page: [Wireless Proximity Sensor Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ProxSensor)
+4. Link to Store Page: [Wireless Proximity Sensor RGGI Store](https://resgreengroup.com)
 ***
 
 ### Wireless <a name="FootPedal">Foot Pedals</a>
-BotWay uses wireless buttons to add Jobs to the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue), Release a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from a Hold/Wait or [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) an Action.
+BotWay uses wireless foot pedals to add Jobs to the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue), Release a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from a Hold/Wait or [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) an Action.
 
 Image:
 
 
-1. Buttons can be configured in 1-4 buttons per button box.
-2. Buttons are added to BotWay using the Edit Buttons button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
-3. Link to Device Page: [Wireless Pushbutton Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton)
-4. Link to Store Page: [Wireless Pushbutton RGGI Store](https://resgreengroup.com)
+1. Foot pedals can be configured in 1-4 pedals per pedal box.
+2. Foot pedals are added to BotWay using the Edit Buttons button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
+3. Link to Device Page: [Wireless Foot Pedal Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton)
+4. Link to Store Page: [Wireless Foot Pedal RGGI Store](https://resgreengroup.com)
 ***
