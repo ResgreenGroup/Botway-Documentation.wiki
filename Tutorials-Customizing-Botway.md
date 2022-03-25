@@ -34,14 +34,14 @@ Currently to create [Routes](https://github.com/ResgreenGroup/Botway-Documentati
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <routeList rev="1">
-	<route id="routeNumberHere">
-		<tag id="tagNumberHere">
-			<cmd>
-				<PullBuddy>{route:"10",tag:"100",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
-				<Fred>{route:"10",tag:"100",maneuver:"2",feature:"0",laser:"0",speed:"1",direction:"2"}</Fred>
-			</cmd>
-		</tag>
-        </route>
+  <route id="routeNumberHere">
+    <tag id="tagNumberHere">
+      <cmd>
+        <PullBuddy>{route:"10",tag:"100",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
+	<Fred>{route:"10",tag:"100",maneuver:"2",feature:"0",laser:"0",speed:"1",direction:"2"}</Fred>
+      </cmd>
+    </tag>
+  </route>
 </routeList>
 ```
 Items are broken into xml tags with ids or data nested in between the tags. To create your own route follow the steps below
@@ -50,12 +50,12 @@ Items are broken into xml tags with ids or data nested in between the tags. To c
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <routeList rev="1">
-	<route id="route1">
-        </route>
-        <route id="route2">
-        </route>
-        <route id="route3">
-        </route>
+  <route id="route1">
+  </route>
+  <route id="route2">
+  </route>
+  <route id="route3">
+  </route>
 </routeList>
 ```
     * Multiple routes can exist in the routeData.xml file, but they all are part of 1 routeList.
@@ -63,24 +63,23 @@ Items are broken into xml tags with ids or data nested in between the tags. To c
 4. [Tags]() are next in the hierarchy and are placed between the opening and closing tags of a route like so:
 ```
 <route id="10">
-		<tag id="100">
-		</tag>
-		<tag id="105">
-		</tag>
-		<tag id="107">
-		</tag>
-		<tag id="108">
-		</tag>
-		<tag id="217">
-		</tag>
-		<tag id="110">
-		</tag>
-		<tag id="115">
-		</tag>
-		<tag id="120">
-		</tag>
-		
-	</route>
+  <tag id="100">
+  </tag>
+  <tag id="105">
+  </tag>
+  <tag id="107">
+  </tag>
+  <tag id="108">
+  </tag>
+  <tag id="217">
+  </tag>
+  <tag id="110">
+  </tag>
+  <tag id="115">
+  </tag>
+  <tag id="120">
+  </tag>		
+</route>
 ```
 5. All tag id's must match the real [Tag]() numbers used for waypoints or RFID tags and the tags must be between the opening and closing tags of their route.
 6. Save the file overwriting the existing one.
@@ -93,13 +92,13 @@ After you have a [Route]() populated with your [Tags]() you can set commands for
 3. In between the opening and closing tags of the [Tag]() add cmd tags like so:
 ```
 <route id="10">
-		<tag id="100">
-			<cmd>
-				<PullBuddy>{route:"10",tag:"100",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
-				<PullBuddy>{route:"10",tag:"100",tapeSide:"R",fScan:"0",rScan:"0",speed:"400",direction:"F",pin:"U",action:"N",value:"0"}</PullBuddy>
-				<Fred>{route:"10",tag:"100",maneuver:"2",feature:"0",laser:"0",speed:"1",direction:"2"}</Fred>
-			</cmd>
-		</tag>
+  <tag id="100">
+    <cmd>
+      <PullBuddy>{route:"10",tag:"100",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
+      <PullBuddy>{route:"10",tag:"100",tapeSide:"R",fScan:"0",rScan:"0",speed:"400",direction:"F",pin:"U",action:"N",value:"0"}</PullBuddy>
+      <Fred>{route:"10",tag:"100",maneuver:"2",feature:"0",laser:"0",speed:"1",direction:"2"}</Fred>
+    </cmd>
+  </tag>
 </route>
 ```
     * The above example shows 3 cmds that will be sent when a [Robot]() arrives at [Tag]() 100 while on [Route]() 10.
