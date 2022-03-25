@@ -1,7 +1,7 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories)->[Stacklight](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-Stacklight)
 
 ## Summary
-Stacklights feature 3 colored LED sections (Red, Yellow and Green) as well as a Piezo Buzzer. Stacklight segments and the buzzer can be controlled with preset patterns or directly controlled with [Triggers](). Stacklights are available with a battery add-on to allow the to be placed anywhere within network range without needing a dedicated powerline. Stacklights are also 12V compatible and can be powered from a standard 12V car/forklight power jack with an adapter cable.
+Stacklights feature 3 colored LED sections (Red, Yellow and Green) as well as a Piezo Buzzer. Stacklight segments and the buzzer can be controlled with preset patterns or directly controlled with [Triggers](). Stacklights are available with a battery add-on to allow the to be placed anywhere within network range without needing a dedicated powerline. Stacklights are also 12V compatible and can be powered from a standard 12V car/forklight power jack with an adapter cable. Firmware is updateable OTA and configured easily through an Internet Browser.
 
 ### Setting Up for Use with <a name="SetupBotWay">BotWay</a>
 1. Turn on the device while holding down the AP button to perform a factory reset.
