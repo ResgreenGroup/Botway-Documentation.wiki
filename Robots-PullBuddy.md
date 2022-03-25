@@ -1,4 +1,4 @@
-<table style="border-style:inset;"><tr><td>
+<table style="border-style:inset; border: 1px solid black;"><tr><td>
     <img src="https://user-images.githubusercontent.com/73597118/160140081-5a4f960d-bd0a-49f2-9c38-2b281b3ac16a.jpg" />
 </td></tr></table>
 
