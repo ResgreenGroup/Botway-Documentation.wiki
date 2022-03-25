@@ -3,9 +3,6 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ## Summary
 Pushbuttons are a common device used to control Industrial Equipment. Normally this involves having an electrician or PLC programmer setup an integrated system just to get 1 button working. RGGI's Wireless Pushbuttons work with BotWay over MQTT and be used to signal [Robots](), Start Jobs, Pause/Resume Staging areas, and much more. Pushbuttons can be configured for use with BotWay or just base MQTT communication. Firmware is updateable OTA and configured easily through an Internet Browser.
 
-<img align="right" width="40%" src="https://user-images.githubusercontent.com/73597118/160162912-be5bfc58-88ab-47a6-8cab-2aaaa4b1715e.jpg">
-<img width="40%" src="https://user-images.githubusercontent.com/73597118/160163156-cf28c8dc-d8e3-4f10-8a35-f7536ad695e6.jpg">
-
 ### Setting Up for Use with <a name="SetupBotWay">BotWay</a>
 1. Turn on the device while holding down the AP button to perform a factory reset.
 2. Power off the device and let go of the AP button.
