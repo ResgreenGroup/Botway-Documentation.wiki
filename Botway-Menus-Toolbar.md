@@ -4,7 +4,7 @@ Botway's [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Bo
 
 Image:
 
-![BWToolbar](https://user-images.githubusercontent.com/90460540/158873325-5bdc9288-b289-4a29-b6b7-6ccf33bea6b4.PNG)
+![BWToolbar Shadow](https://user-images.githubusercontent.com/90463213/160254408-84941072-ee0a-44df-bb29-b4d9b8eb5d8f.png)
 ***
 
 ### <a name="Files">Files</a>
