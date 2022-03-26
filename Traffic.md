@@ -29,7 +29,9 @@ BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple cli
     Image: Add a [Tag](#) to the [Locklist](#)
     ![BW Traffic Add](https://user-images.githubusercontent.com/90460540/159091973-adedc819-bbb9-4271-bf68-6f592eb70226.PNG)
     * Single-click on the original [Tag](#) to exit Traffic Mode.
-                
+     
+    ![BW Traffic Add Shadow](https://user-images.githubusercontent.com/90463213/160253038-0783b137-b6bd-41e7-be5c-29d6bb0668c9.png)
+           
     Image: Exit Traffic Mode and see the New Traffic Stop
 
     ![BW traffic New](https://user-images.githubusercontent.com/90460540/159091984-d31b1bc6-7ffc-4dd4-8d7b-1de9bac41006.PNG)
