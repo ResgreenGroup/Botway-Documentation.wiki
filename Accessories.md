@@ -29,7 +29,7 @@ Image:
 
 ### Wireless <a name="ScissorLift">Scissor Lifts</a>
 BotWay can control wireless scissor lifts using [Trigger Actions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers). Lifts can be controlled to go to fully extended, fully retracted or to a set percentage of the total height of the lift.
-<img align="right" width="40%" src="https://user-images.githubusercontent.com/73597118/160162912-be5bfc58-88ab-47a6-8cab-2aaaa4b1715e.jpg">
+<img align="right" width="40%" src="https://user-images.githubusercontent.com/90463213/160252492-a086b59e-040c-475c-aa16-97f14ac36c4a.png">
 <img width="40%" src="https://user-images.githubusercontent.com/90463213/160252275-8b207da0-64ad-4fa7-a6f2-afd440386fe9.png">
 
 1. Scissor Lifts have their own internal power supply that powers the Lift without being tethered to a [Robot]().
