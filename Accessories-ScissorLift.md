@@ -4,7 +4,8 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 The wireless Scissor Lift is a load handling attachment for [PullBuddy]() AGVs. The Scissor Lift can be controlled directly from BotWay via [Triggers]() from [Robots]() or other [Accessories]() connected to BotWay. Scissor Lift LHFs can be fully extended, retracted or set to a % of the overall height. Firmware is updateable OTA and configured easily through an Internet Browser.
 
 <img align="right" width="40%" src="https://user-images.githubusercontent.com/90463213/160252492-a086b59e-040c-475c-aa16-97f14ac36c4a.png">
-<img width="40%" src="https://user-images.githubusercontent.com/73597118/160163156-cf28c8dc-d8e3-4f10-8a35-f7536ad695e6.jpg">
+<img width="40%" src="https://user-images.githubusercontent.com/90463213/160252275-8b207da0-64ad-4fa7-a6f2-afd440386fe9.png
+">
 
 ### Setting Up for Use with <a name="SetupBotWay">BotWay</a>
 1. Turn on the device while holding down the AP button to perform a factory reset.
