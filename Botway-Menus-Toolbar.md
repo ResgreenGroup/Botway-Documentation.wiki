@@ -32,9 +32,9 @@ The Display Tab Bar controls which display is currently active. Displays take up
 
 Image: Monitor Selected
 
-![BW Monitor Select](https://user-images.githubusercontent.com/90460540/158874970-8ef0ddfc-ca93-4ea9-a1f7-e8c393746b42.PNG)
+![BW Monitor Select Shadow](https://user-images.githubusercontent.com/90463213/160255511-92171742-3e9f-468a-ba82-f80a8ba68c81.png)
 
 Image: Dashboard Selected
 
-![BW Dashboard Select](https://user-images.githubusercontent.com/90460540/158875112-11f16c3d-9e3f-470e-a48c-d4d6cdf8cdaa.PNG)
+![BW Dashboard Select Shadow](https://user-images.githubusercontent.com/90463213/160255518-98b00262-8278-4eb6-aaf7-edf8ef710ca8.png)
 ***
