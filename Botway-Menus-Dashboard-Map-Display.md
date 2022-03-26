@@ -76,7 +76,7 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
         * You can change the [Map](#) image in [Settings](#) while logged in as Admin.
         * Image: Example Map Image. NOTE: This example has a white background. You can use a transparent background for your map.
         
-        ![layout-3aWhiteBG](https://user-images.githubusercontent.com/73597118/158663554-abdd87a1-fbaf-4536-bc5a-fb2e0227f44c.png)
+        ![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
     * Tags
         * Docked Tags
             * When a new [Tag](#) is created it automatically is placed in the [Dock](#).
