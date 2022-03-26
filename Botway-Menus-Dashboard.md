@@ -27,7 +27,7 @@ Every [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 
 Image: Robot Tiles
 
-![BW Robot Tiles](https://user-images.githubusercontent.com/90460540/158883862-709a5c51-5b21-4dbe-9a5f-fc5b13cacc37.PNG)
+![BW Robot Tiles Shadow](https://user-images.githubusercontent.com/90463213/160255879-b191554b-3cde-4c74-8b8f-92b35ef4e92c.png)
 ***
 
 ### <a name="MapDisplay" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display">Map Display</a>
