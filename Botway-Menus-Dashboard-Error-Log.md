@@ -13,4 +13,4 @@ The [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botwa
 
 Image: Error Log Example
 
-![BW Error Log](https://user-images.githubusercontent.com/90460540/159362617-bbcdde52-9441-4818-b05f-ca13d7ce0990.PNG)
+![BW Error Log Shadow](https://user-images.githubusercontent.com/90463213/160257282-da948ced-344a-42e6-8786-43579c6e4a13.png)
