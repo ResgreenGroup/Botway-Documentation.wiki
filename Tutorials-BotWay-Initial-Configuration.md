@@ -181,6 +181,6 @@ Below is an explanation for each of the settings you can control from the settin
 2. Save the file and restart Botway.
 3. Look for the connection confirmation in the Monitor Tab
 
-![BotwayMqttConnect Success](https://user-images.githubusercontent.com/90460540/158850322-6cd73182-8c2a-4485-baff-ee73c82baeaa.PNG)
+![BotwayMqttConnectSuccess Shadow](https://user-images.githubusercontent.com/90463213/160251873-bc74f11a-e46e-4733-bed8-716e5032131c.png)
 
 ***
