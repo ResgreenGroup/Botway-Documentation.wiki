@@ -37,7 +37,8 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
             * [Tags](#) can be added individually, comma separated or using multiple lines. Example Below:
             * Image: Adding Tags Example
 
-            ![BW Add Tag](https://user-images.githubusercontent.com/90460540/159040751-c15f7d8d-35a6-48ae-b418-ebbfbae281b0.PNG)
+            
+            ![BW Add Tag Shadow](https://user-images.githubusercontent.com/90463213/160256770-f156183f-f39c-424e-a12f-02c45a59a55e.png)
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Remove Tags
             * The Remove Tags button opens a dialog box to enter [Tag](#) numbers to remove. 
