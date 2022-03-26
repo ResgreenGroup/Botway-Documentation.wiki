@@ -154,7 +154,7 @@ Below is an explanation for each of the settings you can control from the settin
 1. Create an image of your Tape/Map Layout in .png format.
     - Recommended Resolution for Maps should be 1250px x 700px, However Botway will leave your image aspect ratio as is so it will display, but may not fully fill in the screen space otherwise.
     - Example Map Below:
-        - ![layout-3aWhiteBG](https://user-images.githubusercontent.com/73597118/158663554-abdd87a1-fbaf-4536-bc5a-fb2e0227f44c.png)
+    -![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
 2. Add the image to the images folder in your Botway<Version Num> folder.
     - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\images\
     - ![MapSaveLocation](https://user-images.githubusercontent.com/73597118/158664136-ab1aaf38-c9d8-4618-8f5a-7665faa5dff7.PNG)
