@@ -10,4 +10,4 @@ Image: Robot Tiles
 ## Robot Tiles
 Image: Robot Tile Diagram
 
-![BW Robot Tile Single](https://user-images.githubusercontent.com/90460540/158884147-7165b228-061c-4de3-87e0-a589af92077a.PNG)
+![BW Robot Tile Single Shadow](https://user-images.githubusercontent.com/90463213/160256274-0e47f658-7af1-40c5-baea-39767a6c334d.png)
