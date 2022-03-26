@@ -22,7 +22,8 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
             * Image: Show Dock Checkbox
 
             
-            ![BW Show Dock Shadow](https://user-images.githubusercontent.com/90463213/160256591-142b46ee-ce1b-4a3a-a64f-f0d5ea694e82.png)
+             ![BW Show Dock Shadow](https://user-images.githubusercontent.com/90463213/160256628-661b115b-d790-40c9-88c4-2d645faceece.png)
+
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Zoom
             * The Zoom Selector changes the size of all [Tag](#) icons on the [Map](#). 
