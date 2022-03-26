@@ -37,11 +37,11 @@ The [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Bot
 
 Image: Map Display (No Active Vehicles)
 
-![BW Map View Empty](https://user-images.githubusercontent.com/90460540/159028976-709ae1b3-6738-4614-82ff-70b8bf4530f3.PNG)
+![BW Map View Empty Shadow](https://user-images.githubusercontent.com/90463213/160256074-6f8a7805-bb56-43e5-9e05-f0ae87789b30.png)
 
 Image: Map Display (Several Vehicles)
 
-![BW Map View Full](https://user-images.githubusercontent.com/90460540/159029459-4c03c99c-b88e-4640-bdfd-7b2a834eb904.PNG)
+![BW Map View Full Shadow](https://user-images.githubusercontent.com/90463213/160256077-1de513ab-224c-43cc-9f55-ad8572f8feba.png)
 ***
 
 ### <a name="StatusLog" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log">Status Log</a>
