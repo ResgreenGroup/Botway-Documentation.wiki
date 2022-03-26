@@ -159,7 +159,7 @@ Below is an explanation for each of the settings you can control from the settin
     - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\images\
     -![MapSaveLocation Shadow](https://user-images.githubusercontent.com/90463213/160251672-0fd1fbe8-bb81-4d7c-9984-c7f9cd6575ad.png)
 3. Change the map image under File/Settings in Botway to match your new map file name. 
-    - ![MapSettings](https://user-images.githubusercontent.com/73597118/158664556-7ac8a93e-7bfe-453c-9f75-a82fd335e2cc.PNG)
+    - ![MapSettings Shadow](https://user-images.githubusercontent.com/90463213/160251791-a8be4d87-e8dd-4780-b91f-c9cbee77b5af.png)
 4. Click OK to load your new map file as the background image in Botway.
     - NOTE: You must re-adjust your Tag locations on screen after changing your background image.
 ***
