@@ -22,7 +22,7 @@ Access Levels are used in Botway to limit the access to settings or features to 
 | Edit Cycle Defs. | :heavy_check_mark: | ❌ | ❌ |
 | Settings Menu | :heavy_check_mark: | ❌ | ❌ |
 
-In order to change the default password or edit tags, triggers, etc you need to login. The login menu is located under File/Login. The default Admin password is **RGGI!!**
+In order to change the default password or edit tags, triggers, etc you need to login as Admin. The login menu is located under File/Login. The default Admin password is **RGGI!!**
 
 1. Select Login
 
