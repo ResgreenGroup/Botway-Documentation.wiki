@@ -36,7 +36,7 @@ In order to change the default password, edit tags, triggers, etc you need to lo
 
 ![BotwayLoginAdminSuccess Shadow](https://user-images.githubusercontent.com/90463213/160250809-5b8b791f-5efa-45fb-89f5-dbb115bca84e.png)
 
-![BotwaySettingsMenu](https://user-images.githubusercontent.com/90460540/158838315-afff6b60-0524-4c87-9cce-cc502acb53f6.PNG)
+![BotwaySettingsMenu Shadow](https://user-images.githubusercontent.com/90463213/160250915-420442ee-fdcb-4d78-bcc6-5fa16d3444bb.png)
 
 4. Change the default Admin password by entering and confirming a new password under the Admin Login section and click OK to save it.
 
