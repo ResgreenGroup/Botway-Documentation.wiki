@@ -21,7 +21,8 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
             * The Dock is located on the left side of the Map and holds any [Tags](#) not placed on the [Map](#).
             * Image: Show Dock Checkbox
 
-            ![BW Show Dock](https://user-images.githubusercontent.com/90460540/159041565-a36a01b3-d9f7-4842-bd3d-b083fbf15e6e.PNG)
+            
+            ![BW Show Dock Shadow](https://user-images.githubusercontent.com/90463213/160256591-142b46ee-ce1b-4a3a-a64f-f0d5ea694e82.png)
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Zoom
             * The Zoom Selector changes the size of all [Tag](#) icons on the [Map](#). 
