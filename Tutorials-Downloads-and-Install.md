@@ -42,7 +42,8 @@ Image: Screenshot of Services in Windows to confirm Mosquitto Broker is running
 1. Download and install MQTT Explorer
     - https://github.com/thomasnordquist/MQTT-Explorer/releases/download/v0.3.5/MQTT-Explorer-Setup-0.3.5.exe
 2. Start MQTT Explorer
-    ![MqttExplorerSetup1](https://user-images.githubusercontent.com/73597118/158654301-f021764c-dd20-4c4c-b219-4f4fa615a7ec.png)
+    
+    ![BW MqttExplorerSetup1](https://user-images.githubusercontent.com/90463213/160257694-5c448ab9-d2e1-4a33-a4ff-b7821a055275.png)
     - Be sure to fill in a Name for the connection, the Host IP (if MQTT explorer is running on the same computer as Mosquitto Broker or your Custom Broker you can use localhost or 127.0.0.1 for the host address)
         - Hit connect
              - You should now be connected to your MQTT broker and see $SYS
