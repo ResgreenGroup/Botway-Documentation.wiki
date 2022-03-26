@@ -6,7 +6,7 @@ BotWay requires some basic configuration when it is first installed and run. You
 ### Step 1. Setting Access Level <a name="AccessLevels">Passwords</a>
 
 #### What are the Access Levels and Privilege's?
-Access Levels are used in Botway to limit the access to settings or features to specific users. When you first install a fresh copy of Botway you will find the edit and settings menus are locked (greyed) out. This is because there are 3 levels of access for users. By default Botway starts in Operator Mode. The table below shows the various features of each access level.
+Access Levels are used in Botway to limit the access to settings or features to specific users. When you first install a fresh copy of Botway you will find the edit and settings menus are locked (greyed) out. This is because there are 3 levels of access for users. By default Botway starts in Monitor Mode. The table below shows the various features of each access level.
 
 | Privilege | Admin  | Operator | Monitor |
 | ------------- | ------------- | ------------- | ------------- |
@@ -22,13 +22,13 @@ Access Levels are used in Botway to limit the access to settings or features to 
 | Edit Cycle Defs. | :heavy_check_mark: | ❌ | ❌ |
 | Settings Menu | :heavy_check_mark: | ❌ | ❌ |
 
-In order to change the default password or edit tags, triggers, etc you need to login as Admin. The login menu is located under File/Login. The default Admin password is **RGGI!!**
+In order to change the default password, edit tags, triggers, etc you need to login as Admin. The login menu is located under File/Login. The default Admin password is **RGGI!!**
 
 1. Select Login
 
 ![BotwayLoginSmall](https://user-images.githubusercontent.com/90460540/158836515-4db6150e-c579-4157-95d6-e674094f7430.PNG)
 
-2. Enter the access level password for Admin
+2. Enter the Admin access level password 
 
 ![BotwayLoginDefault](https://user-images.githubusercontent.com/90460540/158836558-0d6c2cc7-33ee-4e15-8247-728018988301.PNG)
 
