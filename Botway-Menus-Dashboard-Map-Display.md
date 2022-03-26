@@ -45,7 +45,8 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
             * [Tags](#) can be removed individually, comma separated or using multiple lines. Example Below:
             * Image: Removing Tags Example
 
-            ![BW Remove Tags](https://user-images.githubusercontent.com/90460540/159041841-0a4ea3ae-e5db-4948-8700-ad94412b9484.PNG)
+            
+            ![BW Remove Tags Shadow](https://user-images.githubusercontent.com/90463213/160256854-26b95d56-eb15-4403-90ab-b8d6eaf9b3b3.png)
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Special Menus
             * There are 3 buttons at the far right of the [Map Display Toolbar](#). Each one opens a configuration menu that is too detailed to show here. For more information visit the individual pages for each one shown below:
