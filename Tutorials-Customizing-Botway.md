@@ -11,7 +11,7 @@ To add new [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tag
     * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) can be added individually, comma separated or using multiple lines. Example Below:
     * Image: Adding Tags Example
 
-    ![BW Add Tag](https://user-images.githubusercontent.com/90460540/159040751-c15f7d8d-35a6-48ae-b418-ebbfbae281b0.PNG)
+    ![BW Add Tag Shadow](https://user-images.githubusercontent.com/90463213/160256770-f156183f-f39c-424e-a12f-02c45a59a55e.png)
 4. Click OK and then return to the [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display).
 5. New [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) are added to the Dock or directly onto the map and can be moved by dragging them around with the mouse.
 6. The text label for the tags can be rotated around by right clicking a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags).
