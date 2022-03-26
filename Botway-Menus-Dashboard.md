@@ -4,7 +4,7 @@ The [Dashboard Tab](https://github.com/ResgreenGroup/Botway-Documentation/wiki/B
 
 Image:
 
-![BW Dashboard](https://user-images.githubusercontent.com/90460540/158880675-5dc67d2d-1de9-4695-8a10-4f71191de467.PNG)
+![BW Dashboard](https://user-images.githubusercontent.com/90463213/160254426-71d4ba61-d7ab-4422-8866-3d6ac178ddce.png)
 
 ***
 
