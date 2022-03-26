@@ -157,7 +157,7 @@ Below is an explanation for each of the settings you can control from the settin
     -![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
 2. Add the image to the images folder in your Botway<Version Num> folder.
     - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\images\
-    - ![MapSaveLocation](https://user-images.githubusercontent.com/73597118/158664136-ab1aaf38-c9d8-4618-8f5a-7665faa5dff7.PNG)
+    -![MapSaveLocation Shadow](https://user-images.githubusercontent.com/90463213/160251672-0fd1fbe8-bb81-4d7c-9984-c7f9cd6575ad.png)
 3. Change the map image under File/Settings in Botway to match your new map file name. 
     - ![MapSettings](https://user-images.githubusercontent.com/73597118/158664556-7ac8a93e-7bfe-453c-9f75-a82fd335e2cc.PNG)
 4. Click OK to load your new map file as the background image in Botway.
