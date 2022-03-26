@@ -26,11 +26,11 @@ BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple cli
 
     * Double-click on any [Tags](#) that are to be in the **Locklist** for the highlighted blue [Tag](#). These tags will show their [Tag](#) in a highlighted green.
                 
-    * Double-click, again, on the highlighted blue [Tag](#) to complete the assignment. This will exit Traffic Mode and remove the highlights.
-
     Image: Add a [Tag](#) to the [Locklist](#)
     ![BW Traffic Add Shadow](https://user-images.githubusercontent.com/90463213/160253038-0783b137-b6bd-41e7-be5c-29d6bb0668c9.png)
            
+    * Double-click, again, on the highlighted blue [Tag](#) to complete the assignment. This will exit Traffic Mode and remove the highlights.
+
     Image: Exit Traffic Mode and see the New Traffic Stop
     ![BW traffic New Shadow](https://user-images.githubusercontent.com/90463213/160253120-e0394efe-69b1-494a-92b8-f3f09115e2ac.png)
            
