@@ -40,7 +40,7 @@ In order to change the default password, edit tags, triggers, etc you need to lo
 
 4. Change the default Admin password by entering and confirming a new password under the Admin Login section and click OK to save it.
 
-![LoginPasswordChange](https://user-images.githubusercontent.com/90460540/158838345-d942a77e-ca41-40d5-a784-e33634917411.PNG)
+![LoginPasswordChange Shadow](https://user-images.githubusercontent.com/90463213/160251012-e8675e9b-69ab-4ac3-b8fe-36c09f209a09.png)
 ***
 
 ### Step 2. Changing Properties and <a name="PropsSettings">Settings</a>
