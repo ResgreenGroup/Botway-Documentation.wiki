@@ -36,5 +36,5 @@ Image: Monitor Selected
 
 Image: Dashboard Selected
 
-![BW Dashboard Select Shadow](https://user-images.githubusercontent.com/90463213/160255518-98b00262-8278-4eb6-aaf7-edf8ef710ca8.png)
+![BW Dashboard Select Shadow](https://user-images.githubusercontent.com/90463213/160255553-e418137b-2fb9-4af6-a19a-9d4532904672.png)
 ***
