@@ -12,7 +12,7 @@ Files contains access to the [Login Menu](https://github.com/ResgreenGroup/Botwa
 
 Image: While Logged In
 
-![BQ Files Logout](https://user-images.githubusercontent.com/90460540/158873843-5ac8febb-280f-4cf9-828a-98a95c70c5c4.PNG)
+![BQ Files Logout Shadow](https://user-images.githubusercontent.com/90463213/160255159-98d00bf0-7ed5-4038-98b3-dc72fc73e4a2.png)
 
 Image: While Logged Out
 
