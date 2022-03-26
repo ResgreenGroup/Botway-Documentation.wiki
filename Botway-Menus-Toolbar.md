@@ -24,7 +24,7 @@ Help contains access to the About Page and a link to the Wiki!
 
 Image:
 
-![BW Help](https://user-images.githubusercontent.com/90460540/158874256-d37e2142-4709-4472-bc1f-39efd5233398.PNG)
+![BW Help Shadow](https://user-images.githubusercontent.com/90463213/160255402-c502ca50-d02c-4063-bd04-b508cc26fecf.png)
 ***
 
 ### <a name="DisplayTabBar">Display Tab Bar</a>
