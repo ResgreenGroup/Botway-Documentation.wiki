@@ -29,8 +29,8 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
             * The Zoom Selector changes the size of all [Tag](#) icons on the [Map](#). 
             * Changing the Zoom does NOT affect the position of a [Tag](#), only the size of the icon.
             * Image: Zoom Selector
-
-            ![BW Zoom Selector](https://user-images.githubusercontent.com/90460540/159041642-272812f2-6e46-4c91-bdb4-5962b68eaf80.PNG)
+   
+            ![BW Zoom Selector Shadow](https://user-images.githubusercontent.com/90463213/160256684-104b2810-0a41-419f-99f1-7aabed966ca2.png)
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Add Tags
             * The Add Tags button opens a dialog box to enter new [Tag](#) numbers. 
