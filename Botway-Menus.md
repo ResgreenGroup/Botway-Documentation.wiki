@@ -10,7 +10,7 @@ This is ALWAYS located at the very top of Botway. and contains the following:
 
 Image: BotWay Toolbar
 
-![BWToolbar](https://user-images.githubusercontent.com/90460540/158868811-ef5cb7e3-0105-4cde-aeaf-2ef7e010d7b6.PNG)
+![BWToolbar Shadow](https://user-images.githubusercontent.com/90463213/160254408-84941072-ee0a-44df-bb29-b4d9b8eb5d8f.png)
 ***
 
 ### [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
@@ -26,7 +26,7 @@ The Dashboard Tab is a main window in Botway. Either the [Dashboard](https://git
 
 Image:
 
-![BW Dashboard](https://user-images.githubusercontent.com/90460540/158869866-c1f5c134-9415-4ec1-9c8c-58faaea38810.PNG)
+![BW Dashboard Shadow](https://user-images.githubusercontent.com/90463213/160254426-71d4ba61-d7ab-4422-8866-3d6ac178ddce.png)
 ***
 
 ### [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
@@ -36,7 +36,7 @@ The [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-
 
 Image: 
 
-![BW Monitor](https://user-images.githubusercontent.com/90460540/158870064-b1e933c3-da21-490d-a49e-cdd29ab996af.PNG)
+![BW Monitor Shadow](https://user-images.githubusercontent.com/90463213/160254442-32a93de1-7c2d-4f72-9406-b0cd57ee5da7.png)
 ***
 
 ### [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
@@ -44,7 +44,7 @@ The Login menu is accessed under [Files](https://github.com/ResgreenGroup/Botway
 
 Image: 
 
-![BW Login](https://user-images.githubusercontent.com/90460540/158871376-d71a1e58-5b62-430d-ac6d-17c2f4fe1870.PNG)
+![BW Login Shadow](https://user-images.githubusercontent.com/90463213/160254453-31d8c68e-318d-41bc-874e-77691e4bb9ba.png)
 ***
 
 ### [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
@@ -58,6 +58,6 @@ The [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway
 
 Image:
 
-![BotwaySettingsDefault](https://user-images.githubusercontent.com/90460540/158871829-9fcdacaa-70bc-4646-bfab-77773246ca12.PNG)
+![BotwaySettingsDefault Shadow](https://user-images.githubusercontent.com/90463213/160254465-6c73f1ac-3011-4fa8-b71d-2e08780d9e7b.png)
 ***
 
