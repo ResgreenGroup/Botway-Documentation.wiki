@@ -1,9 +1,9 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
 ## Summary
-BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple clicks. Traffic occurs when multiple robots are working together on overlapping paths. In situations where 2 AGVs meet without traffic both will become gridlocked and bumper stopped. BotWay acts like a traffic cop stopping a robot at a [Tag]() if any other [Tags]() in the **Locklist** have [Robots]() currently. The **Locklist** is a list of [Tags]() that have priority over the **Traffic Stop**. Below is an example of the Traffic process with 2 AGVs:
+BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple clicks. Traffic occurs when multiple robots are working together on overlapping paths. In situations where 2 AGVs meet without traffic, they may both become gridlocked and bumper stopped. BotWay acts like a traffic cop stopping a robot at a [Tag]() if any other [Tags]() in the **Locklist** have [Robots]() currently. The **Locklist** is a list of [Tags]() that have priority over the **Traffic Stop**. Below is an example of the Traffic process with 2 AGVs:
 
 1. AGV1 is at [Tag]() 100. AGV2 is arriving at [Tag]() 200. 
-    * [Tags] 100 and 200 are just before at a merge point of two different paths.
+    * [Tags] 100 and 200 are just before a merge point of two different paths.
     * 200's **Locklist** only has 1 dependent [Tag]() which is number 100.
     * NOTE: Any [Tag]() that is a **Traffic Stop** must have a Route Command of Hold or Stop at that same [Tag]() for Traffic to work properly.
 2. BotWay checks if a **Locklist** exists for [Tag]() 200.
@@ -17,14 +17,14 @@ BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple cli
 ### Creating a New Traffic <a name="CreatingStops">Stop</a>
 * You can create [Traffic Stops](#) by double clicking on any active [Tag](#) on the map while in Edit Mode.
 * When a [Tag](#) is in Traffic Mode the [Tag](#) number is highlighted Blue.
-* To exit Traffic Mode you single-click on the original [Tag](#) that started Traffic Mode.
+* To exit Traffic Mode you double-click, again, on the original [Tag](#) that started Traffic Mode.
 * Below is a Step-by-Step example of creating a new [Traffic Group](#)
     * Double-click on the [Tag](#) that you want to become a [Traffic Stop](#).
                 
     Image: Entering Traffic Mode for a [Tag](#)
 ![BWMapTrafficStart Shadow](https://user-images.githubusercontent.com/90463213/160252677-dc9ecd81-c8cd-40f7-a4aa-31a2d26a6a73.png)
 
-    * Single-click on any [Tags](#) that the original [Tag](#) will check for controlling the new [Traffic Stop](#).
+    * Double-click on any [Tags](#) that the original [Tag](#) will check for controlling the new [Traffic Stop](#). This tags will show their [Tag](#) in a highlighted green.
                 
     Image: Add a [Tag](#) to the [Locklist](#)
     ![BW Traffic Add Shadow](https://user-images.githubusercontent.com/90463213/160253038-0783b137-b6bd-41e7-be5c-29d6bb0668c9.png)
