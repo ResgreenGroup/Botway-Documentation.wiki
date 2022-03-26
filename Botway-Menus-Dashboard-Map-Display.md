@@ -52,7 +52,8 @@ The [Map Display](#) shows the current map, all undocked [Tags](#) and allows ac
             * There are 3 buttons at the far right of the [Map Display Toolbar](#). Each one opens a configuration menu that is too detailed to show here. For more information visit the individual pages for each one shown below:
             * Image: Special Menu Buttons
 
-            ![BW Edit Buttons](https://user-images.githubusercontent.com/90460540/159042325-34c96ca2-d90f-47e4-8180-e1b7f34a4e4e.PNG)
+            
+            ![BW Edit Buttons Shadow](https://user-images.githubusercontent.com/90463213/160256951-cc91acd4-9d57-4490-96d2-ab517a1ab06d.png)
             * Edit Buttons
                 * Edit [Buttons](#) opens the [Button Configuration Menu](#).
                 * More information about the [Button Configuration Menu](#) is available on it's specific page.
