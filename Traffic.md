@@ -33,7 +33,9 @@ BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple cli
 
     ![BW traffic New](https://user-images.githubusercontent.com/90460540/159091984-d31b1bc6-7ffc-4dd4-8d7b-1de9bac41006.PNG)
     * You can see the new [Traffic Stop](#) in the [Traffic Status](#) area of the Dashboard.
-                
+     
+    ![BW traffic New Shadow](https://user-images.githubusercontent.com/90463213/160253120-e0394efe-69b1-494a-92b8-f3f09115e2ac.png)
+           
     Image: Traffic Status showing a new [Traffic Stop](#)
 
     ![BW Traffic Status New Example](https://user-images.githubusercontent.com/90460540/159092108-9c26fe61-2590-4182-a188-a78b659217b0.PNG)
