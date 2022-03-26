@@ -27,6 +27,7 @@ In order to change the default password, edit tags, triggers, etc you need to lo
 1. Select Login
 
 ![BotwayLoginSmall](https://user-images.githubusercontent.com/90460540/158836515-4db6150e-c579-4157-95d6-e674094f7430.PNG)
+![BotwayLoginSmall Shadow](https://user-images.githubusercontent.com/90463213/160250570-dc9d5426-5479-42b7-bf60-0307710f408c.png)
 ![BotwayLoginSmall Shadow](https://user-images.githubusercontent.com/90463213/160250524-644c3e52-5540-45a0-8f4d-fed43f40f7b9.png)
 
 2. Enter the Admin access level password 
