@@ -15,6 +15,7 @@ Access Levels are used in Botway to limit the access to settings or features to 
 | Logs  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
 | Send Go, Stop, Route | :heavy_check_mark: | :heavy_check_mark: | ❌ |
 | Take Robot Offline | :heavy_check_mark: | :heavy_check_mark: | ❌ |
+| Add/Remove Job. | :heavy_check_mark: | :heavy_check_mark: | ❌ |
 | Tag Layout | :heavy_check_mark: | ❌ | ❌ |
 | Edit Buttons | :heavy_check_mark: | ❌ | ❌ |
 | Edit Trigger | :heavy_check_mark: | ❌ | ❌ |
