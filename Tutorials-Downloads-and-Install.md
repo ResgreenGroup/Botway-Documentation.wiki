@@ -34,7 +34,7 @@ Image: Java Installation Screenshot
 
 Image: Screenshot of Services in Windows to confirm Mosquitto Broker is running
 
-![Screenshot of Services in Windows to confirm Mosquitto Broker is running](https://user-images.githubusercontent.com/73597118/158651367-8f8c71d8-3e98-4b2c-93f0-c4cd28656b73.png)
+![BW Mosquitto Broker Service](https://user-images.githubusercontent.com/90463213/160257602-b760fd63-b996-4231-9fde-8b247b953edb.png)
 ***
 
 ### Step 3. MQTT Explorer Install <a name="Explorer">Instructions</a>
