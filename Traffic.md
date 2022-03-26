@@ -74,5 +74,5 @@ BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple cli
                 
         Image: The [Traffic Status]() Table
 
-        ![BW Traffic Status New Example](https://user-images.githubusercontent.com/90460540/159092108-9c26fe61-2590-4182-a188-a78b659217b0.PNG)
+    ![BW Traffic Status New Example Shadow](https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png)
 ***
