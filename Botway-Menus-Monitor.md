@@ -12,12 +12,14 @@ All [Robots]() and [Accessories]() connected during the current session of BotWa
 
 Image: 
 
-![BW Monitor Shadow](https://user-images.githubusercontent.com/90463213/160254442-32a93de1-7c2d-4f72-9406-b0cd57ee5da7.png)
+![BW Monitor Device Info](https://user-images.githubusercontent.com/73597118/160474133-0f8d66aa-61de-4050-8370-2a4cc715b304.PNG)
+
 ***
 
 ### BotWay Monitor Log
+
 Image: 
 
-![BW Monitor Shadow](https://user-images.githubusercontent.com/90463213/160254442-32a93de1-7c2d-4f72-9406-b0cd57ee5da7.png)
+![BW Monitor Log](https://user-images.githubusercontent.com/73597118/160474183-a3c5e4c0-d175-4537-ac86-5018095d2d6e.PNG)
 ***
 
