@@ -17,7 +17,6 @@
    * [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
    * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
 </details>
-***
 
 ## [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 
