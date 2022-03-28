@@ -47,18 +47,41 @@ Image: Map Display (Several Vehicles)
 ### <a name="StatusLog" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log">Status Log</a>
 The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log) shows the previous status messages received for the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from the [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#RobotTiles). The number of lines to show in the Status Log can be changed via the [Settings Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings).
 
+Image: Status Log
+
+![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
+
 ***
 
 ### <a name="ErrorLog" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log">Error Log</a>
 The [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log) shows the previous status messages received for the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from the [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#RobotTiles). The number of lines to show in the Error Log can be changed via the [Settings Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings).
 
+Image: Status Log
+
+![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
+
 ***
 
 ### <a name="Job Queue" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">Job Queue</a>
+
+Image: Status Log
+
+![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
+
 ***
 
 ### <a name="ASAR" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR">Automated Storage and Retrieval</a>
+
+Image: Status Log
+
+![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
+
 ***
 
 ### <a name="TrafficStatus" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status">Traffic Status</a>
+
+Image: Status Log
+
+![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
+
 ***
