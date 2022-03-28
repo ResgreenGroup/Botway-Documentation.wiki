@@ -1,7 +1,7 @@
 # Quick Links:
 ### [Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
 <details>
-  <summary>Botway Menus</summary>
+  <summary>More</summary>
 
   * [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
   * [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
@@ -17,6 +17,8 @@
    * [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
    * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
 </details>
+
+***
 
 ## [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 
