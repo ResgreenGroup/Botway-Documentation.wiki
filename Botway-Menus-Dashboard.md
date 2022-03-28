@@ -56,9 +56,9 @@ Image: Status Log
 ### <a name="ErrorLog" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log">Error Log</a>
 The [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log) shows the previous status messages received for the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from the [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#RobotTiles). The number of lines to show in the Error Log can be changed via the [Settings Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings).
 
-Image: Status Log
+Image: Error Log Example
 
-![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
+![BW Error Log Shadow](https://user-images.githubusercontent.com/90463213/160257282-da948ced-344a-42e6-8786-43579c6e4a13.png)
 
 ***
 
