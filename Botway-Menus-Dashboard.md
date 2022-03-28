@@ -73,13 +73,14 @@ Image: Job Queue
 
 ### <a name="ASAR" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR">Automated Storage and Retrieval</a>
 
-Image: ASAR Dock
+Image: ASAR Panel
 
-![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
+![BW ASAR Randomized](https://user-images.githubusercontent.com/73597118/160469826-bcc9e6d0-31cd-4f10-a318-c99cce89d967.PNG)
 
 ***
 
 ### <a name="TrafficStatus" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status">Traffic Status</a>
+All [Traffic Stops]() are displayed in the Traffic Status Table of the Dashboard. The first column labeled "Tag" is the [Tag]() number of a [Traffic Stop](). The additional columns are the [Tags]() that are dependents of the stop.
 
 Image: Traffic Status
 
