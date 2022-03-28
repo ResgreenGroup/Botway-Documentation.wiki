@@ -2,6 +2,7 @@
 PullBuddy is an Automated Guided Vehicle or AGV. AGV's follow a magnetic tape or optical tape line and scan [Tags]() as they travel. [Tags]() for PullBuddy are RFID tags that it physically scans while traveling. PullBuddy gets commands from BotWay whenever a new tag is scanned. Commands can control PullBuddy's laser pattern, speed, pin and run actions like Holds, Jump Routes and Charging.
 ***
 
+### Safety Features
 <img align="right" width="40%" src="https://user-images.githubusercontent.com/90463213/160254610-56b0033e-e95a-4767-bfa6-403e377cbb6e.png">
 
 PullBuddy features a 16 pattern programmable laser for detecting obstacles on the track. Each laser pattern has 3 zones, Warning 1, Warning 2, Safety Stop. When the Warning 1 zone is active PullBuddy will automatically slow to 2/3 speed. When Warning 2 zone is active PullBuddy will automatically slow to 1/3 speed. When the Safety Stop zone is active PullBuddy will come to a complete stop like an E-Stop.
