@@ -64,15 +64,15 @@ Image: Error Log Example
 
 ### <a name="Job Queue" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">Job Queue</a>
 
-Image: Status Log
+Image: Job Queue
 
-![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
+![BW Job Queue Example](https://user-images.githubusercontent.com/73597118/160467745-4b3c1fbe-6159-470f-9d57-1eed3487e1d7.PNG)
 
 ***
 
 ### <a name="ASAR" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR">Automated Storage and Retrieval</a>
 
-Image: Status Log
+Image: ASAR Dock
 
 ![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
 
@@ -80,8 +80,8 @@ Image: Status Log
 
 ### <a name="TrafficStatus" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status">Traffic Status</a>
 
-Image: Status Log
+Image: Traffic Status
 
-![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
+![BW Traffic Status New Example Shadow](https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png)
 
 ***
