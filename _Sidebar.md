@@ -20,11 +20,15 @@
 
 ***
 
-## [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
+### [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 
-## [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
+***
 
-## [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
+### [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
+
+***
+
+### [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 <details>
   <summary>More</summary>
 
@@ -33,7 +37,9 @@
   * [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
 </details>
 
-## [Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)
+***
+
+### [Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)
 <details>
   <summary>More</summary>
 
@@ -44,7 +50,9 @@
   * [Foot Pedal](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-FootPedal)
 </details>
 
-## [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
+***
+
+### [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
 <details>
   <summary>More</summary>
 
@@ -53,11 +61,17 @@
   * [Best Practices](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#BestPractices)
 </details>
 
-## [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
+***
 
-## [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
+### [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
 
-## [Communication Standards](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
+***
+
+### [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
+
+***
+
+### [Communication Standards](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
 <details>
   <summary>More</summary>
 
@@ -66,7 +80,9 @@
   * [RGGI and MRIS](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards-RGGI-MRIS)
 </details>
 
-## [Tutorials](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials)
+***
+
+### [Tutorials](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials)
 * <details>
     <summary>More</summary>
   
@@ -100,7 +116,9 @@
 
 </details>
 
-## Other Links
+***
+
+### Other Links
 <details>
   <summary>More</summary>
 
@@ -108,3 +126,5 @@
   2. [Troubleshooting](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Troubleshooting)
   3. [F.A.Q.](https://github.com/ResgreenGroup/Botway-Documentation/wiki/FAQ)
 </details>
+
+***
