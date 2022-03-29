@@ -7,5 +7,5 @@ Image:
 ![BW Login Shadow](https://user-images.githubusercontent.com/90463213/160254453-31d8c68e-318d-41bc-874e-77691e4bb9ba.png)
 ***
 
-### How to change the Access Level Passwords
+### How to Change the Access Level Passwords
 View our tutorial here: [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#AccessLevels)
