@@ -1,3 +1,11 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 
-![324751](https://user-images.githubusercontent.com/73597118/158660490-20482ed3-a171-4d34-91c3-5084571937a4.png)
+## List of Robots Compatible with BotWay (Sorted By Manufacturer)
+* Manufacturer: RGGI
+<img align="right" width="40%" src="https://user-images.githubusercontent.com/90463213/160254610-56b0033e-e95a-4767-bfa6-403e377cbb6e.png">
+    * [PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy)
+    * [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
+    * BigBuddy
+* Manufacturer: Fred Automation
+    * [Fred](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-Fred)
+    * [Freddie](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-Fred)
