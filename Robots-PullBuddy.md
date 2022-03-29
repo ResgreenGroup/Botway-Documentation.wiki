@@ -1,4 +1,4 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)->[PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PullBuddy)
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)->[PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy)
 ## Summary
 PullBuddy is an Automated Guided Vehicle or AGV. AGV's follow a magnetic tape or optical tape line and scan [Tags]() as they travel. [Tags]() for PullBuddy are RFID tags that it physically scans while traveling. PullBuddy gets commands from BotWay whenever a new tag is scanned. Commands can control PullBuddy's laser pattern, speed, pin and run actions like Holds, Jump Routes and Charging.
 ***
