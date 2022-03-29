@@ -1,0 +1,2 @@
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)->[Freddie](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-Freddie)
+## Summary
