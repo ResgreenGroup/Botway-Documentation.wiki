@@ -14,9 +14,10 @@ PullBuddy also requires Commands to be sent from BotWay after each Tag Read. If 
 
 PullBuddy is simple to configure for your specific application. Command programming for Route/Tag combinations is done via BotWay and can be edited on the fly. A new PullBuddy will need to be configured for the WiFi network and pointed to the MQTT Host Address. After that it will run right out of the box. Additional setup is required if the default laser patterns need to be changed to accommodate abnormal conditions for your application. Laser programming is done via [Keyence's programming tool](https://www.keyence.com/download/download/confirmation/?dlAssetId=AS_125139&dlSeriesId=WS_SR46099&dlModelId=&dlLangId=&dlLangType=en-GB). The manual for PullBuddy's laser is located [here](https://www.keyence.com/download/download/confirmation/?dlAssetId=AS_72276&dlSeriesId=WS_SR46099&dlModelId=&dlLangId=&dlLangType=en-GB)
 ***
+### Adaptable and Modular Cart Attachment
 <img align="right" width="40%" src="https://user-images.githubusercontent.com/90463213/160254777-7b645ba7-57ba-41f1-af48-ff11f326b2e1.png">
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse scelerisque, nunc id tempor ultricies, mauris augue posuere augue, ut porttitor odio est ut velit. Sed ut odio finibus, volutpat leo vitae, convallis ipsum. Proin sit amet massa lorem. Praesent sit amet convallis ex. Pellentesque maximus, quam quis iaculis eleifend, velit tortor feugiat lacus, ut iaculis nisl lectus non dui. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Suspendisse tincidunt metus metus, a mollis dui feugiat ut.
+PullBuddy can pickup and drop off Carts and Load Handling Frames with its retractable Pin mechanism. With a towing capacity of 2000 lbs. at a rate of up to 200 Feet Per Minute. Custom carts can be manufactured to fit PullBuddy following our [LHF/Cart Specification Guide](). This guide explains the sizing and spacing of components for your LHF/Cart to properly mate with PullBuddy.
 ***
 
 
