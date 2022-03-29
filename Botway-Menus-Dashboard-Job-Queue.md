@@ -2,6 +2,11 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ## Summary
 The [Job Queue]() is an essential part of BotWay that allows [Routes]() to be queued and sent to vehicles at a specific Tag/Route Location. Operators and Admins can Add/Remove jobs manually. Jobs can also be queued with Buttons or Foot Pedals. There are also 3 different Job Types. Job types can be Concurrent, Consecutive or Exclusive.
 
+Image: Job Queue
+
+![BW Job Queue Example](https://user-images.githubusercontent.com/73597118/160467745-4b3c1fbe-6159-470f-9d57-1eed3487e1d7.PNG)
+***
+
 ### What are Jobs?
 * BotWay uses Jobs to queue routes to be sent to [Robots]() that arrive at a specific location.
 * Jobs MUST have a Job Type, Starting Tag, Route to Start On, End Tag, End Route and a Status at End Tag
