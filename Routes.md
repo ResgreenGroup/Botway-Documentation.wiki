@@ -18,7 +18,8 @@ After logging in one can hit the edit routes button to pull up an editable table
 
 *Commands
 
-![image](https://user-images.githubusercontent.com/104447688/174647866-9ccf30c6-077a-461a-8a57-011925d597ea.png)
+
+![image](https://user-images.githubusercontent.com/104447688/174653356-c37ea9bb-19b3-4bff-9e21-64fb4cab92d8.png)
 
 Once in the new window, one can hit the Insert Row button to insert a single line to add a blank line or add multiple lines new lines by selecting multiple lines and then hitting insert. Once inserted it will require you to delete the line or give valid values to: Route, Tag, Device name and Delay in order to save otherwise they will display as errors and disallow saving. When pressing the Delete Row button the selected rows will be grayed out and uneditable. Deleted rows will be fully After Hitting the Save button. Data will only be allowed to be saved when changes were made and no errors are present. One will know if an error present due to the number of errors at the bottom of the window. When looking for the errors they will be colored light pink to signify they have an error and to figure out the error one must hover over the light pink colored cell and a message will display showing what the error is. When editing cells when something has been changed in that cell it will display yellow till it is changed back to the original contents.
 
