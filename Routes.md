@@ -1,15 +1,22 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
 
 ## Summary
-Routes represent a collection of Tags. A Tag can be used only once per route and must have a command linked to it. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by Robot and are set in the "routeData.xml" file in the Botway "data" folder. Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10. Each Tag within a 
-route must contain a robot tag that matches any robot that can run that route and tag combination.
+Routes represent a collection of Tags. A Tag can be used only once per route and must have a command linked to it. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by Robot and are set in the "routeData.xml" file in the Botway "data" folder or from BotWay itself. Each Tag within a route must contain a robot tag that matches any robot that can run that route and tag combination.
 ## Adding through BotWay
 
 ![image](https://user-images.githubusercontent.com/104447688/174646560-e5455693-727d-45b5-b376-a2a53e87f796.png)
 
-After logging in one can hit the edit routes button to pull up an editable table neatly and separately displaying: Routes, Tags, Device name, Delay between commands and command line.
+After logging in one can hit the edit routes button to pull up an editable table neatly and separately displaying:
+-Routes
+-Tags
+-Device name 
+-Delay between commands 
+-Command line.
+
+![image](https://user-images.githubusercontent.com/104447688/174647866-9ccf30c6-077a-461a-8a57-011925d597ea.png)
 
 ## Manually Adding (XML)
+Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10.
 ```
 <route id="1A">
     <tag id="A2">
