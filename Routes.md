@@ -20,6 +20,8 @@ After logging in one can hit the edit routes button to pull up an editable table
 
 ![image](https://user-images.githubusercontent.com/104447688/174647866-9ccf30c6-077a-461a-8a57-011925d597ea.png)
 
+Once in the new window One can insert lines to write a new command for the desired device, delete lines and alter pre existing commands. 
+
 ## Manually Adding (XML)
 Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10.
 ```
