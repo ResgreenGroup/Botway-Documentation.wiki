@@ -1,7 +1,13 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
 
 ## Summary
-Routes represent a collection of Tags. A Tag can be used only once per route and must have a command linked to it. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by Robot and are set in the "routeData.xml" file in the Botway "data" folder. Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10. Each Tag within a route must contain a robot tag that matches any robot that can run that route and tag combination.
+Routes represent a collection of Tags. A Tag can be used only once per route and must have a command linked to it. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by Robot and are set in the "routeData.xml" file in the Botway "data" folder. Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10. Each Tag within a 
+route must contain a robot tag that matches any robot that can run that route and tag combination.
+## Adding through BotWay
+
+![image](https://user-images.githubusercontent.com/104447688/174646495-b5d4ed5e-2e54-4c64-bef0-94adcf2863bd.png)
+
+## Manually Adding (XML)
 ```
 <route id="1A">
     <tag id="A2">
@@ -43,6 +49,7 @@ Using the same example Route 1A let's break it down further with 1 Tag.
 </route>
 
 ```
+
 * Route id represents the Route name. Routes can be Alphanumeric strings that are unique.
 * Tag id represents the Tag name. Tag names match the name of the Tags scanned by an AGV or by the waypoint names for an AMR. 
 * Cmd is used to store the commands you want to send to a robot when that Route and Tag combination are sent to Botway via the robots [TagRead](#) topic.
