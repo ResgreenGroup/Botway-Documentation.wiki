@@ -6,6 +6,7 @@ route must contain a robot tag that matches any robot that can run that route an
 ## Adding through BotWay
 
 ![image](https://user-images.githubusercontent.com/104447688/174646560-e5455693-727d-45b5-b376-a2a53e87f796.png)
+
 After logging in one can hit the edit routes button to pull up an editable table neatly and separately displaying: Routes, Tags, Device name, Delay between commands and command line.
 
 ## Manually Adding (XML)
