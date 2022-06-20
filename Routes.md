@@ -8,15 +8,15 @@ Routes represent a collection of Tags. A Tag can be used only once per route and
 
 After logging in one can hit the edit routes button to pull up an editable table neatly and separately displaying:
 
--Routes
+*Routes
 
--Tags
+*Tags
 
--Device name 
+*Device name 
 
--Delay between commands 
+*Delay between commands 
 
--Command line.
+*Commands
 
 ![image](https://user-images.githubusercontent.com/104447688/174647866-9ccf30c6-077a-461a-8a57-011925d597ea.png)
 
