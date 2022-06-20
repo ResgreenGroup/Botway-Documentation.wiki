@@ -5,7 +5,8 @@ Routes represent a collection of Tags. A Tag can be used only once per route and
 route must contain a robot tag that matches any robot that can run that route and tag combination.
 ## Adding through BotWay
 
-![image](https://user-images.githubusercontent.com/104447688/174646495-b5d4ed5e-2e54-4c64-bef0-94adcf2863bd.png)
+![image](https://user-images.githubusercontent.com/104447688/174646560-e5455693-727d-45b5-b376-a2a53e87f796.png)
+After logging in one can hit the edit routes button to pull up an editable table neatly and separately displaying: Routes, Tags, Device name, Delay between commands and command line.
 
 ## Manually Adding (XML)
 ```
