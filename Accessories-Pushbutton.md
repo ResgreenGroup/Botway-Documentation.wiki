@@ -3,16 +3,64 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 ### Pushbutton
 
-The pushbutton device has five features. The power switch and charging port are on the left side. The wireless setup button is on the right side. On the forward face is the status display and the actual button. The button momentarily sends an "on" signal when pressed and released. The display has several pieces of information on it: the date and time are on the bottom of the screen, associated software and number of presses are on top, and the device’s name in Botway and button press status is in the middle. Names are not yet changeable. The button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right.
+
+
+The Pushbutton device has five physical features: The power switch, the charging port, the wireless setup button, the OLED display and the functional button. 
+
+
+
+Power switch
+The power switch is located on the left-hand side of the device. It turns the device on and off. When the side with the circle printed on it is pressed in, the device will turn on. When the side with the line printed on it is pressed in, the device will turn off.
+
+
+Charging port and Charger
+The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The charging port on the device accepts 5.5mm outer diameter barrel jacks, while the charger is 3.5mm outer diameter. 
+
+
+Wireless Setup Button
+The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page. 
+
+
+OLED Display
+The OLED display  is on the front of the device. It shows the status of the Pushbutton and other pieces of useful information. The date and time are on shown on the bottom of the screen. The associated software and number of recorded presses are on top of the screen; the button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right. The device’s name in Botway and button press status is in the middle. Names are not yet changeable. 
+
+
+Functional Button
+The Functional button is located on the front of the device underneath the display. It sends an “on” signal to the software over the wireless network when pressed and released. 
+
 
 ### Foot Pedal.
+The Foot Pedal device is very similar in both form and function to the Pushbutton device. It has five physical features as well: the power switch, charging port, the wireless setup button, display, and foot  pedal. 
 
-The Foot Pedal device is very similar in both form and function to the pushbutton device. It has five features as well. The power switch and charging port are on the left side, the wireless setup button is on the right side and the display is on the front face. The display is also the same format as the pushbutton display and the output form is the same, a momentary “on” pulse. The only difference is that the pushbutton device has its button on the front face with the display while the Foot Pedal has a cable linked to a Foot Pedal on the right side next to the wireless setup button. The cord is eight feet long and its exposed length can be change by loosening the hexagonal nut at the base of the cable, inserting or removing excess cable from the inside of the device, and re-tightening the hexagonal nut.
 
-### Interactions with Software, namely Botway.
 
-These devices are meant to be used with Botway; however, any software that reads MQTT will be able to recognize the signals sent by these devices. These devices output momentary “on” pulses which need to be interpreted by the software. The response by the associated system needs to be tailored in the software. Example uses are detailed here.
+Power switch
+The power switch is located on the left-hand side of the device. It turns the device on and off. When the side with the circle printed on it is pressed in, the device will turn on. When the side with the line printed on it is pressed in, the device will turn off.
 
+
+Charging port and Charger
+The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The charging port on the device accepts 5.5mm outer diameter barrel jacks, while the charger is 3.5mm outer diameter. 
+
+
+Wireless Setup Button
+The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page. 
+
+
+### Foot Pedal
+The foot pedal connects to the device via a cable located on the right-hand side of the device next to the wireless setup button. The function of the foot pedal is identical to the functional button on the Pushbutton device: it sends an “on” signal when pressed and released. The cord is eight feet long and its exposed length can be change by loosening the hexagonal nut at the base of the cable, inserting or removing excess cable from the inside of the device, and re-tightening the hexagonal nut.
+
+
+OLED Display
+The OLED display  is on the front of the device. It shows the status of the Pushbutton and other pieces of useful information. The date and time are on shown on the bottom of the screen. The associated software and number of recorded presses are on top of the screen; the button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right. The device’s name in Botway and button press status is in the middle. Names are not yet changeable.
+
+
+
+
+Interactions with Software, namely Botway.
+
+
+
+These devices are meant to be used with Botway; however, any software that reads MQTT will be able to recognize the signals sent by these devices. These devices output “on” pulses which need to be interpreted by the software. The response by the associated system needs to be tailored in the software. Example uses are detailed here.
 
 ### Examples.
 
