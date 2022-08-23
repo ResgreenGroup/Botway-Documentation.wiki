@@ -16,6 +16,6 @@ These devices are meant to be used with Botway; however, any software that reads
 
 ### Examples.
 
-Used to call a Robot over to a station
-Send a robot to a drop-off point
-Send a basic "on" and "off" signal
+   1. Used to call a Robot over to a station
+   2. Send a robot to a drop-off point
+   3. Send a basic "on" and "off" signal
