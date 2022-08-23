@@ -1,8 +1,5 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories)->[Pushbutton](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-Pushbutton)
 
-## Summary
-
-
 ### Pushbutton
 
 The pushbutton device has five features. The power switch and charging port are on the left side. The wireless setup button is on the right side. On the forward face is the status display and the actual button. The button momentarily sends an on signal when pressed and released. The display has several pieces of information on it: the date and time are on the bottom of the screen, associated software and number of presses are on top, and the device’s name in Botway and button press status is in the middle. Names are not yet changeable. The button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right.
