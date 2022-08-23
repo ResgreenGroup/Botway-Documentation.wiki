@@ -31,7 +31,7 @@ The OLED display  is on the front of the device. It shows the status of the Push
 5. Functional Button
 The Functional button is located on the front of the device underneath the display. It sends an “on” signal to the software over the wireless network when pressed and released. 
 
-![Push button front face (2)](https://user-images.githubusercontent.com/90460701/186257227-0b1fafb0-76f4-45c2-9a3e-b11fbb00ab96.jpg)
+![Push button front face (2)](https://user-images.githubusercontent.com/90460701/186259656-4394ebc8-4f64-4adf-b4c6-0492b95856b5.jpg)
 
 
 ### Foot Pedal.
