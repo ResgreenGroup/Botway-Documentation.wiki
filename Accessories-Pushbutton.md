@@ -61,8 +61,7 @@ The foot pedal connects to the device via a cable located on the right-hand side
 5. OLED Display
 The OLED display  is on the front of the device. It shows the status of the Pushbutton and other pieces of useful information. The date and time are on shown on the bottom of the screen. The associated software and number of recorded presses are on top of the screen; the button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right. The device’s name in Botway and button press status is in the middle. Names are not yet changeable.
 
-
-
+![Push button front face OLED on (2)](https://user-images.githubusercontent.com/90460701/186259953-4e35d793-5a92-42a7-948c-13cbffc8ef99.jpg)
 
 Interactions with Software, namely Botway.
 
