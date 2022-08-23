@@ -10,4 +10,10 @@ The Foot Pedal device is very similar in both form and function to the pushbutto
 
 ### Interactions with Software, namely Botway.
 
-These devices are meant to be used with Botway; however, any software that reads MQTT will be able to recognize the signals sent by these devices. These devices output momentary “on” pulses which need to be interpreted by the software. The response by the associated system needs to be tailored in the software.RGGI's Wireless Pushbuttons and Foot Pedals work with BotWay over MQTT and be used to signal [Robots](), Start Jobs, Pause/Resume Staging areas, and much more. Pushbuttons can be configured for use with BotWay or just base MQTT communication. Firmware is updateable OTA and configured easily through an Internet Browser. Example uses are detailed here.
+These devices are meant to be used with Botway; however, any software that reads MQTT will be able to recognize the signals sent by these devices. These devices output momentary “on” pulses which need to be interpreted by the software. The response by the associated system needs to be tailored in the software. RGGI's Wireless Pushbuttons and Foot Pedals work with BotWay over MQTT and be used to signal [Robots](), Start Jobs, Pause/Resume Staging areas, and much more. Pushbuttons can be configured for use with BotWay or just base MQTT communication. Firmware is updateable OTA and configured easily through an Internet Browser. Example uses are detailed here.
+
+### Examples
+
+  1. Used to call a robot to a station.
+  2. Send a robot to a drop-off point.
+  3. Send basic signal of "on" or "off."
