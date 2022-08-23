@@ -16,10 +16,12 @@ The power switch is located on the left-hand side of the device. It turns the de
 2. Charging port and Charger
 The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The charging port on the device accepts 5.5mm outer diameter barrel jacks, while the charger is 3.5mm outer diameter. 
 
+![Push button right side](https://user-images.githubusercontent.com/90460701/186256535-179d610a-3675-4d29-b527-ef0959f32e97.jpg)
 
 3. Wireless Setup Button
-The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page. 
-
+The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page.
+ 
+![Push button Left side](https://user-images.githubusercontent.com/90460701/186256858-206c87de-a777-4465-909a-c9e284fd5b23.jpg)
 
 4. OLED Display
 The OLED display  is on the front of the device. It shows the status of the Pushbutton and other pieces of useful information. The date and time are on shown on the bottom of the screen. The associated software and number of recorded presses are on top of the screen; the button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right. The device’s name in Botway and button press status is in the middle. Names are not yet changeable. 
@@ -27,6 +29,8 @@ The OLED display  is on the front of the device. It shows the status of the Push
 
 5. Functional Button
 The Functional button is located on the front of the device underneath the display. It sends an “on” signal to the software over the wireless network when pressed and released. 
+
+![Push button front face (2)](https://user-images.githubusercontent.com/90460701/186257227-0b1fafb0-76f4-45c2-9a3e-b11fbb00ab96.jpg)
 
 
 ### Foot Pedal.
@@ -41,6 +45,7 @@ The power switch is located on the left-hand side of the device. It turns the de
 2. Charging port and Charger
 The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The charging port on the device accepts 5.5mm outer diameter barrel jacks, while the charger is 3.5mm outer diameter. 
 
+![Foot pedal left side](https://user-images.githubusercontent.com/90460701/186257266-dac9f7a5-6490-4a00-abd4-3eaf8ce54432.jpg)
 
 3. Wireless Setup Button
 The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page. 
@@ -48,10 +53,13 @@ The wireless setup button is on the right-hand side. It will be used when connec
 4. Foot Pedal
 The foot pedal connects to the device via a cable located on the right-hand side of the device next to the wireless setup button. The function of the foot pedal is identical to the functional button on the Pushbutton device: it sends an “on” signal when pressed and released. The cord is eight feet long and its exposed length can be change by loosening the hexagonal nut at the base of the cable, inserting or removing excess cable from the inside of the device, and re-tightening the hexagonal nut.
 
+![Foot pedal right side](https://user-images.githubusercontent.com/90460701/186257355-c435e9d0-ed12-4b98-8ed1-1a5fd36959a6.jpg)
+
 
 5. OLED Display
 The OLED display  is on the front of the device. It shows the status of the Pushbutton and other pieces of useful information. The date and time are on shown on the bottom of the screen. The associated software and number of recorded presses are on top of the screen; the button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right. The device’s name in Botway and button press status is in the middle. Names are not yet changeable.
 
+![Foot pedal Front face](https://user-images.githubusercontent.com/90460701/186257398-839809ef-dc6e-46ee-9e13-c001d6cf731c.jpg)
 
 
 
