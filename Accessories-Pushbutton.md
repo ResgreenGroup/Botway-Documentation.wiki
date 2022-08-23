@@ -3,32 +3,14 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ## Summary
 Pushbuttons are a common device used to control Industrial Equipment. Normally this involves having an electrician or PLC programmer setup an integrated system just to get 1 button working. RGGI's Wireless Pushbuttons work with BotWay over MQTT and be used to signal [Robots](), Start Jobs, Pause/Resume Staging areas, and much more. Pushbuttons can be configured for use with BotWay or just base MQTT communication. Firmware is updateable OTA and configured easily through an Internet Browser.
 
-### Setting Up for Use with <a name="SetupBotWay">BotWay</a>
-1. Turn on the device while holding down the AP button to perform a factory reset.
-2. Power off the device and let go of the AP button.
-3. Power the device back on and look for a Wi-Fi network called "RGGI_XX:XX:XX" matching the AP name on the device information label.
-4. Connect to the network and enter the default password of "password".
-5. Visit the sign-in page via the automatic pop-up on your computer/smartphone or visit 192.168.4.1 via a web browser.
-6. Click on the Setup button to configure BotWay and MQTT Settings.
-7. Set your device information and hit save at the bottom of the screen.
-8. Return to the home page or 192.168.4.1 again and click WiFi Setup
-9. Click on the SSID that matches your BotWay network.
-10. Enter the network password and connect.
-    * If the device is able to connect successfully the AP network will automatically exit and turn off.
-    * Otherwise please double check your MQTT and WiFi Settings for any errors and retry connecting again
-11. Confirm the device connection via BotWay under the [Monitor]() tab.
+### Pushbutton
 
-### Setting Up for Use with <a name="SetupMQTT">MQTT - NON-BOTWAY USE</a>
-1. Turn on the device while holding down the AP button to perform a factory reset.
-2. Power off the device and let go of the AP button.
-3. Power the device back on and look for a Wi-Fi network called "RGGI_XX:XX:XX" matching the AP name on the device information label.
-4. Connect to the network and enter the default password of "password".
-5. Visit the sign-in page via the automatic pop-up on your computer/smartphone or visit 192.168.4.1 via a web browser.
-6. Click on the Setup button to configure MQTT Settings.
-7. Set your device information and hit save at the bottom of the screen.
-8. Return to the home page or 192.168.4.1 again and click WiFi Setup
-9. Click on the SSID that matches your BotWay network.
-10. Enter the network password and connect.
-    * If the device is able to connect successfully the AP network will automatically exit and turn off.
-    * Otherwise please double check your MQTT and WiFi Settings for any errors and retry connecting again
-11. Confirm the device connection via MQTT Explorer or your broker of choice.
+The pushbutton device has five features. The power switch and charging port are on the left side. The wireless setup button is on the right side. On the forward face is the status display and the actual button. The button momentarily sends an on signal when pressed and released. The display has several pieces of information on it: the date and time are on the bottom of the screen, associated software and number of presses are on top, and the device’s name in Botway and button press status is in the middle. Names are not yet changeable. The button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right.
+
+### Footpedal.
+
+The footpedal device is very similar in both form and function to the pushbutton device. It has five features as well. The power switch and charging port are on the left side, the wireless setup button is on the right side and the display is on the front face. The display is also the same format as the pushbutton display and the output form is the same, a momentary “on” pulse. The only difference is that the pushbutton device has its button on the front face with the display while the footpedal has a cable linked to a footpedal on the right side next to the wireless setup button. The cord is eight feet long and its exposed length can be change by loosening the hexagonal nut at the base of the cable, inserting or removing excess cable from the inside of the device, and re-tightening the hexagonal nut.
+
+### Interactions with Software, namely Botway.
+
+These devices are meant to be used with Botway; however, any software that reads MQTT will be able to recognize the signals sent by these devices. These devices output momentary “on” pulses which need to be interpreted by the software. The response by the associated system needs to be tailored in the software. Example uses are detailed here.
