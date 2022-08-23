@@ -7,17 +7,16 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 The Pushbutton device has five physical features: The power switch, the charging port, the wireless setup button, the OLED display and the functional button. 
 
-
+![Push button right side](https://user-images.githubusercontent.com/90460701/186256535-179d610a-3675-4d29-b527-ef0959f32e97.jpg)
 
 1. Power switch
 The power switch is located on the left-hand side of the device. It turns the device on and off. When the side with the circle printed on it is pressed in, the device will turn on. When the side with the line printed on it is pressed in, the device will turn off.
 
-![Charging cable (3)](https://user-images.githubusercontent.com/90460701/186257642-b24efea6-0b7f-46f6-b621-a6004f6eb114.jpg)
 
 2. Charging port and Charger
 The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The charging port on the device accepts 5.5mm outer diameter barrel jacks, while the charger is 3.5mm outer diameter. 
 
-![Push button right side](https://user-images.githubusercontent.com/90460701/186256535-179d610a-3675-4d29-b527-ef0959f32e97.jpg)
+![Push button right side](https://user-images.githubusercontent.com/90460701/186260143-00839395-b327-4718-9521-78841d88b8c6.jpg)
 
 3. Wireless Setup Button
 The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page.
