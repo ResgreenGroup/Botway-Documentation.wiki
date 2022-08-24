@@ -11,7 +11,7 @@
 10. Enter the network password and connect.
     * If the device is able to connect successfully the AP network will automatically exit and turn off.
     * Otherwise please double check your MQTT and WiFi Settings for any errors and retry connecting again
-11. Confirm the device connection via BotWay under the [Monitor]() tab.
+11. Confirm the device connection via BotWay under the [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor) tab.
 
 ### Setting Up for Use with <a name="SetupMQTT">MQTT - NON-BOTWAY USE</a>
 1. Turn on the device while holding down the AP button to perform a factory reset.
