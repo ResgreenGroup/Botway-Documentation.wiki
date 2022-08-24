@@ -46,7 +46,7 @@ The power switch is located on the left-hand side of the device. It turns the de
 The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The tip is polarity positive.
 
 #### 3. Wireless Setup Button
-The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page. 
+The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the [wireless connection page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Wireless-Connection-Instructions). 
 
 <img width="40%" src="https://user-images.githubusercontent.com/90460701/186259262-31424189-6418-470f-9136-d88a0ce58969.jpg">
 
