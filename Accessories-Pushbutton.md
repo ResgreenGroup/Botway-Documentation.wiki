@@ -10,7 +10,7 @@ The Pushbutton device has five physical features: The power switch, the charging
 #### 1. Power switch
 The power switch is located on the left-hand side of the device. It turns the device on and off. When the side with the circle printed on it is pressed in, the device will turn on. When the side with the line printed on it is pressed in, the device will turn off.
 
-<img align= "center" width="40%" src="https://user-images.githubusercontent.com/90460701/186260397-590af633-e476-4e46-97ed-0357184ffcaf.jpg">
+<p align="center"> <width="40%" src="https://user-images.githubusercontent.com/90460701/186260397-590af633-e476-4e46-97ed-0357184ffcaf.jpg">
 
 #### 2. Charging port and Charger
 The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The charging port on the device accepts 5.5mm outer diameter barrel jacks, with an adapter included. The tip polarity is positive. 
