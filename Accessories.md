@@ -11,7 +11,7 @@ Image:
 
 1. Buttons can be configured in 1-4 buttons per button box.
 2. Buttons are added to BotWay using the Edit Buttons button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
-3. Link to Device Page: [Wireless Pushbutton Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton-Foot-Pedal)
+3. Link to Device Page: [Wireless Pushbutton Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton-Foot-Pedal#Foot-Pedal)
 4. Link to Store Page: [Wireless Pushbutton RGGI Store](https://resgreengroup.com)
 ***
 ### Wireless <a name="FootPedal">Foot Pedals</a>
