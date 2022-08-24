@@ -40,11 +40,10 @@ The Foot Pedal device is very similar in both form and function to the Pushbutto
 #### 1. Power switch
 The power switch is located on the left-hand side of the device. It turns the device on and off. When the side with the circle printed on it is pressed in, the device will turn on. When the side with the line printed on it is pressed in, the device will turn off.
 
+<img width="40%" src="https://user-images.githubusercontent.com/90460701/186259217-50f22712-3dc3-4adb-9dac-f8c24ecc52f6.jpg">
 
 #### 2. Charging port and Charger
 The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The tip is polarity positive.
-
-<img width="40%" src="https://user-images.githubusercontent.com/90460701/186259217-50f22712-3dc3-4adb-9dac-f8c24ecc52f6.jpg">
 
 #### 3. Wireless Setup Button
 The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page. 
