@@ -1,3 +1,5 @@
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)->[Wireless Connection Instructions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Wireless-Connection-Instructions)
+
 ### Setting Up for Use with <a name="SetupBotWay">BotWay</a>
 1. Turn on the device while holding down the AP button to perform a factory reset.
 2. Power off the device and let go of the AP button.
