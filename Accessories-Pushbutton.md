@@ -8,7 +8,7 @@ The Pushbutton device has five physical features: The power switch, the charging
 
 
 #### 1. Power switch
-The power switch is located on the left-hand side of the device. It turns the device on and off. When the side with the circle printed on it is pressed -in, the device will turn on. When the side with the line printed on it is pressed in, the device will turn off.
+The power switch is located on the left-hand side of the device. It turns the device on and off. When the side with the circle printed on it is pressed in, the device will turn on. When the side with the line printed on it is pressed in, the device will turn off.
 
 ![Push button right side](https://user-images.githubusercontent.com/90460701/186260397-590af633-e476-4e46-97ed-0357184ffcaf.jpg)
 
