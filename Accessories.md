@@ -43,7 +43,7 @@ BotWay can control wireless scissor lifts using [Trigger Actions](https://github
 <img align="right" width="40%" src="https://user-images.githubusercontent.com/90463213/160252492-a086b59e-040c-475c-aa16-97f14ac36c4a.png">
 <img width="40%" src="https://user-images.githubusercontent.com/90463213/160252275-8b207da0-64ad-4fa7-a6f2-afd440386fe9.png">
 
-1. Scissor Lifts have their own internal power supply that powers the Lift without being tethered to a [Robot]().
+1. Scissor Lifts have their own internal power supply that powers the Lift without being tethered to a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots).
 2. Link to Device Page: [Wireless Scissor Lift Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ScissorLift)
 3. Link to Store Page: [Wireless Scissor Lift RGGI Store](https://resgreengroup.com)
 ***
