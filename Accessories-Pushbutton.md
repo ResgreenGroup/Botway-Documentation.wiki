@@ -43,7 +43,7 @@ The power switch is located on the left-hand side of the device. It turns the de
 
 
 2. Charging port and Charger:
-The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The charging tip is polarity positive.
+The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The tip is polarity positive.
 
 ![Foot pedal left side](https://user-images.githubusercontent.com/90460701/186259217-50f22712-3dc3-4adb-9dac-f8c24ecc52f6.jpg)
 
