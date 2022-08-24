@@ -15,7 +15,7 @@ Image:
 4. [Link to Store Page](https://resgreengroup.com)
 ***
 ### Wireless <a name="FootPedal">Foot Pedals</a>
-BotWay uses wireless stations attached to foot pedals to add Jobs to the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue), Release a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from a Hold/Wait command or [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) an Action.
+BotWay uses wireless stations attached to foot pedals to add Jobs to the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue), Release a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from a Hold/Wait command or [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) an Action.
 
 Image:
 
