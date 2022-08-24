@@ -49,17 +49,17 @@ The charging port is located on the left-hand side of the device next to the pow
 #### 3. Wireless Setup Button
 The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page. 
 
-<img width="40%" (https://user-images.githubusercontent.com/90460701/186259262-31424189-6418-470f-9136-d88a0ce58969.jpg>
+<img width="40%" src="https://user-images.githubusercontent.com/90460701/186259262-31424189-6418-470f-9136-d88a0ce58969.jpg>
 
 #### 4. Foot Pedal
 The foot pedal connects to the device via a cable located on the right-hand side of the device next to the wireless setup button. The function of the foot pedal is identical to the functional button on the Pushbutton device: it sends an “on” signal when pressed and released. The cord is eight feet long and its exposed length can be change by loosening the hexagonal nut at the base of the cable, inserting or removing excess cable from the inside of the device, and re-tightening the hexagonal nut.
 
-<img width="40%" https://user-images.githubusercontent.com/90460701/186259300-ddf9266e-99f5-4237-8ced-e4d2cdeb91ba.jpg>
+<img width="40%" src="https://user-images.githubusercontent.com/90460701/186259300-ddf9266e-99f5-4237-8ced-e4d2cdeb91ba.jpg">
 
 #### 5. OLED Display
 The OLED display  is on the front of the device. It shows the status of the Pushbutton and other pieces of useful information. The date and time are on shown on the bottom of the screen. The associated software and number of recorded presses are on top of the screen; the button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right. The device’s name in BotWay and button press status is in the middle. Names are not yet changeable.
 
-<img width="40%" src="https://user-images.githubusercontent.com/90460701/186259953-4e35d793-5a92-42a7-948c-13cbffc8ef99.jpg>
+<img width="40%" src="https://user-images.githubusercontent.com/90460701/186259953-4e35d793-5a92-42a7-948c-13cbffc8ef99.jpg">
 
 ### Interactions with Software, namely BotWay.
 
