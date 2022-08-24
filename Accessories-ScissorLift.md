@@ -1,4 +1,4 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)->[Scissor Lift](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-ScissorLift)
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)->[Scissor Lift](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ScissorLift)
 
 
 
