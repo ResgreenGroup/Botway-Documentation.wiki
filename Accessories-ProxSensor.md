@@ -3,32 +3,29 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ## Summary
 Proximity Sensors can detect a Human being entering within its cone of vision. The sensor can see up to 20Ft away and in a 110 deg x 70 deg cone pattern. Proximity Sensors can be used to stop [Robots]() from entering blind corners, or any other [Triggerable Action]() via BotWay. Proximity Sensors are commonly used to control lights in offices, warehouses, etc but now they can be used to [Trigger]() so much more. Firmware is updateable OTA and configured easily through an Internet Browser.
 
-### Setting Up for Use with <a name="SetupBotWay">BotWay</a>
-1. Turn on the device while holding down the AP button to perform a factory reset.
-2. Power off the device and let go of the AP button.
-3. Power the device back on and look for a Wi-Fi network called "RGGI_XX:XX:XX" matching the AP name on the device information label.
-4. Connect to the network and enter the default password of "password".
-5. Visit the sign-in page via the automatic pop-up on your computer/smartphone or visit 192.168.4.1 via a web browser.
-6. Click on the Setup button to configure BotWay and MQTT Settings.
-7. Set your device information and hit save at the bottom of the screen.
-8. Return to the home page or 192.168.4.1 again and click WiFi Setup
-9. Click on the SSID that matches your BotWay network.
-10. Enter the network password and connect.
-    * If the device is able to connect successfully the AP network will automatically exit and turn off.
-    * Otherwise please double check your MQTT and WiFi Settings for any errors and retry connecting again
-11. Confirm the device connection via BotWay under the [Monitor]() tab.
+## Proximity Sensor
 
-### Setting Up for Use with <a name="SetupMQTT">MQTT - NON-BOTWAY USE</a>
-1. Turn on the device while holding down the AP button to perform a factory reset.
-2. Power off the device and let go of the AP button.
-3. Power the device back on and look for a Wi-Fi network called "RGGI_XX:XX:XX" matching the AP name on the device information label.
-4. Connect to the network and enter the default password of "password".
-5. Visit the sign-in page via the automatic pop-up on your computer/smartphone or visit 192.168.4.1 via a web browser.
-6. Click on the Setup button to configure MQTT Settings.
-7. Set your device information and hit save at the bottom of the screen.
-8. Return to the home page or 192.168.4.1 again and click WiFi Setup
-9. Click on the SSID that matches your BotWay network.
-10. Enter the network password and connect.
-    * If the device is able to connect successfully the AP network will automatically exit and turn off.
-    * Otherwise please double check your MQTT and WiFi Settings for any errors and retry connecting again
-11. Confirm the device connection via MQTT Explorer or your broker of choice.
+
+
+The proximity sensor has five physical features: the wireless setup button, the power switch, the charging port, the OLED display and the proximity detector.
+
+
+
+### 1. Power Switch
+The power switch is located on the left-hand side of the device. It turns the device on and off. When the side with the circle printed on it is pressed in, the device will turn on. When the side with the line printed on it is pressed in, the device will turn off.
+
+
+### 2. Charging Port and Charger
+The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The charging port on the device accepts 5.5mm outer diameter barrel jacks, with an included adapter. The tip polarity is positive.
+
+
+### 3. Wireless Setup Button
+The wireless setup button is on the right-hand side below the LED light. It will be used when connecting the device to the wireless network and its use is detailed in the [wireless connection page]().
+
+
+### 4. OLED display
+The OLED display is on the front of the device. It shows the status of the Proximity Sensor Device and other pieces of useful information. The date and time are shown on the bottom of the screen. The associated software is on the top of the screen. The device’s name in BotWay is in the middle. Names are not yet changeable.
+
+
+### 5. Proximity Detector
+The detector is an infrared proximity sensor located on the front of the device underneath the OLED display. It has a range of 20 feet (6 meters) and a field of vision of 110 degrees horizontally and 70 degrees vertically. The proximity sensor’s output is variable and depends on what it “sees.” When interacting with BotWay, the fact t
