@@ -1,4 +1,4 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories)->[Stacklight](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-Stacklight)
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)->[Stacklight](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-Stacklight)
 
 ### Stack Light
 
