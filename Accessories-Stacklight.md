@@ -1,35 +1,28 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories)->[Stacklight](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-Stacklight)
 
-## Summary
-Stacklights feature 3 colored LED sections (Red, Yellow and Green) as well as a Piezo Buzzer. Stacklight segments and the buzzer can be controlled with preset patterns or directly controlled with [Triggers](). Stacklights are available with a battery add-on to allow the to be placed anywhere within network range without needing a dedicated powerline. Stacklights are also 12V compatible and can be powered from a standard 12V car/forklight power jack with an adapter cable. Firmware is updateable OTA and configured easily through an Internet Browser.
+### Stack Light
 
-### Setting Up for Use with <a name="SetupBotWay">BotWay</a>
-1. Turn on the device while holding down the AP button to perform a factory reset.
-2. Power off the device and let go of the AP button.
-3. Power the device back on and look for a Wi-Fi network called "RGGI_XX:XX:XX" matching the AP name on the device information label.
-4. Connect to the network and enter the default password of "password".
-5. Visit the sign-in page via the automatic pop-up on your computer/smartphone or visit 192.168.4.1 via a web browser.
-6. Click on the Setup button to configure BotWay and MQTT Settings.
-7. Set your device information and hit save at the bottom of the screen.
-8. Return to the home page or 192.168.4.1 again and click WiFi Setup
-9. Click on the SSID that matches your BotWay network.
-10. Enter the network password and connect.
-    * If the device is able to connect successfully the AP network will automatically exit and turn off.
-    * Otherwise please double check your MQTT and WiFi Settings for any errors and retry connecting again
-11. Confirm the device connection via BotWay under the [Monitor]() tab.
-###Pushbutton
 
-### Setting Up for Use with <a name="SetupMQTT">MQTT - NON-BOTWAY USE</a>
-1. Turn on the device while holding down the AP button to perform a factory reset.
-2. Power off the device and let go of the AP button.
-3. Power the device back on and look for a Wi-Fi network called "RGGI_XX:XX:XX" matching the AP name on the device information label.
-4. Connect to the network and enter the default password of "password".
-5. Visit the sign-in page via the automatic pop-up on your computer/smartphone or visit 192.168.4.1 via a web browser.
-6. Click on the Setup button to configure MQTT Settings.
-7. Set your device information and hit save at the bottom of the screen.
-8. Return to the home page or 192.168.4.1 again and click WiFi Setup
-9. Click on the SSID that matches your BotWay network.
-10. Enter the network password and connect.
-    * If the device is able to connect successfully the AP network will automatically exit and turn off.
-    * Otherwise please double check your MQTT and WiFi Settings for any errors and retry connecting again
-11. Confirm the device connection via MQTT Explorer or your broker of choice.
+
+The Stack Light has five physical features: the display, charging port, LED light, power switch, and the wireless setup button.
+
+
+
+#### Power Switch
+The power switch is located on the right-hand side of the device. It turns the device on and off. When the side with the circle printed on it is pressed in, the device will turn on. When the side with the line printed on it is pressed in, the device will turn off.
+
+
+#### Charging Port and Charger
+The charging port is located on the right-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The charging port on the device accepts 5.5mm outer diameter barrel jacks, with an included adapter. The tip polarity is positive.
+
+
+#### LED light
+The LED light is located on the left side of the device. Its color can be customized and it also has a feature where it can blink. Setup of the LED light is performed in BotWay or other associated software. See our manual on BotWay for instructions on programing the light. The software used must read MQTT. The light can be rotated freely but a 5.0mm or 3/16” Allen wrench is needed to secure it. This wrench will (NOT) be sold with the device.
+
+
+#### Wireless Setup Button
+The wireless setup button is on the left-hand side below the LED light. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page.
+
+
+#### OLED display
+The OLED display is on the front of the device. It shows the status of the Stack Light and other pieces of useful information. The date and time are on shown on the bottom of the screen. The associated software and color of the LED are on the top of the screen. The device’s name in BotWay is in the middle. Names are not yet changeable.
