@@ -15,7 +15,7 @@ The power switch is located on the left-hand side of the device. It turns the de
 #### 2. Charging port and Charger
 The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The charging port on the device accepts 5.5mm outer diameter barrel jacks, with an adapter included. The tip polarity is positive. 
 
-<img width="20%" src="https://user-images.githubusercontent.com/90460701/186260354-3084a500-c804-470e-ac60-b48d404afb2c.jpg">
+<img width="30%" src="https://user-images.githubusercontent.com/90460701/186260354-3084a500-c804-470e-ac60-b48d404afb2c.jpg">
 
 #### 3. Wireless Setup Button
 The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page.
@@ -44,22 +44,22 @@ The power switch is located on the left-hand side of the device. It turns the de
 #### 2. Charging port and Charger
 The charging port is located on the left-hand side of the device next to the power switch. It allows the device to be recharged. A charger will also be sold with the device. The charger takes in 100-240V AC current at 50 or 60 hertz and 500 mA and outputs 5V DC current at 2 Amps. The specific model sold with the device is CS-0502000. The tip is polarity positive.
 
-![Foot pedal left side](https://user-images.githubusercontent.com/90460701/186259217-50f22712-3dc3-4adb-9dac-f8c24ecc52f6.jpg)
+<img width="30%" (https://user-images.githubusercontent.com/90460701/186259217-50f22712-3dc3-4adb-9dac-f8c24ecc52f6.jpg>
 
 #### 3. Wireless Setup Button
 The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page. 
 
-![Foot pedal right side](https://user-images.githubusercontent.com/90460701/186259262-31424189-6418-470f-9136-d88a0ce58969.jpg)
+<img width="30%" (https://user-images.githubusercontent.com/90460701/186259262-31424189-6418-470f-9136-d88a0ce58969.jpg>
 
 #### 4. Foot Pedal
 The foot pedal connects to the device via a cable located on the right-hand side of the device next to the wireless setup button. The function of the foot pedal is identical to the functional button on the Pushbutton device: it sends an “on” signal when pressed and released. The cord is eight feet long and its exposed length can be change by loosening the hexagonal nut at the base of the cable, inserting or removing excess cable from the inside of the device, and re-tightening the hexagonal nut.
 
-![Foot pedal Front face](https://user-images.githubusercontent.com/90460701/186259300-ddf9266e-99f5-4237-8ced-e4d2cdeb91ba.jpg)
+<img width="30%" (https://user-images.githubusercontent.com/90460701/186259300-ddf9266e-99f5-4237-8ced-e4d2cdeb91ba.jpg>
 
 #### 5. OLED Display
 The OLED display  is on the front of the device. It shows the status of the Pushbutton and other pieces of useful information. The date and time are on shown on the bottom of the screen. The associated software and number of recorded presses are on top of the screen; the button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right. The device’s name in BotWay and button press status is in the middle. Names are not yet changeable.
 
-![Push button front face OLED on (2)](https://user-images.githubusercontent.com/90460701/186259953-4e35d793-5a92-42a7-948c-13cbffc8ef99.jpg)
+<img width="30%" (https://user-images.githubusercontent.com/90460701/186259953-4e35d793-5a92-42a7-948c-13cbffc8ef99.jpg>
 
 ### Interactions with Software, namely BotWay.
 
