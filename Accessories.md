@@ -1,7 +1,7 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)
 
 ## Summary
-BotWay is able to communicate with accessory devices via MQTT and following our custom [communication protocol](). RGGI has made several wireless accessory devices that can be added directly to BotWay. Below is a list of the accessories available currently and links to more information about them.
+BotWay is able to communicate with accessory devices via MQTT and following our custom [communication protocol](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards). RGGI has made several wireless accessory devices that can be added directly to BotWay. Below is a list of the accessories available currently and links to more information about them.
 
 ### Wireless <a name="Pushbutton">Pushbuttons</a>
 BotWay uses wireless buttons to add Jobs to the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue), Release a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from a Hold/Wait or [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) an Action.
