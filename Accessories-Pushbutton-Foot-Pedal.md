@@ -27,7 +27,7 @@ The OLED display  is on the front of the device. It shows the status of the Push
 
 
 #### 5. Functional Button
-The Functional button is located on the front of the device underneath the display. It sends an “on” signal to the software over the wireless network when pressed and released. 
+The Functional button is located on the front of the device underneath the display. It sends an “on” action to the software over the wireless network when pressed and released. 
 
 <img width="30%" src="https://user-images.githubusercontent.com/90460701/186259656-4394ebc8-4f64-4adf-b4c6-0492b95856b5.jpg">
 
@@ -51,7 +51,7 @@ The wireless setup button is on the right-hand side. It will be used when connec
 <img width="40%" src="https://user-images.githubusercontent.com/90460701/186259262-31424189-6418-470f-9136-d88a0ce58969.jpg">
 
 #### 4. Foot Pedal
-The foot pedal connects to the device via a cable located on the right-hand side of the device next to the wireless setup button. The function of the foot pedal is identical to the functional button on the Pushbutton device: it sends an “on” signal when pressed and released. The cord is eight feet long and its exposed length can be change by loosening the hexagonal nut at the base of the cable, inserting or removing excess cable from the inside of the device, and re-tightening the hexagonal nut.
+The foot pedal connects to the device via a cable located on the right-hand side of the device next to the wireless setup button. The function of the foot pedal is identical to the functional button on the Pushbutton device: it sends an “on” action when pressed and released. The cord is eight feet long and its exposed length can be change by loosening the hexagonal nut at the base of the cable, inserting or removing excess cable from the inside of the device, and re-tightening the hexagonal nut.
 
 <img width="40%" src="https://user-images.githubusercontent.com/90460701/186259300-ddf9266e-99f5-4237-8ced-e4d2cdeb91ba.jpg">
 
@@ -64,10 +64,10 @@ The OLED display  is on the front of the device. It shows the status of the Push
 
 
 
-These devices are meant to be used with BotWay; however, any software that reads MQTT will be able to recognize the signals sent by these devices. These devices output “on” pulses which need to be interpreted by the software. The response by the associated system needs to be tailored in the software. Example uses are detailed here.
+These devices are meant to be used with BotWay; however, any software that reads MQTT will be able to recognize the signals sent by these devices. These devices output “on” actions which need to be interpreted by the software. The response by the associated system needs to be tailored in the software. Example uses are detailed here.
 
 ### Examples
 
    1. Used to call a Robot over to a station
    2. Send a robot to a drop-off point
-   3. Send a basic "on" and "off" signal
+   3. Send a basic "on" and "off" actions
