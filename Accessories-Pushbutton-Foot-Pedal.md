@@ -32,7 +32,7 @@ The Functional button is located on the front of the device underneath the displ
 <img width="30%" src="https://user-images.githubusercontent.com/90460701/186259656-4394ebc8-4f64-4adf-b4c6-0492b95856b5.jpg">
 
 
-### Foot Pedal
+## <a name="Foot Pedal" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles">Foot Pedal</a>
 The Foot Pedal device is very similar in both form and function to the Pushbutton device. It has five physical features as well: the power switch, charging port, the wireless setup button, display, and foot  pedal. 
 
 
