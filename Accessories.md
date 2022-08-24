@@ -49,7 +49,8 @@ The wireless Scissor Lift is a load handling attachment for [PullBuddy](https://
 ***
 
 ### Wireless <a name="ProxSensor">Proximity Sensors</a>
-BotWay utilizes IR Proximity Sensors to [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) actions for other connected devices or control [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic) for [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). IR Proximity Sensors talk wirelessly over MQTT to BotWay and can be used to detect People entering or staying in a zone. 
+
+Proximity Sensors can detect a Human being entering within its cone of vision. The sensor can see up to 20Ft away and in a 110 deg x 70 deg cone pattern. Proximity Sensors can be used to stop [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from entering blind corners, or any other [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) via BotWay. Proximity Sensors are commonly used to control lights in offices, warehouses, etc but now they can be used to [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) so much more. Firmware is updateable OTA and configured easily through an Internet Browser.
 
 Image:
 
