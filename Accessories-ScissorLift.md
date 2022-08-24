@@ -7,32 +7,17 @@ The wireless Scissor Lift is a load handling attachment for [PullBuddy]() AGVs. 
 <img width="40%" src="https://user-images.githubusercontent.com/90463213/160252275-8b207da0-64ad-4fa7-a6f2-afd440386fe9.png
 ">
 
-### Setting Up for Use with <a name="SetupBotWay">BotWay</a>
-1. Turn on the device while holding down the AP button to perform a factory reset.
-2. Power off the device and let go of the AP button.
-3. Power the device back on and look for a Wi-Fi network called "RGGI_XX:XX:XX" matching the AP name on the device information label.
-4. Connect to the network and enter the default password of "password".
-5. Visit the sign-in page via the automatic pop-up on your computer/smartphone or visit 192.168.4.1 via a web browser.
-6. Click on the Setup button to configure BotWay and MQTT Settings.
-7. Set your device information and hit save at the bottom of the screen.
-8. Return to the home page or 192.168.4.1 again and click WiFi Setup
-9. Click on the SSID that matches your BotWay network.
-10. Enter the network password and connect.
-    * If the device is able to connect successfully the AP network will automatically exit and turn off.
-    * Otherwise please double check your MQTT and WiFi Settings for any errors and retry connecting again
-11. Confirm the device connection via BotWay under the [Monitor]() tab.
+***
 
-### Setting Up for Use with <a name="SetupMQTT">MQTT - NON-BOTWAY USE</a>
-1. Turn on the device while holding down the AP button to perform a factory reset.
-2. Power off the device and let go of the AP button.
-3. Power the device back on and look for a Wi-Fi network called "RGGI_XX:XX:XX" matching the AP name on the device information label.
-4. Connect to the network and enter the default password of "password".
-5. Visit the sign-in page via the automatic pop-up on your computer/smartphone or visit 192.168.4.1 via a web browser.
-6. Click on the Setup button to configure MQTT Settings.
-7. Set your device information and hit save at the bottom of the screen.
-8. Return to the home page or 192.168.4.1 again and click WiFi Setup
-9. Click on the SSID that matches your BotWay network.
-10. Enter the network password and connect.
-    * If the device is able to connect successfully the AP network will automatically exit and turn off.
-    * Otherwise please double check your MQTT and WiFi Settings for any errors and retry connecting again
-11. Confirm the device connection via MQTT Explorer or your broker of choice.
+
+
+### 1. Power Switch
+The Power switch is located on the left side of the cart on the electronics box under the platform. It turns the cart’s electronics on and off. When the cart is turned on, wireless signals will instruct the cart to raise or lower its platform to a specified height.
+
+
+### 2. Manual Lift Switch
+The manual lift switch is located on the electrical box to the left of the power switch and around a corner. This switch will manually raise or lower the platform regardless of wireless signals.
+
+
+### 3. Electronics
+The electronics are located underneath the platform and inside the box that the two switches are attached to. They can be accessed by popping off the metal cover. The cart is powered by a 24V power supply which directly drives the linear actuator used to raise and lower the platform. The electronics controlling the wireless signals are driven by an Arduino running at 5V. An inverter will be included that steps down the voltage when the cart is purchased. The Cart will be sold with its own 24V charger.
