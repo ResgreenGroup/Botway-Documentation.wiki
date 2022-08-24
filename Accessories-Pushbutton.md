@@ -61,7 +61,7 @@ The OLED display  is on the front of the device. It shows the status of the Push
 
 ![Push button front face OLED on (2)](https://user-images.githubusercontent.com/90460701/186259953-4e35d793-5a92-42a7-948c-13cbffc8ef99.jpg)
 
-#### Interactions with Software, namely BotWay.
+### Interactions with Software, namely BotWay.
 
 
 
