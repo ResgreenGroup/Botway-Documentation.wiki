@@ -27,7 +27,7 @@ Image:
 ***
 
 ### Wireless <a name="Stacklights">Stacklights</a>
-BotWay uses wireless Stacklights to signal statuses, warnings, or other custom patterns when [Trigger Actions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) are sent to it from BotWay.
+BotWay uses wireless Stacklights to signal statuses, warnings, or other custom patterns when [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) are sent to it from BotWay.
 
 Image:
 
@@ -39,7 +39,7 @@ Image:
 ***
 
 ### Wireless <a name="ScissorLift">Scissor Lifts</a>
-BotWay can control wireless scissor lifts using [Trigger Actions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers). The wireless Scissor Lift is a load handling attachment for [PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy) AGVs. The Scissor Lift can be controlled directly from BotWay via [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) from [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) or other [Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories) connected to BotWay. Scissor Lift LHFs can be fully extended, retracted or set to a % of the overall height. Firmware is updateable OTA and configured easily through an Internet Browser.
+BotWay can control wireless scissor lifts using [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers). The wireless Scissor Lift is a load handling attachment for [PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy) AGVs. The Scissor Lift can be controlled directly from BotWay via [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) from [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) or other [Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories) connected to BotWay. Scissor Lift LHFs can be fully extended, retracted or set to a % of the overall height. Firmware is updateable OTA and configured easily through an Internet Browser.
 <img align="right" width="40%" src="https://user-images.githubusercontent.com/90463213/160252492-a086b59e-040c-475c-aa16-97f14ac36c4a.png">
 <img width="40%" src="https://user-images.githubusercontent.com/90463213/160252275-8b207da0-64ad-4fa7-a6f2-afd440386fe9.png">
 
