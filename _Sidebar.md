@@ -43,7 +43,7 @@
 <details>
   <summary>More</summary>
 
-  * [Pushbutton\Foot Pedal](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton)
+  * [Pushbutton\Foot Pedal](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton\Foot Pedal)
   * [Stacklight](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Stacklight)
   * [Scissor Lift](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ScissorLift)
   * [Proximity Sensor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ProxSensor)
