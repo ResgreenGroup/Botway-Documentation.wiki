@@ -22,8 +22,8 @@ Image:
 
 1. Foot pedals can be configured to have 1-4 pedals per pedal box.
 2. Foot pedals are added to BotWay using the Edit Buttons button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
-3. Link to Device Page: [Wireless Foot Pedal Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton-Foot-Pedal#Foot-Pedal)
-4. Link to Store Page: [Wireless Foot Pedal RGGI Store](https://resgreengroup.com)
+3. [Link to Device Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton-Foot-Pedal#Foot-Pedal)
+4. [Link to Store Page](https://resgreengroup.com)
 ***
 
 ### Wireless <a name="Stacklights">Stacklights</a>
@@ -34,8 +34,8 @@ Image:
 
 1. Stacklights have a customizable LED light that can be programmed to show different colors. They can also be programmed to blink and are equipped with a piezo buzzer.
 2. Stacklights are added to BotWay using [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) that have actions that target the Stacklight.
-3. Link to Device Page: [Wireless Stacklight Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Stacklight)
-4. Link to Store Page: [Wireless Stacklight RGGI Store](https://resgreengroup.com)
+3. [Link to Device Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Stacklight)
+4. [Link to Store Page](https://resgreengroup.com)
 ***
 
 ### Wireless <a name="ScissorLift">Scissor Lifts</a>
@@ -44,8 +44,8 @@ BotWay can control wireless scissor lifts using [Trigger Actions](https://github
 <img width="40%" src="https://user-images.githubusercontent.com/90463213/160252275-8b207da0-64ad-4fa7-a6f2-afd440386fe9.png">
 
 1. Scissor Lifts have their own internal power supply that powers the Lift without being tethered to a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots).
-2. Link to Device Page: [Wireless Scissor Lift Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ScissorLift)
-3. Link to Store Page: [Wireless Scissor Lift RGGI Store](https://resgreengroup.com)
+2. [Link to Device Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ScissorLift)
+3. [Link to Store Page](https://resgreengroup.com)
 ***
 
 ### Wireless <a name="ProxSensor">Proximity Sensors</a>
@@ -56,7 +56,7 @@ Image:
 
 1. Proximity Sensors have a range of up to 20 feet (6 meters) and a 110° x 70° detection zone.
 2. Sensors are added to BotWay using the Edit Triggers button in the [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar).
-3. Link to Device Page: [Wireless Proximity Sensor Wiki](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ProxSensor)
-4. Link to Store Page: [Wireless Proximity Sensor RGGI Store](https://resgreengroup.com)
+3. [Link to Device Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ProxSensor)
+4. [Link to Store Page](https://resgreengroup.com)
 ***
 
