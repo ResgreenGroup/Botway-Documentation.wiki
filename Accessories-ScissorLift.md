@@ -1,15 +1,13 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)->[Scissor Lift](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-ScissorLift)
 
-## Summary
-The wireless Scissor Lift is a load handling attachment for [PullBuddy]() AGVs. The Scissor Lift can be controlled directly from BotWay via [Triggers]() from [Robots]() or other [Accessories]() connected to BotWay. Scissor Lift LHFs can be fully extended, retracted or set to a % of the overall height. Firmware is updateable OTA and configured easily through an Internet Browser.
+
 
 <img align="right" width="40%" src="https://user-images.githubusercontent.com/90463213/160252492-a086b59e-040c-475c-aa16-97f14ac36c4a.png">
 <img width="40%" src="https://user-images.githubusercontent.com/90463213/160252275-8b207da0-64ad-4fa7-a6f2-afd440386fe9.png
 ">
 
-***
-
-
+<br/>
+<br/>
 
 ### 1. Power Switch
 The Power switch is located on the left side of the cart on the electronics box under the platform. It turns the cart’s electronics on and off. When the cart is turned on, wireless signals will instruct the cart to raise or lower its platform to a specified height.
