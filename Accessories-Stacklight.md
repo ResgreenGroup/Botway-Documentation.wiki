@@ -17,11 +17,11 @@ The charging port is located on the right-hand side of the device next to the po
 
 
 #### 3. LED light
-The LED light is located on the left side of the device. Its color can be customized and it also has a feature where it can blink. Setup of the LED light is performed in BotWay or other associated software. See our manual on BotWay for instructions on programing the light. The software used must read MQTT. The light can be rotated freely but a 5.0mm or 3/16” Allen wrench is needed to secure it. This wrench will (NOT) be sold with the device.
+The LED light is located on the left side of the device. Its color can be customized and it also has a feature where it can blink. Setup of the LED light is performed in BotWay or other associated software. See our manual on BotWay for instructions on programing the light. The software used must read MQTT. The light can be rotated freely but a 5.0mm or 3/16” Allen wrench is needed to secure it. This wrench will be sold with the device.
 
 
 #### 4. Wireless Setup Button
-The wireless setup button is on the left-hand side below the LED light. It will be used when connecting the device to the wireless network and its use is detailed in the wireless connection page.
+The wireless setup button is on the left-hand side below the LED light. It will be used when connecting the device to the wireless network and its use is detailed in the [wireless connection page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Wireless-Connection-Instructions).
 
 
 #### 5. OLED display
