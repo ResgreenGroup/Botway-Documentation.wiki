@@ -1,4 +1,4 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories)->[Proximity Sensor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-ProxSensor)
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)->[Proximity Sensor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accesories-ProxSensor)
 
 ## Summary
 Proximity Sensors can detect a Human being entering within its cone of vision. The sensor can see up to 20Ft away and in a 110 deg x 70 deg cone pattern. Proximity Sensors can be used to stop [Robots]() from entering blind corners, or any other [Triggerable Action]() via BotWay. Proximity Sensors are commonly used to control lights in offices, warehouses, etc but now they can be used to [Trigger]() so much more. Firmware is updateable OTA and configured easily through an Internet Browser.
