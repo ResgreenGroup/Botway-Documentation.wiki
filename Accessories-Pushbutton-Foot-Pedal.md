@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)->[Pushbutton\Foot Pedal](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton-Foot-Pedal)
 
-### Pushbutton
+## Pushbutton
 
 
 
