@@ -49,7 +49,7 @@ BotWay can control wireless scissor lifts using [Trigger Actions](https://github
 ***
 
 ### Wireless <a name="ProxSensor">Proximity Sensors</a>
-BotWay utilizes IR Proximity Sensors to [Trigger] actions for other connected devices or control [Traffic]() for [Tags](). IR Proximity Sensors talk wirelessly over MQTT to BotWay and can be used to detect People entering or staying in a zone. 
+BotWay utilizes IR Proximity Sensors to [Trigger](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) actions for other connected devices or control [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic) for [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). IR Proximity Sensors talk wirelessly over MQTT to BotWay and can be used to detect People entering or staying in a zone. 
 
 Image:
 
