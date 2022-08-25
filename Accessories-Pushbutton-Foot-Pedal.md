@@ -21,7 +21,7 @@ The charging port is located on the left-hand side of the device next to the pow
 #### 3. Wireless Setup Button
 The wireless setup button is on the right-hand side. It will be used when connecting the device to the wireless network and its use is detailed in the [wireless connection page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Wireless-Connection-Instructions).
  
-<img width="40%" src="https://user-images.githubusercontent.com/90460701/186729687-85fbbd42-3e34-4c75-a374-105421917138.jpg">
+<img width="40%" src="https://user-images.githubusercontent.com/90460701/186731889-6833e46d-b9a9-4815-8be2-fb2c46d5afd6.jpg">
 
 #### 4. OLED Display
 The OLED display  is on the front of the device. It shows the status of the Pushbutton and other pieces of useful information. The date and time are on shown on the bottom of the screen. The associated software and number of recorded presses are on top of the screen; the button counter uses a handshake (sent/received) mechanism, with number of presses registered by the device on the left and the number of presses registered by the software on the right. The device’s name in BotWay and button press status is in the middle. Names are not yet changeable. 
