@@ -41,7 +41,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
             ![BW Add Tag Shadow](https://user-images.githubusercontent.com/90463213/160256770-f156183f-f39c-424e-a12f-02c45a59a55e.png)
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Remove Tags
-            * The Remove Tags button opens a dialog box to enter [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) numbers to remove. 
+            * The Remove [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) button opens a dialog box to enter Tag numbers to remove. 
             * Tags can be removed individually, comma separated or using multiple lines. Example Below:
             * Image: Removing Tags Example
 
