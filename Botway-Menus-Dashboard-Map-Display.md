@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)->[Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
 ### <a name="MapDisplay" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display">Map Display</a>
-The [Map Display](#) shows the current map, all undocked [Tags](#) and allows access to most of the windows an operator will ever need. The [Map Display](#) is broken up into the follow areas of interest:
+The Map Display shows the current map, all undocked [Tags](#) and allows access to most of the windows an operator will ever need. The Map Display is broken up into the follow areas of interest:
 * <a name="MapDisplayToolbar">Map Display Toolbar</a>
     * The Map Display Toolbar contains controls for creating, editing and deleting [Tags](#). It also contains access to the edit menus for [Buttons](#), [Triggers](#) and [Cycle Definitions](#). Items on the toolbar are restricted to Admins only. In order to enable editing you must click the [Edit Button](). When you enter edit mode the toolbar will change as shown below:
     * Image: Edit Mode NOT active
