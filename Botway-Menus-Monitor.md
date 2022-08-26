@@ -8,7 +8,7 @@ Image:
 ***
 
 ### Device Information Table
-All [Robots]() and [Accessories]() connected during the current session of BotWay are listed here. The Device Info contains the device #, Status, communication protocol, device type, device display name, first comm, last comm and the UUID of the device.
+All [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) and [Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories) connected during the current session of BotWay are listed here. The Device Info contains the device number, status, communication protocol, device type, device display name, first comm, last comm and the UUID of the device.
 
 Image: 
 
