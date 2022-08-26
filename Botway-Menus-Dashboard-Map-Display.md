@@ -18,7 +18,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Show Dock
             * The Show Dock checkbox shows or hides the Tag dock. 
-            * The Dock is located on the left side of the Map and holds any Tags not placed on the [Map](#).
+            * The Dock is located on the left side of the Map and holds any [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) not placed on the [Map](#).
             * Image: Show Dock Checkbox
 
             
