@@ -79,9 +79,9 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
         ![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
     * Tags
         * Docked Tags
-            * When a new [Tag](#) is created it automatically is placed in the [Dock](#).
+            * When a new [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) is created it automatically is placed in the [Dock](#).
             * To show the [Dock](#) you must be in Edit Mode and must toggle the [Show Dock Checkbox](#).
-            * [Tags](#) are shrunk to save space in the [Dock](#), but will grow to full size when placed outside of the [Dock](#).
+            * Tags are shrunk to save space in the [Dock](#), but will grow to full size when placed outside of the [Dock](#).
         * Active Tags
             * When a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) is placed on the [Map](#) it becomes Active.
             * Active Tags can be placed anywhere on the [Map](#) by clicking and dragging them to the proper position.
