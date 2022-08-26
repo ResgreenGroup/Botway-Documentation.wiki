@@ -1,11 +1,11 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)->[Error-Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log)
 ## Summary
-The [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log) shows the last X error messages from the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from the [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles). The Error Log display area is broken up into the follow areas of interest:
+The Error Log shows the last X error messages from the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from the [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles). The Error Log display area is broken up into the follow areas of interest:
 * Error Report Table
     * ID
     * Time
     * Vehicle
-    * [Cycle](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycle)
+    * [Cycle](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
     * Tag
     * Route
     * Battery
