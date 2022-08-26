@@ -87,7 +87,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
             * Active Tags can be placed anywhere on the [Map](#) by clicking and dragging them to the proper position.
             * You can change the location of the Tag text by right clicking on a Tag on the [Map](#) while in Edit Mode.
                 * It will snap between the Top, Right, Bottom, Left sides with each right click.
-                * The color of the Tag number text can be changed by Admin users in the [Settings](#) menu.
+                * The color of the Tag number text can be changed by Admin users in the [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu.
         * Traffic Tags
     * Active Robots
     * Traffic Status
