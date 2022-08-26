@@ -14,7 +14,7 @@ BotWay [Tags]() can be transformed into a **Traffic Stop** with a few simple cli
 5. BotWay sends a GO Command to AGV2.
 6. Repeat every-time Any AGV arrives at [Tag]() 200.
 
-### Creating a New Traffic <a name="CreatingStops">Stop</a>
+### <a name="Creating a New Traffic Stop" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic">Creating a new Traffic Stop</a>
 * You can create [Traffic Stops](#) by double clicking on any active [Tag](#) on the map while in Edit Mode.
 * When a [Tag](#) is in Traffic Mode the [Tag](#) number is highlighted Blue.
 * To exit Traffic Mode you double-click, again, on the original [Tag](#) that started Traffic Mode.
