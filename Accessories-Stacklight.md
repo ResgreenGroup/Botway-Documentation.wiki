@@ -21,7 +21,7 @@ The LED light is located on the left side of the device. Its color can be custom
 
 
 #### 4. Wireless Setup Button
-The wireless setup button is on the left-hand side below the LED light. It will be used when connecting the device to the wireless network and its use is detailed in the [wireless connection page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Wireless-Connection-Instructions).
+The wireless setup button is on the left-hand side below the LED light. It will be used when connecting the device to the wireless network and its use is detailed in the [wireless connection page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Wireless-Connection-Instructions).
 
 
 #### 5. OLED display
