@@ -24,57 +24,57 @@ BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) c
     Image: Entering Traffic Mode for a Tag
 ![BWMapTrafficStart Shadow](https://user-images.githubusercontent.com/90463213/160252677-dc9ecd81-c8cd-40f7-a4aa-31a2d26a6a73.png)
 
-    * Double-click on any [Tags](#) that are to be in the Locklist for the highlighted blue Tag. These tags will show their Tag in a highlighted green.
+    * Double-click on any Tags that are to be in the Locklist for the highlighted blue Tag. These tags will show their Tag in a highlighted green.
                 
     Image: Add a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to the Locklist
     ![BW Traffic Add Shadow](https://user-images.githubusercontent.com/90463213/160253038-0783b137-b6bd-41e7-be5c-29d6bb0668c9.png)
            
-    * Double-click, again, on the highlighted blue [Tag](#) to complete the assignment. This will exit Traffic Mode and remove the highlights.
+    * Double-click, again, on the highlighted blue Tag to complete the assignment. This will exit Traffic Mode and remove the highlights.
 
     Image: Exit Traffic Mode and see the New Traffic Stop
     ![BW traffic New Shadow](https://user-images.githubusercontent.com/90463213/160253120-e0394efe-69b1-494a-92b8-f3f09115e2ac.png)
            
-    Image: Traffic Status showing a new [Traffic Stop](#)
+    Image: Traffic Status showing a new Traffic Stop
 
     ![BW Traffic Status New Example Shadow](https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png)
 ***
 
 ### Checking Traffic <a name="CheckingTraffic">Status</a>
-* You can see the current status of Traffic in 2 different ways.
+ * The current status of Traffic can be seen in 2 different ways.
     1. Individual **Traffic Stop**
         * To view the current status of an individual **Traffic Stop** look at it's icon on the [Map Display].
         * There are 4 different states the **Traffic Stop** can have.
             * Traffic Empty
-                * If there is NOT a [Robot]() at the **Traffic Stop** the [Tag]() icon will be "Empty" as shown in the image below.
+                * If there is NOT a [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) at the Traffic Stop the [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) icon will be "Empty" as shown in the image below.
                 * Image:
                 
                 ![TrafficLightOff](https://user-images.githubusercontent.com/90460540/159683081-e726ff7a-a7d8-43d6-9c3b-aac32c4455f9.png)
 
             * Traffic Clear
-                * If there is a [Robot]() at the **Traffic Stop** and there are NOT other [Robots] at any dependent [Tags]() the icon will be "Green" as shown in the image below.
+                * If there is a Robot at the **Traffic Stop** and there are NOT other Robots at any dependent Tags the icon will be "Green" as shown in the image below.
                 * Image:
                 
                 ![TrafficLightGreen](https://user-images.githubusercontent.com/90460540/159683571-c95549aa-cdb2-407b-8a99-aaecbe113dae.png)
 
             * Traffic Warning
-                * If there is a [Robot]() at the **Traffic Stop**, but it is "Waiting" at the [Tag]() the icon will be "Yellow" as shown in the image below.
+                * If there is a Robot at the **Traffic Stop**, but it is "Waiting" at the Tag the icon will be "Yellow" as shown in the image below.
                 * Image:
                 
                 ![TrafficLightYellow](https://user-images.githubusercontent.com/90460540/159683978-3d22792d-7dfe-4797-91f3-4414cc73e752.png)
 
             * Traffic Stopped
-                * If there is a [Robot]() at the **Traffic Stop** and another [Robot]() at any dependent [Tags]() the icon will be "Red" as shown in the image below.
+                * If there is a Robot at the **Traffic Stop** and another Robot at any dependent Tags the icon will be "Red" as shown in the image below.
                 * Image:
                 
                 ![TrafficLightRed](https://user-images.githubusercontent.com/90460540/159684117-c175a410-6242-4c70-ab5a-c25fa5467b69.png)
 
-    2. All **Traffic Stops**
-        * All **Traffic Stops** are shown in the [Traffic Status]() area of the [Dashboard]().
+    2. All Traffic Stops
+        * All Traffic Stops are shown in the [Traffic Status]() area of the [Dashboard]().
         * There are 4 states here as well that directly correspond to the individual **Traffic Stops** icon colors.
-        * The [Tag]() number in the first column of the table is the **Traffic Stop**.
-        * Additional columns in that same row are used to list the dependent [Tags]() that form the **Locklist**.
+        * The Tag number in the first column of the table is the Traffic Stop.
+        * Additional columns in that same row are used to list the dependent Tags that form the Locklist.
                 
-        Image: The [Traffic Status]() Table
+        Image: The Traffic Status Table
 
     ![BW Traffic Status New Example Shadow](https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png)
 ***
