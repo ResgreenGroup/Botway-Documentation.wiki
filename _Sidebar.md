@@ -35,6 +35,7 @@
   * [PullBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-PullBuddy)
   * [Fred/Freddie](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-Fred)
   * [LilBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-LilBuddy)
+  * [BigBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-BigBuddy)
 </details>
 
 ***
