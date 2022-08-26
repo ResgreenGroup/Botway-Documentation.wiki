@@ -27,13 +27,13 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Zoom
             * The Zoom Selector changes the size of all Tag icons on the [Map](#). 
-            * Changing the Zoom does NOT affect the position of a Tag, only the size of the icon.
+            * Changing the Zoom does NOT affect the position of a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags), only the size of the icon.
             * Image: Zoom Selector
    
             ![BW Zoom Selector Shadow](https://user-images.githubusercontent.com/90463213/160256684-104b2810-0a41-419f-99f1-7aabed966ca2.png)
             * This is normally "Greyed-Out" unless you are currently in Edit Mode.
         * Add Tags
-            * The Add Tags button opens a dialog box to enter new [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) numbers. 
+            * The Add [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) button opens a dialog box to enter new Tag numbers. 
             * Tags can be added individually, comma separated or using multiple lines. Example Below:
             * Image: Adding Tags Example
 
