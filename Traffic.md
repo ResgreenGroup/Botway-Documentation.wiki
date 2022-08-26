@@ -69,7 +69,7 @@ BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) c
                 ![TrafficLightRed](https://user-images.githubusercontent.com/90460540/159684117-c175a410-6242-4c70-ab5a-c25fa5467b69.png)
 
     2. All Traffic Stops
-        * All Traffic Stops are shown in the [Traffic Status]() area of the [Dashboard]().
+        * All Traffic Stops are shown in the [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status) area of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard).
         * There are 4 states here as well that directly correspond to the individual **Traffic Stops** icon colors.
         * The Tag number in the first column of the table is the Traffic Stop.
         * Additional columns in that same row are used to list the dependent Tags that form the Locklist.
