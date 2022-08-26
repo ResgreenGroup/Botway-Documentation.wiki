@@ -20,7 +20,7 @@ PullBuddy is simple to configure for your specific application. Command programm
 
 PullBuddy can pickup and drop off Carts and Load Handling Frames with its retractable Pin mechanism. With a towing capacity of 2000 lbs. at a rate of up to 200 Feet Per Minute. Custom carts can be manufactured to fit PullBuddy following our [LHF/Cart Specification Guide](). This guide explains the sizing and spacing of components for your LHF/Cart to properly mate with PullBuddy.
 
-Additionally RGGI can manufacture Custom IIOT Carts that can be controlled via BotWay like our [Scissor Lift](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Scissor-Lift). Custom carts can have weight sensors, alignment detection, scissor lifts, part counting or other custom sensors and actuators for your application. All carts have a custom battery solution and wireless communication to make Tethering with traditional wire harnesses directly to a [Robot]() obsolete. Carts can freely attach and detach from PullBuddy on Command while still having sensor input and control through BotWay.
+Additionally RGGI can manufacture Custom IIOT Carts that can be controlled via BotWay like our [Scissor Lift](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ScissorLift). Custom carts can have weight sensors, alignment detection, scissor lifts, part counting or other custom sensors and actuators for your application. All carts have a custom battery solution and wireless communication to make Tethering with traditional wire harnesses directly to a Robot obsolete. Carts can freely attach and detach from PullBuddy on Command while still having sensor input and control through BotWay.
 ***
 
 
