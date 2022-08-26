@@ -67,7 +67,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
                 * More information about the Cycle Configuration Menu is available on it's specific page.
                 * This is normally "Greyed-Out" unless you are currently in Edit Mode.
 * Map Display Area
-    * The Map Display Area contains the [Map](#), [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and currently active [Robots](#) that are at a visible Tag. There is more information about each part of the [Map Display](#) below:
+    * The Map Display Area contains the [Map](#), [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and currently active [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) that are at a visible Tag. There is more information about each part of the Map Display below:
     * Map
         * The [Map](#) is a background image that Tags are displayed over.
         * Your Map should be an accurate representation of your floor layout from a top-down perspective.
