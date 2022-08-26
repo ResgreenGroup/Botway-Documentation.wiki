@@ -60,20 +60,20 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
                 * This is normally "Greyed-Out" unless you are currently in Edit Mode.
             * Edit Triggers
                 * Edit [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) opens the [Trigger Configuration Menu](#).
-                * More information about the [Trigger Configuration Menu](#) is available on it's specific page.
+                * More information about the Trigger Configuration Menu is available on it's specific page.
                 * This is normally "Greyed-Out" unless you are currently in Edit Mode.
             * Edit Cycle Definitions
                 * Edit [Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles) opens the Cycle Configuration Menu.
                 * More information about the Cycle Configuration Menu is available on it's specific page.
                 * This is normally "Greyed-Out" unless you are currently in Edit Mode.
 * Map Display Area
-    * The [Map Display Area](#) contains the [Map](#), [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and currently active [Robots](#) that are at a visible Tag. There is more information about each part of the [Map Display](#) below:
+    * The Map Display Area contains the [Map](#), [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and currently active [Robots](#) that are at a visible Tag. There is more information about each part of the [Map Display](#) below:
     * Map
         * The [Map](#) is a background image that Tags are displayed over.
-        * Your [Map](#) should be an accurate representation of your floor layout from a top-down perspective.
+        * Your Map should be an accurate representation of your floor layout from a top-down perspective.
             * View a guide [here](#) on how to create a map from an existing blueprint.
             * View a guide [here](#) on how to create a map from scratch.
-        * You can change the [Map](#) image in [Settings](#) while logged in as Admin.
+        * You can change the Map image in [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) while logged in as Admin.
         * Image: Example Map Image. NOTE: This example has a white background. You can use a transparent background for your map.
         
         ![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
