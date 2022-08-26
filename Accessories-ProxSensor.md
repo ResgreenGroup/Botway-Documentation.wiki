@@ -31,4 +31,4 @@ The OLED display is on the front of the device. It shows the status of the Proxi
 <img align="center" width="40%" src="https://user-images.githubusercontent.com/90460701/186732275-f0b8ac39-c80b-4e4a-ade4-a35ee164d7f9.jpg">
 
 ### 5. Proximity Detector
-The detector is an infrared proximity sensor located on the front of the device underneath the OLED display. It has a range of 20 feet (6 meters) and a field of vision of 110 degrees horizontally and 70 degrees vertically. The proximity sensor’s output is variable and depends on what it “sees.” When interacting with BotWay, the fact t
+The detector is an infrared proximity sensor located on the front of the device underneath the OLED display. It has a range of 20 feet (6 meters) and a field of vision of 110 degrees horizontally and 70 degrees vertically. The proximity sensor’s output is variable and depends on what it “sees.” When interacting with BotWay, the data that can be used is distance to detected object and angles from straight forward.
