@@ -77,7 +77,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
         * Image: Example Map Image. NOTE: This example has a white background. You can use a transparent background for your map.
         
         ![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
-    * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
+    * Tags
         * Docked Tags
             * When a new [Tag](#) is created it automatically is placed in the [Dock](#).
             * To show the [Dock](#) you must be in Edit Mode and must toggle the [Show Dock Checkbox](#).
