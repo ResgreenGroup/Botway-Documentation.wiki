@@ -7,7 +7,7 @@ Image: Job Queue
 ![BW Job Queue Example](https://user-images.githubusercontent.com/73597118/160467745-4b3c1fbe-6159-470f-9d57-1eed3487e1d7.PNG)
 ***
 
-### <a name="What are Jobs? " href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">What are Jobs? </a>
+### <a name="What are Jobs" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">What are Jobs</a>
 * BotWay uses Jobs to queue routes to be sent to [Robots]() that arrive at a specific location.
 * Jobs MUST have a Job Type, Starting Tag, Route to Start On, End Tag, End Route and a Status at End Tag
     * Job Types
