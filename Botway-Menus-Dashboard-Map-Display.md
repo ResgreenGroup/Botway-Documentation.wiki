@@ -80,12 +80,12 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
     * Tags
         * Docked Tags
             * When a new [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) is created it automatically is placed in the [Dock](#).
-            * To show the [Dock](#) you must be in Edit Mode and must toggle the [Show Dock Checkbox](#).
-            * Tags are shrunk to save space in the [Dock](#), but will grow to full size when placed outside of the [Dock](#).
+            * To show the Dock you must be in Edit Mode and must toggle the [Show Dock Checkbox](#).
+            * Tags are shrunk to save space in the Dock, but will grow to full size when placed outside of the Dock.
         * Active Tags
             * When a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) is placed on the [Map](#) it becomes Active.
-            * Active Tags can be placed anywhere on the [Map](#) by clicking and dragging them to the proper position.
-            * You can change the location of the Tag text by right clicking on a Tag on the [Map](#) while in Edit Mode.
+            * Active Tags can be placed anywhere on the Map by clicking and dragging them to the proper position.
+            * You can change the location of the Tag text by right clicking on a Tag on the Map while in Edit Mode.
                 * It will snap between the Top, Right, Bottom, Left sides with each right click.
                 * The color of the Tag number text can be changed by Admin users in the [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu.
         * Traffic Tags
