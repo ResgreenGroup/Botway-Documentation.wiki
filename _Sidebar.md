@@ -122,9 +122,8 @@
 <details>
   <summary>More</summary>
 
-  1. [System Requirements](https://github.com/ResgreenGroup/Botway-Documentation/wiki/System-Requirements)
-  2. [Troubleshooting](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Troubleshooting)
-  3. [F.A.Q.](https://github.com/ResgreenGroup/Botway-Documentation/wiki/FAQ)
+  1. [Troubleshooting](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Troubleshooting)
+  2. [F.A.Q.](https://github.com/ResgreenGroup/Botway-Documentation/wiki/FAQ)
 </details>
 
 ***
