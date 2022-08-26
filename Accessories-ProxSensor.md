@@ -20,7 +20,7 @@ The charging port is located on the left-hand side of the device next to the pow
 <img width="30%" src="https://user-images.githubusercontent.com/90460701/186260354-3084a500-c804-470e-ac60-b48d404afb2c.jpg">
 
 ### 3. Wireless Setup Button
-The wireless setup button is on the right-hand side below the LED light. It will be used when connecting the device to the wireless network and its use is detailed in the [wireless connection page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Wireless-Connection-Instructions).
+The wireless setup button is on the right-hand side below the LED light. It will be used when connecting the device to the wireless network and its use is detailed in the [wireless connection page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Wireless-Connection-Instructions).
 
 <img align="center" width="40%" src="https://user-images.githubusercontent.com/90460701/186732220-2002de44-60f4-4793-a18c-6d8447220f44.jpg">
 
