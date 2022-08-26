@@ -10,7 +10,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
     ![BW Map Toolbar Edit Shadow](https://user-images.githubusercontent.com/90463213/160256514-abff3fc7-df11-4180-aabb-a422b2331f37.png)
 
         * Edit
-            * The Edit button enables Edit Mode while on the [Map Display](#).
+            * The Edit button enables Edit Mode while on the Map Display.
             * When you are in Edit Mode the button will change to "Save".
             * The Edit button will be "Greyed-Out" unless you are logged in as Admin.
         * Cancel
