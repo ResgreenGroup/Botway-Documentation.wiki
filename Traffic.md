@@ -21,12 +21,12 @@ BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) c
 * Below is a Step-by-Step example of creating a new Traffic Group
     * Double-click on the Tag that you want to become a Traffic Stop.
                 
-    Image: Entering Traffic Mode for a [Tag](#)
+    Image: Entering Traffic Mode for a Tag
 ![BWMapTrafficStart Shadow](https://user-images.githubusercontent.com/90463213/160252677-dc9ecd81-c8cd-40f7-a4aa-31a2d26a6a73.png)
 
-    * Double-click on any [Tags](#) that are to be in the **Locklist** for the highlighted blue [Tag](#). These tags will show their [Tag](#) in a highlighted green.
+    * Double-click on any [Tags](#) that are to be in the Locklist for the highlighted blue Tag. These tags will show their Tag in a highlighted green.
                 
-    Image: Add a [Tag](#) to the [Locklist](#)
+    Image: Add a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to the Locklist
     ![BW Traffic Add Shadow](https://user-images.githubusercontent.com/90463213/160253038-0783b137-b6bd-41e7-be5c-29d6bb0668c9.png)
            
     * Double-click, again, on the highlighted blue [Tag](#) to complete the assignment. This will exit Traffic Mode and remove the highlights.
