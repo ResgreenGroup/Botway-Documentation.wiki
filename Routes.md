@@ -1,16 +1,16 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
 
 ## Summary
-Routes represent a collection of Tags. A Tag can be used only once per route and must have a command linked to it. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by Robot and are set in the "routeData.xml" file in the Botway "data" folder or from BotWay itself. Each Tag within a route must contain a robot tag that matches any robot that can run that route and tag combination.
+Routes represent a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). A Tag can be used only once per route and must have a command linked to it. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) and are set in the "routeData.xml" file in the Botway "data" folder or from BotWay itself. Each Tag within a route must contain a robot tag that matches any robot that can run that route and tag combination.
 ## Editing Through BotWay
 
 ![image](https://user-images.githubusercontent.com/104447688/174646560-e5455693-727d-45b5-b376-a2a53e87f796.png)
 
-After logging in, one can hit the Edit Routes Button to display an editable table. Each row neatly and separately displays the following:
+After logging in, click the "Edit Routes" Button to display an editable table. Each row displays the following:
 
 * Route
 
-* Tag
+* [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 
 * Device name 
 
@@ -21,7 +21,13 @@ After logging in, one can hit the Edit Routes Button to display an editable tabl
 
 ![image](https://user-images.githubusercontent.com/104447688/174653833-5f6faa93-5c40-47cb-be7e-8c26a8889ca4.png)
 
-Within the editor, one may navigate to the desired cell by using standard keyboard and mouse inputs. To edit a cell, one may simply start typing in the selected cell. When editing cells, the cell will be displayed in yellow to indicated is has been edited. One can hit the Insert Row Button to insert a single blank line to the end of the table. Inserted lines will require valid values for all columns in order to save. Otherwise, the editor will display errors and disallow saving. When pressing the Remove Row Button, the selected rows will be grayed out and no longer editable. Removed rows will be deleted after hitting the Save Button. Data will only be allowed to be saved if changes were made and no errors are present. One will know if an error is present by viewing the status bar at the bottom of the window. Additionally, Errors will be colored light pink. Specific information about the error may be displayed by hovering over the light pink colored cell to display a message detailing the error.  
+* Within the editor, the user may navigate to the desired cell by using standard keyboard and mouse inputs. To edit a cell, start typing in the selected cell. When editing cells, the cell will be displayed in yellow to indicated that it is being edited. 
+
+* The "Insert Row" Button will insert a single blank line to the end of the table. Inserted lines will require valid values for all columns in order to save; otherwise, the editor will display errors and prevent saving. 
+
+* When pressing the Remove Row Button, the selected rows will be grayed out and no longer editable. Removed rows will be deleted after hitting the Save Button. Data will only be allowed to be saved if changes were made and no errors are present. 
+
+* Errors are shown in the status bar at the bottom of the window; additionally, they will be colored light pink. Specific information about the error may be displayed by hovering over the light pink colored cell to display a message detailing the error.  
 
 ## Manually Adding (XML)
 Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10.
