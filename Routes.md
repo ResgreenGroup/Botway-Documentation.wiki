@@ -1,7 +1,7 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
 
 ## Summary
-Routes represent a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). A Tag can be used only once per route and must have a command linked to it. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) and are set in the "routeData.xml" file in the Botway "data" folder or from BotWay itself. Each Tag within a route must contain a robot tag that matches any robot that can run that route and tag combination.
+Routes represent a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). A Tag can be used only once per route and must have a command linked to it. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) and are set in the "routeData.xml" file in the BotWay "data" folder or from BotWay itself. Each Tag within a route must contain a robot tag that matches any robot that can run that route and tag combination.
 ## Editing Through BotWay
 
 ![image](https://user-images.githubusercontent.com/104447688/174646560-e5455693-727d-45b5-b376-a2a53e87f796.png)
