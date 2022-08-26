@@ -15,25 +15,25 @@ Image: Job Queue
         * Concurrent - This Job MUST be completed before the next Job can be started
         * Exclusive - Only one instance of the Job with this Job's attributes can be queued at once
     * Starting Tag
-        * The starting tag refers to the tag a [Robot]() must be stopped at to be able to receive the job.
-        * The start tag is not tied to a specific Route #, any time a [Robot]() is stopped at the tag with a status of WAITING it can get the Job.
+        * The starting tag refers to the tag a Robot must be stopped at to be able to receive the job.
+        * The start tag is not tied to a specific Route #, any time a Robot is stopped at the tag with a status of WAITING it can get the Job.
     * Route to Start On
-        * When a Job is sent to a [Robot]() it is really being sent a route change and a GO command.
-        * This starts the [Robot]() on the correct [Route]() and it will follow the route commands for that [Route]().
+        * When a Job is sent to a Robot it is really being sent a route change and a GO command.
+        * This starts the Robot on the correct Route and it will follow the route commands for that Route.
     * End Tag
         * The end tag is used to know when the Job is complete.
-        * Your end tag can be any tag that the [Robot]() will eventually reach when the job is complete.
+        * Your end tag can be any tag that the Robot will eventually reach when the job is complete.
     * End Route
         * The end route is used together with the end tag to specify what route the job ends on.
-        * Your end route should eventually be run by the [Robot]() handling the Job.
+        * Your end route should eventually be run by the Robot handling the Job.
         * Example: 
             * Assume Route 10 the the "Route to Start On".
             * Route 10 jumps to Route 20 before passing the "End Tag" of the Job.
             * The "End Route" will be Route 20, not Route 10.
     * Status at End Tag
-        * When a [Robot]() passes the "End Tag" and "End Route", the Job completes.
+        * When a Robot passes the "End Tag" and "End Route", the Job completes.
         * The Status of the Job can either be Completed, or Staged.
         * Completed finishes the Job entirely letting the Queue move on
-        * Staged requires an additional Completer to signal BotWay after the [Robot]() passes the "End Tag" and "End Route".
+        * Staged requires an additional Completer to signal BotWay after the Robot passes the "End Tag" and "End Route".
 
 ***
