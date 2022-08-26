@@ -6,7 +6,7 @@ The Error Log shows the last X error messages from the currently selected [Robot
     * Time
     * Vehicle
     * [Cycle](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
-    * Tag
+    * [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
     * Route
     * Battery
     * Error
