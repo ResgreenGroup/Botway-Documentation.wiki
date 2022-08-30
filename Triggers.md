@@ -2,7 +2,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 ## Triggers
 
-Triggers are a powerful tool in BotWay that allow for interaction with the world. In the software, they are essentially conditional statements that can be inserted at any point. Triggers interact with devices in the world like Stacklights. Data from devices, tags, time information, location information, or anything else can act as a condition to set off the trigger.
+Triggers are a powerful tool in BotWay that allows for interaction with the world. They are conditional statements that can be used t cause an action to be taken; for instance, a Stacklight can be turned on when a vehicle arrives at a specified location. Data from devices, tags, time information, location information, and many more data elements can act as a condition to set off the trigger.
 
 ### How to Initialize a trigger
 
@@ -10,7 +10,7 @@ Triggers are a powerful tool in BotWay that allow for interaction with the world
 
 2. First, the condition needs to be established; after clicking "add" the cursor will move to the input line next to the test button. In this line, the user will need to script conditions for the new trigger to activate using standard JAVA logic. Triggers always evaluate the condition to "True" or "False." When the condition evaluates to "True" the trigger is set off and the actions associated with it are performed.
 
-3. The test button can be used before finalizing the conditions in order to query the output of the condition. Real time changes to the physical environment usually change this condition so testing multiple times may be necessary. Once the condition behaves as desired, the trigger can be saved by selecting the "save" button on the top of the window.
+3. The test button can be used before finalizing the conditions in order to see their output. Real-time changes to the physical environment may change the evaluation of the condition, so testing multiple times may be necessary. Once the evaluation behaves as desired, the trigger can be saved by selecting the "save" button on the top of the window.
 
 4. Now that the trigger is saved its condition and ID number should appear in the top half of the page in the first table. The next step is to select this trigger and press the "add" button on the lower half of the page. Each trigger can have one or more output actions associated with it. Once the "add" button is clicked the bottom-right table becomes editable. 
 
