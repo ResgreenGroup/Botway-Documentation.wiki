@@ -26,3 +26,6 @@ The wireless setup button is on the left-hand side below the LED light. It will 
 
 #### 5. OLED display
 The OLED display is on the front of the device. It shows the status of the Stack Light and other pieces of useful information. The date and time are on shown on the bottom of the screen. The associated software and color of the LED are on the top of the screen. The device’s name in BotWay is in the middle. Names are not yet changeable.
+
+### Interaction with Software
+Stacklights do not output anything and instead are the targets of [triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers). the light can be commanded to turn on, turn off, change color, begin blinking, stop blinking, etc.
