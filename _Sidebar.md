@@ -83,7 +83,6 @@
 
   * [MQTT General Explanation](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards-MQTT)
   * [BotWay Communication Protocol](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards-BotWay)
-  * [RGGI and MRIS](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards-RGGI-MRIS)
 </details>
 
 ***
