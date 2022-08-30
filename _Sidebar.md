@@ -49,7 +49,7 @@
 <details>
   <summary>More</summary>
 
-  * [Wireless Connection Instructions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Wireless-Connection-Instructions)
+  * [Wireless Connection Instructions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Wireless-Connection-Instructions)
   * [Pushbutton\Foot Pedal](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton-Foot-Pedal)
   * [Stacklight](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Stacklight)
   * [Scissor Lift](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ScissorLift)
