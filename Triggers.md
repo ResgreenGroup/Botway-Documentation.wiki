@@ -2,7 +2,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 ## Triggers
 
-Triggers are a powerful. In the software, they are essentially conditional statements that can be inserted at any point. Triggers interact with devices in the world like Stacklights. Data from devices, tags, time information, location information, or anything else can act as a condition to set off the trigger.
+Triggers are a powerful tool in BotWay that allow for interaction with the world. In the software, they are essentially conditional statements that can be inserted at any point. Triggers interact with devices in the world like Stacklights. Data from devices, tags, time information, location information, or anything else can act as a condition to set off the trigger.
 
 ### How to Initialize a trigger
 
