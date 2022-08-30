@@ -1,2 +1,0 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Communication Standards](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)->[RGGI/MRIS](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards-RGGI-MRIS)
-## Summary
