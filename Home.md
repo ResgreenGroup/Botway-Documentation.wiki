@@ -6,7 +6,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 
 
-### System Requirements
+# System Requirements
 - OS: Windows 8.1, 10, or 11, or Ubuntu 18.04+
 - RAM: 1+ GB
 - CPU: 1+ GHZ 2+ Cores
