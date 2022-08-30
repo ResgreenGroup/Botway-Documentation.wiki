@@ -66,7 +66,8 @@ The OLED display  is on the front of the device. It shows the status of the Push
 These devices are meant to be used with BotWay; however, any software that reads MQTT will be able to recognize the signals sent by these devices. These devices output “on” actions which need to be interpreted by the software. The response by the associated system needs to be tailored in the software. Example uses are detailed here.
 
 ### Examples
-
-   1. Used to call a Robot over to a station
-   2. Send a robot to a drop-off point
-   3. Send a basic "on" and "off" actions
+Buttons send signals to BotWay that contain information about the device. BotWay receives the signal in the form of a single ID string made up of the device ID and the number assigned to the pressed button (each device can have as many as four functional buttons on its front face). BotWay needs to be told what to do once it recognizes the ID; it can trigger one of four actions unless a trigger is applied to it. 
+1. Add a job to the job queue.
+2. Release a robot from a tag onto a specific route.
+3. Pause the job queue and halt robot action.
+4. Resume the job queue.
