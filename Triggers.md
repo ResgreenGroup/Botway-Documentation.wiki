@@ -26,5 +26,30 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 ### Trigger Limitations
 
+Tokens
+[TIME]: HH:mm:ss
+[BotWay.Version]: VX.X.X
+[JobQueue.Paused]: True, False
+[JobQueue.Count]: Number
+[ASAR.Status]: UNKNOWN, OK, EMPTY, FULL
+
+[VID.Batt]: Number
+[VID.Tag]: Text
+[VID.Route]: Text
+[VID.Speed]: Number
+[VID.CommLoss]: True, False
+[VID.Error]: NONE,UNKNOWN,E_STOP,BUMPER_STOP,TRACK_LOSS,PAYLOAD_ERROR,LOW_VOLTAGE,NO_CHARGE,NETWORK_LOSS,BOTWAY_LOSS,TAG_NOT_FOUND
+[VID.Status]: IDLE, NAVIGATING, DISABLED, OFFLINE, CHARGING, WAITING_HUMAN_EVENT, WAITING_EXTERNAL_EVENT, WAITING_INTERNAL_EVENT, MANUAL_MODE
+[VID.CycleStatus]: 0, 1
+[VID.MinCycleTime]: Number
+[VID.MaxCycleTime]: Number
+[VID.LastCycleTime]: Number
+[VID.TotalCycleTime]: Number
+[VID.ArrivalStatus]: UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED
+
+
+
+
+
 
 
