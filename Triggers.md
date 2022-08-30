@@ -26,30 +26,26 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 ### Trigger Limitations
 
-Tokens
-[TIME]: HH:mm:ss
-[BotWay.Version]: VX.X.X
-[JobQueue.Paused]: True, False
-[JobQueue.Count]: Number
-[ASAR.Status]: UNKNOWN, OK, EMPTY, FULL
+When writing the conditions for the enactment of a trigger, placeholders called tokens are used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition: for example, if the time is needed for evaluating a condition then the token [Time] can be used. When the condition is evaluated, then "[time]" will be replaced with its actual timestamp in HH:MM:SS before it is evaluated according to the logic of the condition. Below is a table detailing the various tokens in BotWay, their outputs and some examples of their use.
 
-[VID.Batt]: Number
-[VID.Tag]: Text
-[VID.Route]: Text
-[VID.Speed]: Number
-[VID.CommLoss]: True, False
-[VID.Error]: NONE,UNKNOWN,E_STOP,BUMPER_STOP,TRACK_LOSS,PAYLOAD_ERROR,LOW_VOLTAGE,NO_CHARGE,NETWORK_LOSS,BOTWAY_LOSS,TAG_NOT_FOUND
-[VID.Status]: IDLE, NAVIGATING, DISABLED, OFFLINE, CHARGING, WAITING_HUMAN_EVENT, WAITING_EXTERNAL_EVENT, WAITING_INTERNAL_EVENT, MANUAL_MODE
-[VID.CycleStatus]: 0, 1
-[VID.MinCycleTime]: Number
-[VID.MaxCycleTime]: Number
-[VID.LastCycleTime]: Number
-[VID.TotalCycleTime]: Number
-[VID.ArrivalStatus]: UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED
-
-
-
-
-
-
+| Tokens | Output type | Examples |
+| ----------- | ------------ | ------------ |
+| [TIME] | HH:mm:ss |  |
+| [BotWay.Version] | VX.X.X |  |
+| [JobQueue.Paused] | True, False |  |
+| [JobQueue.Count] | Number |  |
+| [ASAR.Status] | UNKNOWN, OK, EMPTY, FULL |  |
+| [VID.Batt] | Number |  |
+| [VID.Tag] | Text |  |
+| [VID.Route] | Text |  |
+| [VID.Speed] | Number |  |
+| [VID.CommLoss] | True, False |  |
+| [VID.Error] | NONE / UNKNOWN / E_STOP / BUMPER_STOP / TRACK_LOSS / PAYLOAD_ERROR / LOW_VOLTAGE / NO_CHARGE / NETWORK_LOSS / BOTWAY_LOSS / TAG_NOT_FOUND |  |
+| [VID.Status] | IDLE \| NAVIGATING \| DISABLED \| OFFLINE \| CHARGING \| WAITING_HUMAN_EVENT \| WAITING_EXTERNAL_EVENT \| WAITING_INTERNAL_EVENT \| MANUAL_MODE |  |
+| [VID.CycleStatus] | 0, 1 |  |
+| [VID.MinCycleTime] | Number |  |
+| [VID.MaxCycleTime] | Number |  |
+| [VID.LastCycleTime] | Number |  |
+| [VID.TotalCycleTime] | Number |  |
+| [VID.ArrivalStatus] | UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED |  |
 
