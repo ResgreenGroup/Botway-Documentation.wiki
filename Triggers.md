@@ -33,7 +33,7 @@ When writing the conditions for the enactment of a trigger, placeholders called 
 | [TIME] | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : second.  | 18:15:22 |
 | [BotWay.Version] | VX.X.X | Outputs BotWay Version. | V2.4.34 |
 | [JobQueue.Paused] | True, False | Outputs true if the job queue is paused and false otherwise | true |
-| [JobQueue.Count] | Number | Outputs the number of non-completed jobs. | 121 |
+| [JobQueue.Count] | Number | Outputs the number of queued jobs. | 21 |
 | [ASAR.Status] | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
 | [VID.Batt] | Number | Battery Voltage. VID is vehicle ID aka robot name. | 22.9 |
 | [VID.Tag] | Text | Outputs the Tag that the vehicle is at. | A55 |
