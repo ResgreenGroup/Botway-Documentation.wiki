@@ -18,6 +18,13 @@ Triggers are a powerful. In the software, they are essentially conditional state
 
 6. Once the action table is filled, click the "save" button on the toolbar in the middle of the page. Steps 4-6 can be repeated many times for each created trigger to instruct changes in multiple devices when the trigger is activated. When the trigger is triggered, the associated actions are carried out sequentially in the order of their creation.
 
+***
+
+### Trigger Examples and Use
+
+***
+
+### Trigger Limitations
 
 
 
