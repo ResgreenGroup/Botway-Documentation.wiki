@@ -22,11 +22,17 @@ Image: Java Installation Screenshot
     - No settings need to be changed
 3. Open and edit the mosquitto.conf file
     - Usual location: C:\Program Files\mosquitto\
+    - Open desired text editor in administrator mode.
     - We need to edit our file to have the following lines uncommented or added.
-         - NOTE: The default file is very long but it is all commented out. You can choose to just copy and paste the settings below overwriting everything or just add the 3 lines below under the section titled Listeners
+         - NOTE: The default file is very long but it is all commented out. You can choose to just copy and paste the settings below overwriting everything or just add the 7 lines below under the section titled Listeners
          - ```
            listener 1883 0.0.0.0
            protocol mqtt
+           allow_anonymous true
+
+           listener 9001
+           protocol websockets
+           socket_domain ipv4
            allow_anonymous true
            ```
     - Save this file
