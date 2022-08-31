@@ -62,7 +62,6 @@ The OLED display  is on the front of the device. It shows the status of the Push
 ### Interactions with Software, namely BotWay.
 
 
-
 These devices are meant to be used with BotWay; however, any software that reads MQTT will be able to recognize the signals sent by these devices. These devices output “on” actions which need to be interpreted by the software. The response by the associated system needs to be tailored in the software. Example uses are detailed here.
 
 ### Examples
