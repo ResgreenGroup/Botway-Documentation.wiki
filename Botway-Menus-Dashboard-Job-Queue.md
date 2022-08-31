@@ -11,8 +11,8 @@ Image: Job Queue
 * BotWay uses Jobs to queue routes to be sent to [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) that arrive at a specific location.
 * Jobs MUST have a Job Type, Starting Tag, Route to Start On, End Tag, End Route and a Status at End Tag
     * Job Types
-        * Consecutive - The next Job in the Queue can be started before this Job one is completed
-        * Concurrent - This Job MUST be completed before the next Job can be started
+        * Consecutive - This Job MUST be completed before the next Job can be started
+        * Concurrent - The next Job in the Queue can be started before this Job one is completed
         * Exclusive - Only one instance of the Job with this Job's attributes can be queued at once
     * Starting Tag
         * The starting tag refers to the tag a Robot must be stopped at to be able to receive the job.
