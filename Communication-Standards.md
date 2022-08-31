@@ -93,8 +93,9 @@ wants to connect to BotWay. A sample JSON **identityReport** for a robot
 may look like this:
 
 **identityReport JSON Sample (Robot)**
-```yaml
-**Topic: identityReport:**
+```javascript
+
+Topic: identityReport:
 {
    "uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
    "timestamp":"2022-01-21T14:33:22.214145600",
@@ -108,6 +109,7 @@ may look like this:
    }
 }
 ```
+
 **identityReport Definitions**
 
 Topic – identityReport
@@ -138,19 +140,15 @@ that wants to connect to BotWay. A sample JSON **identityReport** for a
 device may look like this:
 
 **identityReport JSON Sample (Device)**
+```javascript
 
-**Topic: identityReport:**
+Topic: identityReport:
 {
    "uuid":"62692d8e-f01c-3cf9-bbf2-fc70ff2e3941",
-
    "timestamp":"2022-01-23T11:23:58.122999600",
-
    "manufacturerName":"RGGI",
-
    "deviceType":"Thing",
-
    "deviceSerialNumber":"VD000001",
-
    "sensorTypes":
    {
       “sensor1Type”:”PushButton”,
@@ -159,6 +157,7 @@ device may look like this:
       “sensor4Type”:””
    },
 }
+```
 
 **identityReport Definitions**
 
