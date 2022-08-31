@@ -29,3 +29,5 @@ This section allows the user to change the password used by administrators and o
 
 ### <a name="ASAR Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">ASAR Settings</a>
 
+This section allows the user to modify some ASAR settings. The toggleable option "Fill From Start" will instruct robots to fill the staging area starting from the top-left cell. Otherwise it will fill from the bottom-right. Also, the color applied to cells determined to possess carts that will be removed next or filled next can be changed using the color change menu.
+
