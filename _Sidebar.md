@@ -115,7 +115,7 @@
       3. [Adding Tags to Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#AddTagsRoute)
       4. [Adding Commands to Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#AddCmdRoute)
       5. [Adding BotWay Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#AddAccessories)
-      6. [Adding Conditional Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#AddTriggers)
+      6. [Adding Conditional Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers#How-to-INitialize-a-Trigger)
       7. [Adding Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#AddCycles)
       </details>
 
