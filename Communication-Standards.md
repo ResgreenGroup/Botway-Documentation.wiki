@@ -71,21 +71,17 @@ messaging versions in this guide.
 
 - Robot sends a **tagRead** message to BotWay.
 
-- BotWay receives the **tagRead** message and responds by sending an
-  > **action** message of type=“**Cmd**”.
+- BotWay receives the **tagRead** message and responds by sending an **action** message of type=“**Cmd**”.
 
 - Robot receives the “Cmd” message and processes new instructions.
 
 **Additional for signaling devices:**
 
-- Device sends a **statusReport** message with operationalState =
-  > “**Signaling**” whenever a signaling event occurs.
+- Device sends a **statusReport** message with operationalState = “**Signaling**” whenever a signaling event occurs.
 
-- BotWay receives the **statusReport** message and responds by sending
-  > an **action** message of type=“**Ack**”.
+- BotWay receives the **statusReport** message and responds by sending an **action** message of type=“**Ack**”.
 
-- BotWay processes the **statusReport** message and updates all affected
-  > logic.
+- BotWay processes the **statusReport** message and updates all affected logic.
 
 **<u>Message Topic Details and Examples</u>**
 
@@ -99,29 +95,17 @@ may look like this:
 **identityReport JSON Sample (Robot)**
 
 Topic: identityReport:
-
 {
-
-"uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
-
-"timestamp":"2022-01-21T14:33:22.214145600",
-
-"manufacturerName":"RGGI",
-
-"robotModel":"PullBuddy",
-
-"robotSerialNumber":"00000001",
-
-"baseRobotEnvelope":
-
-{
-
-"x":0.508,
-
-"y":1.379
-
-}
-
+   "uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
+   "timestamp":"2022-01-21T14:33:22.214145600",
+   "manufacturerName":"RGGI",
+   "robotModel":"PullBuddy",
+   "robotSerialNumber":"00000001",
+   "baseRobotEnvelope":
+   {
+      "x":0.508,
+      "y":1.379
+   }
 }
 
 **identityReport Definitions**
@@ -158,31 +142,18 @@ device may look like this:
 Topic: identityReport:
 
 {
-
-"uuid":"62692d8e-f01c-3cf9-bbf2-fc70ff2e3941",
-
-"timestamp":"2022-01-23T11:23:58.122999600",
-
-"manufacturerName":"RGGI",
-
-"deviceType":"Thing",
-
-"deviceSerialNumber":"VD000001",
-
-"sensorTypes":
-
-{
-
-“sensor1Type”:”PushButton”,
-
-“sensor2Type”:””,
-
-“sensor3Type”:””,
-
-“sensor4Type”:””
-
-},
-
+   "uuid":"62692d8e-f01c-3cf9-bbf2-fc70ff2e3941",
+   "timestamp":"2022-01-23T11:23:58.122999600",
+   "manufacturerName":"RGGI",
+   "deviceType":"Thing",
+   "deviceSerialNumber":"VD000001",
+   "sensorTypes":
+   {
+      “sensor1Type”:”PushButton”,
+      “sensor2Type”:””,
+      “sensor3Type”:””,
+      “sensor4Type”:””
+   },
 }
 
 **identityReport Definitions**
@@ -234,39 +205,23 @@ by that robot’s robotModel & robotSerialNumber. A sample JSON
 Topic: PullBuddy/00000001/statusReport
 
 {
-
-"uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
-
-"timestamp":"2021-12-21T17:59:09.774",
-
-"operationalState":"Navigating",
-
-"batteryVoltage":"26.4",
-
-"errorNum":"0",
-
-"velocity": {
-
-"linear": 2
-
-},
-
-"location":
-
-{
-
-"x":"1.0107",
-
-"y":"7.1402",
-
-"planarDatum":"4B8302DA-21AD-401F-AF45-1DFD956B80B5"
-
-},
-
-"route":"10",
-
-"tag":"107"
-
+   "uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
+   "timestamp":"2021-12-21T17:59:09.774",
+   "operationalState":"Navigating",
+   "batteryVoltage":"26.4",
+   "errorNum":"0",
+   "velocity": 
+   {
+      "linear": 2
+   },
+   "location":
+   {
+      "x":"1.0107",
+      "y":"7.1402",
+      "planarDatum":"4B8302DA-21AD-401F-AF45-1DFD956B80B5"
+   },
+   "route":"10",
+   "tag":"107"
 }
 
 **statusReport Definitions (Robot)**
@@ -322,29 +277,17 @@ by that device’s deviceType & deviceSerialNumber. A sample JSON
 Topic: WirelessButton/VB000001/statusReport
 
 {
-
-"uuid": "62692d8e-f01c-3cf9-bbf2-fc70ff2e3941",
-
-"timestamp": "2022-01-22T13:06:48.107573300",
-
-"operationalState": "Signaling",
-
-"batteryPercentage": 100,
-
-"deviceData":
-
-{
-
-"sensor1Data": "on",
-
-"sensor2Data": "",
-
-"sensor3Data": "",
-
-"sensor4Data": ""
-
-},
-
+   "uuid": "62692d8e-f01c-3cf9-bbf2-fc70ff2e3941",
+   "timestamp": "2022-01-22T13:06:48.107573300",
+   "operationalState": "Signaling",
+   "batteryPercentage": 100,
+   "deviceData":
+   {
+      "sensor1Data": "on",
+      "sensor2Data": "",
+      "sensor3Data": "",
+      "sensor4Data": ""
+   },
 }
 
 **statusReport Definitions (Device)**
@@ -386,17 +329,11 @@ message may look like this:
 Topic:PullBuddy/00000001/action
 
 {
-
-"type":"HB",
-
-"data1":"",
-
-"data2":"",
-
-"data3":"",
-
-"data4":""
-
+   "type":"HB",
+   "data1":"",
+   "data2":"",
+   "data3":"",
+   "data4":""
 }
 
 **action Definitions**
@@ -433,15 +370,10 @@ message may look like this:
 Topic:PullBuddy/00000001/tagRead
 
 {
-
-"uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
-
-"timestamp":"2021-12-21T17:59:09.774",
-
-"route":"10",
-
-"tag":"110"
-
+   "uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
+   "timestamp":"2021-12-21T17:59:09.774",
+   "route":"10",
+   "tag":"110"
 }
 
 **tagRead Definitions**
@@ -467,41 +399,23 @@ field that holds the command values.
 Topic:PullBuddy/00000001/action
 
 {
-
-"type":"Cmd",
-
-"data1":
-
-“{
-
-"route":"20",
-
-> "tag":"100",
-
-"tapeSide":"L",
-
-"fScan":"0",
-
-"rScan":"0",
-
-> "speed":"300",
->
-> "direction":"F",
->
-> "pin":"U",
->
-> "action":"N",
->
-> "value":"0"
-
-}",
-
-"data2":"",
-
-"data3":"",
-
-"data4":""
-
+   "type":"Cmd",
+   "data1":
+   {
+      "route":"20",
+      "tag":"100",
+      "tapeSide":"L",
+      "fScan":"0",
+      "rScan":"0",
+      "speed":"300",
+      "direction":"F",
+      "pin":"U",
+      "action":"N",
+      "value":"0"
+   }",
+   "data2":"",
+   "data3":"",
+   "data4":""
 }
 
 **action “cmd” Definitions**
