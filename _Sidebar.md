@@ -114,7 +114,7 @@
       2. [Creating Traffic Stops](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#CreateTraffic)
       3. [Adding Tags to Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#AddTagsRoute)
       4. [Adding Commands to Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#AddCmdRoute)
-      5. [Adding BotWay Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#AddAccessories)
+      5. [Adding BotWay Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Wireless-Connection-Instructions)
       6. [Adding Conditional Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers#How-to-INitialize-a-Trigger)
       7. [Adding Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#AddCycles)
       </details>
