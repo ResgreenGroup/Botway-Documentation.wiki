@@ -56,7 +56,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
             
             ![BW Edit Buttons Shadow](https://user-images.githubusercontent.com/90463213/160256951-cc91acd4-9d57-4490-96d2-ab517a1ab06d.png)
             * Edit Buttons
-                * Edit Buttons opens the [Button Configuration Menu](#).
+                * Edit Buttons opens the [Button Configuration Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu).
                 * More information about the Button Configuration Menu is available on it's specific page.
                 * This is normally "Greyed-Out" unless you are currently in Edit Mode.
             * Edit Triggers
