@@ -107,12 +107,8 @@ After you have a [Route]() populated with your [Tags]() you can set commands for
 4. Save the file and exit
 ***
 
-### Adding BotWay <a name="AddAccessories">Accessories</a>
-1. Link to Pushbutton Setup instructions: [Pushbutton BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton#SetupBotWay)
-2. Link to Stacklight Setup instructions: [Stacklight BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Stacklight#SetupBotWay)
-3. Link to Scissor Lift Setup instructions: [Scissor Lift BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ScissorLift#SetupBotWay)
-4. Link to Proximity Sensor Setup instructions: [Proximity Sensor BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ProxSensor#SetupBotWay)
-5. Link to Foot Pedal Setup instructions: [Foot Pedal BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-FootPedal#SetupBotWay)
+### [Adding BotWay Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Wireless-Connection-Instructions)
+
 ***
 
 ### [Adding Conditional Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers#How-to-Initialize-a-Trigger)
