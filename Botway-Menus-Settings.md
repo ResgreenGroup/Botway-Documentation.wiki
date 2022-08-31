@@ -1,4 +1,28 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
 ## Summary
 
-![324751](https://user-images.githubusercontent.com/73597118/158660490-20482ed3-a171-4d34-91c3-5084571937a4.png)
+The settings menu allows the user to configure various aspects of BotWay. The settings menu can only be opened when the user is logged in as an administrator and allows for cosmetic changes to a wide variety of BotWay aspects as well as the ability to change passwords for administrators and operators.
+
+### <a name="Logo Image" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Logo Image</a>
+
+This opens a file browser that allows the user to change the image used as the logo.
+
+### <a name="Map Image" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Map Image</a>
+
+This option opens a file browser that allows the user to change the image that contains the map used in BotWay. This is for when the user wants to author a new set of tracks and assign tags to them. The map images need to be generated externally first as this option only allows for uploading of images to BotWay. Furthermore, the colors of the Vehicle ID text and the Tag ID text can be changed here. The color menu includes Swatches, an HSV menu, HSL menu, RGB menu and CMYK menu.
+
+### <a name="Job Queue Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Job Queue Settings</a>
+
+This option allows the user to modify cosmetic options about the job queue. First, the number of rows of completed jobs can be changed using the dropdown menu for "Completed Rows." It can be changed by typing in a new value or using the embedded arrows to increment the number. Next, the color of each job type can be changed. Colors for queued jobs, active jobs, staged jobs and completed jobs can be selected. The menu to change colors is identical to the color change menu for the map labels.
+
+### <a name="Monitor Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Monitor Settings</a>
+
+This section allows the user to toggle whether the monitor can be displayed or not as well as choosing how many lines at a time can be stored on the monitor before they are deleted. The new number can be entered manually on the keyboard or incremented using the arrows embedded in the section.
+
+### <a name="Log Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Log Settings</a>
+
+This section allows the user to decide how many lines can be stored in the error log and the status log before they are deleted. The number of lines can be entered using the keyboard or incremented using the embedded arrows.
+
+### <a name="Login Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Login Settings</a>
+
+This section allows the user to change the password used by administrators and monitors. The password must be entered using the keyboard and confirmed.
