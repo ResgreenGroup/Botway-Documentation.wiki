@@ -18,3 +18,951 @@ Using MQTT, BotWay and the RGGI/MRIS protocol we have a robust, secure, expandab
 
 ### [BotWay Protocol](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards-BotWay)
 
+**BotWay MQTT Topic Definitions**
+
+Starting with BotWay V2.0.0, all communications between BotWay and other
+devices will be based on the **MQTT messaging protocol**. See:
+[<u>https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html</u>](https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html).
+The MQTT protocol is widely used and supported. Code libraries and
+samples are available for all modern programming languages and most
+computer architectures including PLCs. Though the MQTT standard covers
+the low-level TCP/IP packet formation and delivery specifics, for our
+purposes (and because much of this is handled by available libraries) we
+will focus on the definitions of the messages being sent.
+
+MQTT is a Publisher/Subscriber protocol that uses a central server
+(broker) to which one or more clients may connect. Messages (and the
+data they contain) are organized by Topics. Each client may publish or
+subscribe to one or more topics. MQTT messages, known as payloads, may
+be formatted in a variety of ways; BotWay will use JSON messages for all
+topic messages.
+
+To make BotWay more open as a robot system orchestrator, we will be
+using the **Mass Robotics Interoperability Standard - Version 1.0**,
+spec as a guide for our MQTT Topic messages. See:
+<u>https://www.massrobotics.org/project/amrinteroperability/</u>. This
+standard will allow robot manufacturers to communicate in a standard way
+so that heterogeneous solutions are possible. The Mass Robotics
+Interoperability guide and associated GitHub repository have a wealth of
+technical definitions and samples. We will be using the simplest of
+messaging versions in this guide.
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+**Standard operating procedure for BotWay is as follows:**
+
+- BotWay starts up and connects to the MQTT broker.
+
+- BotWay subscribes to the **identityReport** topic.
+
+- Device connects to the MQTT broker.
+
+- Device publishes an **identityReport** message and subscribes to its
+  > own **action** topic
+
+- BotWay receives an **identityReport** message, registers the device
+  > and subscribes to that device’s **statusReport** topic.
+
+- BotWay begins publishing heartbeat **action** messages to each
+  > connected device.
+
+- Each device replies to the heartbeat with a **statusReport** message.
+
+- BotWay processes the **statusReport** message and updates all affected
+  > logic.
+
+**Additional for tag reading robots:**
+
+- Robot sends a **tagRead** message to BotWay.
+
+- BotWay receives the **tagRead** message and responds by sending an
+  > **action** message of type=“**Cmd**”.
+
+- Robot receives the “Cmd” message and processes new instructions.
+
+**Additional for signaling devices:**
+
+- Device sends a **statusReport** message with operationalState =
+  > “**Signaling**” whenever a signaling event occurs.
+
+- BotWay receives the **statusReport** message and responds by sending
+  > an **action** message of type=“**Ack**”.
+
+- BotWay processes the **statusReport** message and updates all affected
+  > logic.
+
+**<u>Message Topic Details and Examples</u>**
+
+**<u>identityReport Topic</u>** (sent from robot)
+
+When BotWay starts, it will connect to the MQTT broker and subscribe to
+the **identityReport** topic. This topic is published by each robot that
+wants to connect to BotWay. A sample JSON **identityReport** for a robot
+may look like this:
+
+**identityReport JSON Sample (Robot)**
+
+Topic: identityReport:
+
+{
+
+"uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
+
+"timestamp":"2022-01-21T14:33:22.214145600",
+
+"manufacturerName":"RGGI",
+
+"robotModel":"PullBuddy",
+
+"robotSerialNumber":"00000001",
+
+"baseRobotEnvelope":
+
+{
+
+"x":0.508,
+
+"y":1.379
+
+}
+
+}
+
+**identityReport Definitions**
+
+Topic – identityReport
+
+uuid – UUID\* specified by RFC4122 that all subsequent messages should
+reference
+
+timestamp – Current date and time of message transmission
+
+manufacturerName – Name of Manufacturer
+
+robotModel – Name of robot model
+
+robotSerialNumber – Unique robot identifier that ideally can be
+physically linked to the robot
+
+baseRobotEnvelope – Footprint of robot based on orientation, centered on
+current location.
+
+\* The uuid field is generated using a md5 hash of the robotModel and
+robotSerialNumber. For a code example, see Appendix.
+
+**<u>identityReport Topic</u>** (sent from device)
+
+When BotWay starts, it will connect to the MQTT broker and subscribe to
+the **identityReport** topic. This topic is published by each device
+that wants to connect to BotWay. A sample JSON **identityReport** for a
+device may look like this:
+
+**identityReport JSON Sample (Device)**
+
+Topic: identityReport:
+
+{
+
+"uuid":"62692d8e-f01c-3cf9-bbf2-fc70ff2e3941",
+
+"timestamp":"2022-01-23T11:23:58.122999600",
+
+"manufacturerName":"RGGI",
+
+"deviceType":"Thing",
+
+"deviceSerialNumber":"VD000001",
+
+"sensorTypes":
+
+{
+
+“sensor1Type”:”PushButton”,
+
+“sensor2Type”:””,
+
+“sensor3Type”:””,
+
+“sensor4Type”:””
+
+},
+
+}
+
+**identityReport Definitions**
+
+Topic – identityReport
+
+uuid – UUID\* specified by RFC4122 that all subsequent messages should
+reference
+
+timestamp – Current date and time of message transmission
+
+manufacturerName – Name of Manufacturer
+
+deviceType – Type of device. See appendix
+
+deviceSerialNumber – Unique device identifier that ideally can be
+physically linked to the device
+
+sensorTypes – List of sensor types for up to 4 sensors: See appendix
+
+sensor1Type – Name of sensor type for sensor 1: eg “PushButton”
+
+sensor2Type – Name of sensor type for sensor 2
+
+sensor3Type – Name of sensor type for sensor 3
+
+sensor4Type – Name of sensor type for sensor 4
+
+\* The uuid field is generated using a md5 hash of the deviceType and
+deviceSerialNumber. For a code example, see appendix.
+
+**<u>statusReport Topic</u>** (sent from robot)
+
+Once BotWay receives an **identityReport** from a robot, BotWay will
+register the robot and subscribe to that robot’s **statusReport** topic.
+The **statusReport** topic is used to provide status and state
+information to BotWay. All robots will send a **statusReport** whenever
+a significant event occurs (such as an error). Additionally, all robots
+shall send a **statusReport** upon receiving a “heartbeat” message from
+BotWay. Heartbeat messages are sent using the **action** topic described
+below.
+
+The full topic name for each robot’s **statusReport** will be prefixed
+by that robot’s robotModel & robotSerialNumber. A sample JSON
+**statusReport** for a robot may look like this:
+
+**statusReport JSON Sample (Robot)**
+
+Topic: PullBuddy/00000001/statusReport
+
+{
+
+"uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
+
+"timestamp":"2021-12-21T17:59:09.774",
+
+"operationalState":"Navigating",
+
+"batteryVoltage":"26.4",
+
+"errorNum":"0",
+
+"velocity": {
+
+"linear": 2
+
+},
+
+"location":
+
+{
+
+"x":"1.0107",
+
+"y":"7.1402",
+
+"planarDatum":"4B8302DA-21AD-401F-AF45-1DFD956B80B5"
+
+},
+
+"route":"10",
+
+"tag":"107"
+
+}
+
+**statusReport Definitions (Robot)**
+
+Topic – \[robotModel\]/\[robotSerialNumber\]/statusReport
+
+uuid – UUID specified in the identityReport for this device
+
+timestamp – Date and time of message transmission  
+operationalState – Operating State. See appendix
+
+batteryVoltage – Battery Voltage
+
+errorNum – Error Value. See appendix
+
+velocity – Speed
+
+linear – Linear velocity (Speed) in m/s in heading direction, forward is
+positive
+
+location – Location of robot in 2D X/Y coordinates
+
+x – X coordinate
+
+y – y coordinate
+
+planarDatum – Unique ID of a Planar Datum the device is referencing
+
+route – Current Route
+
+tag – Last tag read
+
+**<u>statusReport Topic</u>** (sent from device)
+
+All devices shall send a **statusReport** upon receiving a “heartbeat”
+message from BotWay. Additionally, devices shall send a **statusReport**
+whenever a significant event occurs, such as a button press. To
+distinguish **statusReport** types, the device will use
+**operationalState = “Signaling”** when a signal event has occurred.
+
+To confirm that BotWay has received a “Signaling” message, BotWay will
+send an “Ack” **action** message after receiving the “Signaling”
+**statusReport**. If the device does not receive an “Ack” from BotWay
+after sending a “Signaling” message, the device should resend the
+message.
+
+The full topic name for each device’s **statusReport** will be prefixed
+by that device’s deviceType & deviceSerialNumber. A sample JSON
+**statusReport** for a device may look like this:
+
+**statusReport JSON Sample (Device)**
+
+Topic: WirelessButton/VB000001/statusReport
+
+{
+
+"uuid": "62692d8e-f01c-3cf9-bbf2-fc70ff2e3941",
+
+"timestamp": "2022-01-22T13:06:48.107573300",
+
+"operationalState": "Signaling",
+
+"batteryPercentage": 100,
+
+"deviceData":
+
+{
+
+"sensor1Data": "on",
+
+"sensor2Data": "",
+
+"sensor3Data": "",
+
+"sensor4Data": ""
+
+},
+
+}
+
+**statusReport Definitions (Device)**
+
+Topic – \[deviceType\]/\[deviceSerialNumber\]/statusReport
+
+uuid – UUID specified in the identityReport for this device
+
+timestamp – Date and time of message transmission  
+operationalState – Operating State. See appendix
+
+batteryPercentage – Percentage of battery life left
+
+deviceData – JSON object containing status data of up to 4 sensors
+
+sensor1Data – Sensor data. eg for a button, sensor1Data = “On”.
+
+sensor2Data – Sensor data
+
+sensor3Data – Sensor data
+
+sensor4Data – Sensor data
+
+**<u>action Topic</u>** (sent from BotWay)
+
+BotWay will use an **action** topic to send heartbeat and control
+commands to devices under its supervision. All devices connected to
+BotWay should subscribe to their own action topic. BotWay will send
+periodic heartbeat, “HB”, action messages every 5 seconds by default.
+All robots shall respond to the “HB” action with a **statusReport**
+message.
+
+The full topic name for each device’s **action** topic will be prefixed
+by that device’s robotModel & robotSerialNumber. A sample JSON action
+message may look like this:
+
+**action JSON Sample**
+
+Topic:PullBuddy/00000001/action
+
+{
+
+"type":"HB",
+
+"data1":"",
+
+"data2":"",
+
+"data3":"",
+
+"data4":""
+
+}
+
+**action Definitions**
+
+Topic – \[robotModel\]/\[robotSerialNumber\]/statusReport
+
+type – Action type. See appendix
+
+data1 – Additional data to support the action type. eg for New Route,
+data1 = route.
+
+data2 – Additional data to support the action type.
+
+data3 – Additional data to support the action type.
+
+data4 – Additional data to support the action type.
+
+**<u>tagRead Topic</u>** (sent from robot)
+
+Robots that use RFID tags shall send a **tagRead** message to BotWay
+whenever a new tag is read. The **tagRead** message shall be sent
+immediately upon reading a new tag. BotWay will respond to this message
+with a “Cmd” **action** message. Thus, each robot shall expect this
+“Cmd” **action** message after each **tagRead** message is sent. If the
+“Cmd” **action** message is not received, the robot should come to a
+controlled stop and resend the **tagRead** message.
+
+The full topic name for each robot’s **tagRead** topic will be prefixed
+by that robot’s robotModel & robotSerialNumber. A sample JSON tagRead
+message may look like this:
+
+**tagRead JSON Sample**
+
+Topic:PullBuddy/00000001/tagRead
+
+{
+
+"uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
+
+"timestamp":"2021-12-21T17:59:09.774",
+
+"route":"10",
+
+"tag":"110"
+
+}
+
+**tagRead Definitions**
+
+Topic – \[robotModel\]/\[robotSerialNumber\]/tagRead
+
+uuid – UUID specified in the identityReport for this device
+
+timestamp – Date and time of message transmission  
+route – Current route
+
+tag – Last tag read
+
+**<u>action “Cmd” Topic</u>** (sent from BotWay)
+
+Robots that send **tagRead** messages will need to subscribe and react
+to the **action** message of type “**Cmd**”. This **action** message
+will have **type = “Cmd”** and will contain a JSON object in the data1
+field that holds the command values.
+
+**action “Cmd” JSON Sample**
+
+Topic:PullBuddy/00000001/action
+
+{
+
+"type":"Cmd",
+
+"data1":
+
+“{
+
+"route":"20",
+
+> "tag":"100",
+
+"tapeSide":"L",
+
+"fScan":"0",
+
+"rScan":"0",
+
+> "speed":"300",
+>
+> "direction":"F",
+>
+> "pin":"U",
+>
+> "action":"N",
+>
+> "value":"0"
+
+}",
+
+"data2":"",
+
+"data3":"",
+
+"data4":""
+
+}
+
+**action “cmd” Definitions**
+
+Topic – \[robotModel\]/\[robotSerialNumber\]/action
+
+type – ”Cmd” Action type
+
+data1 – Command JSON data. See definition below
+
+data2 – n/a
+
+data3 – n/a
+
+data4 – n/a
+
+**Command JSON Definition**
+
+route – Desired route
+
+tag – Last tag robot reported
+
+tapeSide – Desired tape side robot shall follow (R,L)
+
+fScan – Desired scan pattern for front safety scanner
+
+rScan – Desired scan pattern for rear safety scanner
+
+speed – Desired speed in % of maximum
+
+direction – Desired direction of robot (F,R)
+
+pin – Desired position for pin (U,D)
+
+action – Desired action for robot (N=None, H=Hold, J=Jump to new route)
+
+value – Value related to action e.g. “5” (seconds) for Hold time, “20”
+(new Route) for Jump
+
+**Appendix**
+
+**Robot Types DeviceTypes SensorTypes**
+
+| Robot Types |             |     | Device Types |         |     | Sensor Types |              |
+|-------------|-------------|-----|--------------|---------|-----|--------------|--------------|
+| AGV         | “AGV”       |     | Thing        | “Thing” |     | PushButton   | “PushButton” |
+| AMR         | “AMR”       |     |              |         |     | StackLight   | “StackLight” |
+| PullBuddy   | “PullBuddy” |     |              |         |     | LedBar       | “LedBar”     |
+| LilBuddy    | “LilBuddy”  |     |              |         |     | Lift         | “Lift”       |
+| BigBuddy    | “BigBuddy”  |     |              |         |     | ProxSensor   | “ProxSensor” |
+|             |             |     |              |         |     |              |              |
+
+**Operational States and Error Numbers**
+
+| Operational States        |                             |     | Error Numbers |     |
+|---------------------------|-----------------------------|-----|---------------|-----|
+| IDLE                      | “IDLE”                      |     | NONE          | 0   |
+| NAVIGATING                | “NAVIGATING”                |     | UNKNOWN       | 1   |
+| DISABLED                  | “DISABLED”                  |     | ESTOP         | 2   |
+| OFFLINE                   | “OFFLINE”                   |     | BUMPER STOP   | 4   |
+| CHARGING                  | “CHARGING”                  |     | TRACK LOSS    | 8   |
+| WAITING ON HUMAN EVENT    | “WAITING ON HUMAN EVENT”    |     | PAYLOAD ERROR | 16  |
+| WAITING ON EXTERNAL EVENT | “WAITING ON EXTERNAL EVENT” |     | LOW VOLTAGE   | 32  |
+| WAITING ON INTERNAL EVENT | “WAITING ON INTERNAL EVENT” |     | NO CHARGE     | 64  |
+| MANUAL MODE               | “MANUAL MODE”               |     | COMM LOSS     | 128 |
+| SIGNALING                 | “SIGNALING”                 |     | BOTWAY LOSS   | 256 |
+|                           |                             |     | TAG NOT FOUND | 512 |
+
+**Action Types**
+
+| Action Types |         |
+|--------------|---------|
+| Heartbeat    | “HB”    |
+| Acknowledge  | “Ack”   |
+| Command      | “Cmd”   |
+| New Route    | “Route” |
+| Stop         | “Stop”  |
+| Go           | “Go”    |
+
+**Producing the uuid**
+
+Java Sample:
+
+// Generate a uuid that will be consistent for this robot
+
+md = MessageDigest.*getInstance*("MD5");
+
+seed = “PullBuddy” + “00000001”;
+
+md.update(seed.getBytes("utf-8"));
+
+uid = UUID.*nameUUIDFromBytes*(md.digest());
+
+Python Sample:
+
+\# Generate a uuid that will be consistent for this robot
+
+md = hashlib.md5()
+
+seed = “PullBuddy” + “00000001”
+
+md.update(seed.encode('utf-8'))
+
+uid = uuid.UUID(md.hexdigest())
+
+**<u>identityReport Topic</u>**
+
+"identityReport": {
+
+"type": "object",
+
+"required": \["uuid", "timestamp", "manufacturerName", "robotModel",
+"robotSerialNumber", "baseRobotEnvelope"\],
+
+"properties": {
+
+"uuid": {
+
+"description": "UUID specified by RFC4122 that all subsequent messages
+should reference",
+
+"type": "string",
+
+"format": "uuid",
+
+"pattern":
+"^\[0-9a-f\]{8}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{12}\$"
+
+},
+
+"timestamp": { "type": "string", "format": "date-time" },
+
+"manufacturerName": { "type": "string" },
+
+"robotModel": { "type": "string" },
+
+"robotSerialNumber": {
+
+"description": "Unique robot identifier that ideally can be physically
+linked to the AMR",
+
+"type": "string" },
+
+"baseRobotEnvelope": {
+
+"description": "Footprint of robot based on orientation - centered on
+current location.",
+
+"type": "object",
+
+"required": \["x", "y"\],
+
+"properties": {
+
+"x": { "type": "number" },
+
+"y": { "type": "number" },
+
+"z": {
+
+"type": "number",
+
+"default" : 0
+
+}
+
+},
+
+"additionalProperties": false
+
+},
+
+"maxSpeed": {
+
+"description": "Max robot speed in m/s",
+
+"type": "number"
+
+},
+
+"maxRunTime": {
+
+"description": "Estimated Runtime in hours",
+
+"type": "number"
+
+},
+
+"emergencyContactInformation": {
+
+"description": "Emergency Contact - preferrably phone number",
+
+"type": "string"
+
+},
+
+"chargerType": {
+
+"description": "Type of charger",
+
+"type": "string"
+
+},
+
+"supportVendorName": {
+
+"description": "Vendor that supplied robot",
+
+"type": "string"
+
+},
+
+"supportVendorContactInformation": {
+
+"description": "Contect information for vendor",
+
+"type": "string"
+
+},
+
+"productDocumentation": {
+
+"description": "Link to product documenation",
+
+"type": "string",
+
+"format": "uri"
+
+},
+
+"thumbnailImage": {
+
+"description": "Link to thumbnail graphic stored as PNG",
+
+"type": "string",
+
+"format": "uri"
+
+},
+
+"cargoType": {
+
+"description": "Discription of cargo",
+
+"type": "string"
+
+},
+
+"cargoMaxVolume": {
+
+"description": "Max volume of cargo in meters",
+
+"type": "object",
+
+"required": \["x", "y"\],
+
+"properties": {
+
+"x": { "type": "number" },
+
+"y": { "type": "number" },
+
+"z": {
+
+"type": "number",
+
+"default" : 0
+
+}
+
+},
+
+"additionalProperties": false
+
+},
+
+"cargoMaxWeight": {
+
+"description": "Max weight of cargo in kg",
+
+"type": "string"
+
+}
+
+},
+
+"additionalProperties": false
+
+}
+
+**<u>statusReport Topic</u>**
+
+"statusReport": {
+
+"type": "object",
+
+"required": \["uuid", "timestamp", "operationalState", "location" \],
+
+"properties": {
+
+"uuid": {
+
+"description": "UUID specified in the identityAndCapability message",
+
+"type": "string",
+
+"format": "uuid",
+
+"pattern":
+"^\[0-9a-f\]{8}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{12}\$"
+
+},
+
+"timestamp": { "type": "string", "format": "date-time" },
+
+"operationalState": {
+
+"description": "Current action the robot is performing",
+
+"type": "string",
+
+"enum": \["navigating", "idle", "disabled", "offline", "charging",
+"waitingHumanEvent", "waitingExternalEvent", "waitingInternalEvent",
+"manualOverride"\]
+
+},
+
+"location": {
+
+"description": "Current Location of AMR",
+
+"\$ref": "#/definitions/location"
+
+},
+
+"velocity": {
+
+"description": "Current velocity of AMR",
+
+"type": "object",
+
+"required": \["linear"\],
+
+"properties": {
+
+"linear": {
+
+"description": "Linear velocity in m/s in heading direction, forward is
+postive",
+
+"type": "number"
+
+},
+
+"angular" : {
+
+"description": "Angular velocity in quaternions per second",
+
+"\$ref": "#/definitions/quaternion"
+
+}
+
+},
+
+"additionalProperties": false
+
+},
+
+"batteryPercentage" : {
+
+"description": "Percentage of battery remaining",
+
+"type": "number",
+
+"minimum": 0,
+
+"maximum": 100
+
+},
+
+"remainingRunTime" : {
+
+"description": "Estimated remaining runtime in hours",
+
+"type": "number",
+
+"minimum": 0
+
+},
+
+"loadPercentageStillAvailable" : {
+
+"description": "Percentage of capacity still available",
+
+"type": "number",
+
+"minimum": 0,
+
+"maximum": 100
+
+},
+
+"errorCodes" : {
+
+"description": "List of current error states - should be omitted for
+normal operation",
+
+"type": "array",
+
+"items": {
+
+"type": "string"
+
+},
+
+"uniqueItems": true
+
+},
+
+"destinations" : {
+
+"description": "Target destination(s) of AGV",
+
+"type": "array",
+
+"items": {
+
+"\$ref": "#/definitions/predictedLocation"
+
+},
+
+"maxItems": 10,
+
+"uniqueItems": true
+
+},
+
+"path" : {
+
+"description": "Short term path of AGV \~10 sec",
+
+"type": "array",
+
+"items": {
+
+"\$ref": "#/definitions/predictedLocation"
+
+},
+
+"maxItems": 10,
+
+"uniqueItems": true
+
+}
+
+},
+
+"additionalProperties": false
+
+},
