@@ -57,19 +57,15 @@ messaging versions in this guide.
 
 - Device connects to the MQTT broker.
 
-- Device publishes an **identityReport** message and subscribes to its
-  > own **action** topic
+- Device publishes an **identityReport** message and subscribes to its own **action** topic
 
-- BotWay receives an **identityReport** message, registers the device
-  > and subscribes to that device’s **statusReport** topic.
+- BotWay receives an **identityReport** message, registers the device and subscribes to that device’s **statusReport** topic.
 
-- BotWay begins publishing heartbeat **action** messages to each
-  > connected device.
+- BotWay begins publishing heartbeat **action** messages to each connected device.
 
 - Each device replies to the heartbeat with a **statusReport** message.
 
-- BotWay processes the **statusReport** message and updates all affected
-  > logic.
+- BotWay processes the **statusReport** message and updates all affected logic.
 
 **Additional for tag reading robots:**
 
