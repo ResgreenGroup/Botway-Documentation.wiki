@@ -8,7 +8,7 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 1. In the Toolbar of the Map Display, there is an "Edit Triggers" button. Clicking this will open a window called "Edit Triggers" that will display all created triggers and allow the user to create new triggers and delete or edit existing ones. In order to create a new trigger, click the "add" button in the top-left of the window. 
 
-2. First, the condition needs to be established; after clicking "add" the cursor will move to the input line next to the test button. In this line, the user will need to script conditions for the new trigger to activate using standard JAVA logic. Triggers always evaluate the condition to "True" or "False." When the condition evaluates to "True" the trigger is set off and the actions associated with it are performed.
+2. First, the condition needs to be established; after clicking "add" the cursor will move to the input line next to the test button. In this line, the user will need to script conditions for the new trigger to activate using standard JAVA logic. Triggers always evaluate the condition to "True" or "False." When the condition evaluates to "True" the trigger is set off and the actions associated with it are performed. Usable Conditional operators are shown in the table below.
 
 3. The test button can be used before finalizing the conditions in order to see their output. Real-time changes to the physical environment may change the evaluation of the condition, so testing multiple times may be necessary. Once the evaluation behaves as desired, the trigger can be saved by selecting the "save" button on the top of the window.
 
@@ -17,6 +17,19 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 5. In the bottom-right table there are six fields that require user input and they may be different for each device type. The first field is a dropdown menu for the device ID that the trigger acts upon. The second field is the type of action that the trigger tells the device to perform. The next four fields are called Data 1-4 and this is where the actual changes in output are encoded. These fields do different things for different devices: for example, for the wireless Stacklight the first three Data fields are for RGB values between 0 and 255 and the fourth field is for blinking status, while for the Scissorlift cart, Data 1 requires a value between 0 and 100 that indicates what percent of its maximum height to raise its platform to while the fields Data 2-4 do nothing. For RGGI devices, a full description of usable values for these fields can be found on their accessories wiki page.
 
 6. Once the action table is filled, click the "save" button on the toolbar in the middle of the page. Steps 4-6 can be repeated many times for each created trigger to instruct changes in multiple devices when the trigger is activated. When the trigger is triggered, the associated actions are carried out sequentially in the order of their creation.
+
+| Operator | Description | Example |
+| ------ | ------ | ------ |
+| == | Is Equal to | 1 == 2 returns false |
+| > | Is Greater Than | 1 > 2 Returns false |
+| < | Is Less Than | 1 < 2 returns true |
+| >= | Is Greater Than or Equal To | 1 >= 2 returns false |
+| <= | Is Less Than or Equal To | 1 <= 2 returns true |
+| && | Logical AND |  (4 > 3) && (-1 <= -1) returns true |
+| \|\| | Logical OR |  |
+| ! | Logical NOT |  |
+
+
 
 ***
 
