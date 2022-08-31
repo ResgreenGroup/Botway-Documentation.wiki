@@ -93,8 +93,8 @@ wants to connect to BotWay. A sample JSON **identityReport** for a robot
 may look like this:
 
 **identityReport JSON Sample (Robot)**
-
-Topic: identityReport:
+```yaml
+**Topic: identityReport:**
 {
    "uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
    "timestamp":"2022-01-21T14:33:22.214145600",
@@ -107,7 +107,7 @@ Topic: identityReport:
       "y":1.379
    }
 }
-
+```
 **identityReport Definitions**
 
 Topic – identityReport
