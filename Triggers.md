@@ -4,7 +4,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 Triggers are a powerful tool in BotWay that allows for interaction with the world. They are conditional statements that can be used t cause an action to be taken; for instance, a Stacklight can be turned on when a vehicle arrives at a specified location. Data from devices, tags, time information, location information, and many more data elements can act as a condition to set off the trigger.
 
-### <a name= "How to Initialize a Trigger" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers">How-to-Initialize-a-Trigger </a>
+### <a name= "How-to-Initialize-a-Trigger" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers">How to Initialize a Trigger</a>
 
 1. In the Toolbar of the Map Display, there is an "Edit Triggers" button. Clicking this will open a window called "Edit Triggers" that will display all created triggers and allow the user to create new triggers and delete or edit existing ones. In order to create a new trigger, click the "add" button in the top-left of the window. 
 
