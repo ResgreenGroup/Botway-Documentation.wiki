@@ -115,11 +115,8 @@ After you have a [Route]() populated with your [Tags]() you can set commands for
 5. Link to Foot Pedal Setup instructions: [Foot Pedal BotWay Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-FootPedal#SetupBotWay)
 ***
 
-### Adding Conditional <a name="AddTriggers">Triggers</a>
-1.
-2.
-3.
-4.
+### [Adding Conditional Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers#How-to_Initialize-a-Trigger)
+
 ***
 
 ### Adding Cycle <a name="AddCycles">Definitions</a>
