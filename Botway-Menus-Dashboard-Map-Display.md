@@ -93,12 +93,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
             * Button Tags are tags that have a button attached to them; they have a small white dot inside them.
     * Active Robots
         * Active robots show up as green dots that move around the map. the map updates every 5 seconds or whenever a change occurs.
-    * Traffic Status
-        * The traffic status table shows a list of tags that have been turned into traffic stops. It is shown in the bottom right of the screen under the job queue. The first column shows the traffic stop and each cell located to the right of the traffic stop shows a dependent tag. When a robot arrives at a traffic stop it checks all dependent tags sequentially from left to right on the traffic status table. 
     * Icon Table
-    * Job Queue
-        * The job queue allows users to add, remove and change jobs in a list. A full description of the job queue can be found on its [wiki page](). The job queue is located on the top-right of the display area nd it can also be paused by pressing the pause button on the top right of the job queue.
-
 Image: Map Display Area (No Active Vehicles)
 
 ![BW Map View Empty Shadow](https://user-images.githubusercontent.com/90463213/160256074-6f8a7805-bb56-43e5-9e05-f0ae87789b30.png)
