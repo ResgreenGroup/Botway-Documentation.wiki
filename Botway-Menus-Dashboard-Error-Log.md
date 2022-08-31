@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)->[Error-Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log)
 ## Summary
-The Error Log shows recent error messages from the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from the [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles); the number of lines in the error log can be change in the setting menu and the log can be access by double-clicking the robot tile. The Error Log display area is broken up into the follow areas of interest:
+The Error Log shows recent error messages from the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from the [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles); the number of lines in the error log can be changed in the setting menu and the log can be access by double-clicking the robot tile. The Error Log display area is broken up into the follow areas of interest:
 * Error Report Table
     * ID
        * Count of the Error messages received since the robot first connected to BotWay
