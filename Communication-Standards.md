@@ -94,19 +94,19 @@ may look like this:
 
 **identityReport JSON Sample (Robot)**
 
-`Topic: identityReport:`
-`{`
-   `"uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",`
-   `"timestamp":"2022-01-21T14:33:22.214145600",`
-   `"manufacturerName":"RGGI",`
-   `"robotModel":"PullBuddy",`
-   `"robotSerialNumber":"00000001",`
-   `"baseRobotEnvelope":`
-   `{`
-      `"x":0.508,`
-      `"y":1.379`
-   `}`
-`}`
+Topic: identityReport:
+{
+   "uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
+   "timestamp":"2022-01-21T14:33:22.214145600",
+   "manufacturerName":"RGGI",
+   "robotModel":"PullBuddy",
+   "robotSerialNumber":"00000001",
+   "baseRobotEnvelope":
+   {
+      "x":0.508,
+      "y":1.379
+   }
+}
 
 **identityReport Definitions**
 
@@ -139,14 +139,18 @@ device may look like this:
 
 **identityReport JSON Sample (Device)**
 
-Topic: identityReport:
-
+**Topic: identityReport:**
 {
    "uuid":"62692d8e-f01c-3cf9-bbf2-fc70ff2e3941",
+
    "timestamp":"2022-01-23T11:23:58.122999600",
+
    "manufacturerName":"RGGI",
+
    "deviceType":"Thing",
+
    "deviceSerialNumber":"VD000001",
+
    "sensorTypes":
    {
       “sensor1Type”:”PushButton”,
