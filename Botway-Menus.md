@@ -49,12 +49,12 @@ Image:
 
 ### [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
 The [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu is accessed under [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). You can only access [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) while logged in as Admin. The [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu lets you edit the following:
-- [Logo Image](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#LogoImage)
-- [Map Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#MapSettings)
-- [Job Queue Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#JobQueueSettings)
-- [Monitor Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#MonitorSettings)
-- [Log Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#LogSettings)
-- [Login Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#LoginSettings)
+- [Logo Image](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Logo-Image)
+- [Map Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Map-Image)
+- [Job Queue Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Job-Queue-Settings)
+- [Monitor Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Monitor-Settings)
+- [Log Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Log-Settings)
+- [Login Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Login-Settings)
 
 Image:
 
