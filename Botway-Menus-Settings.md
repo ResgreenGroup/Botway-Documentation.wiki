@@ -25,4 +25,4 @@ This section allows the user to decide how many lines can be stored in the error
 
 ### <a name="Login Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Login Settings</a>
 
-This section allows the user to change the password used by administrators and operators. The password must be entered using the keyboard and confirmed. Whule the password is being changed, the settings menu cannot be closed until the password and its confirmation match.
+This section allows the user to change the password used by administrators and operators. The password must be entered using the keyboard and confirmed. While the password is being changed, the settings menu cannot be closed until the password and its confirmation match.
