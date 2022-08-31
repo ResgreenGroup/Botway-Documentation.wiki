@@ -120,8 +120,5 @@ After you have a [Route]() populated with your [Tags]() you can set commands for
 ***
 
 ### [Adding Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
-1.
-2.
-3.
-4.
+
 ***
