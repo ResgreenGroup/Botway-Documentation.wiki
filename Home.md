@@ -1,7 +1,10 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)
 ## Botway Wiki
- RGGI's Public Wiki for Botway Documents, Guides, Etc. This wiki will explain the robots, software, and accessories sold by RGGI to allow for customization of the user's equipment to fit their needs. Furthermore, it will introduce new users to our systems and protocols in order to get their fleets of robots working. Here is a link to our [website](https://resgreengroup.com/#), these are our [robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) and here are our [associated devices](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories). In order to purchase any of our hardware or software, please contact us directly: this is our [contact information](https://resgreengroup.com/contact/).
-
+Welcome to ResGreen’s Wiki site! Here you can find manuals, tutorials and downloads for our BotWays software, LilBuddy AMR, PullBuddy AGV and wireless automation devices. Please read through the site to learn more information about our products, as well as simple instructions about how they can be used, modified and installed. We will be updating the ResGreen Wiki on an ongoing basis so be sure to check it out periodically for updates.
+ 
+To get started with our BotWay software, here are download instructions.
+ 
+If you would like more information about our products, please visit resgreengroup.com or please contact us directly at [info@resgreengroup.com](mailto:info@resgreengroup.com).
 ![Botway Main Shadow](https://user-images.githubusercontent.com/90463213/160257955-57adeea8-15f9-4e4a-a32d-4d7c07283b9c.png)
 
 
