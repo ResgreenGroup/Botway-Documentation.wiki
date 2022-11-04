@@ -329,7 +329,7 @@ by that device’s robotModel & robotSerialNumber. A sample JSON action
 message may look like this:
 
 **action JSON Sample**
-
+```javascript
 Topic:PullBuddy/00000001/action
 
 {
@@ -339,7 +339,7 @@ Topic:PullBuddy/00000001/action
    "data3":"",
    "data4":""
 }
-
+```
 **action Definitions**
 
 Topic – \[robotModel\]/\[robotSerialNumber\]/statusReport
