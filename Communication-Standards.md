@@ -370,7 +370,7 @@ by that robot’s robotModel & robotSerialNumber. A sample JSON tagRead
 message may look like this:
 
 **tagRead JSON Sample**
-
+```javascript
 Topic:PullBuddy/00000001/tagRead
 
 {
@@ -379,7 +379,7 @@ Topic:PullBuddy/00000001/tagRead
    "route":"10",
    "tag":"110"
 }
-
+```
 **tagRead Definitions**
 
 Topic – \[robotModel\]/\[robotSerialNumber\]/tagRead
@@ -399,7 +399,7 @@ will have **type = “Cmd”** and will contain a JSON object in the data1
 field that holds the command values.
 
 **action “Cmd” JSON Sample**
-
+```javascript
 Topic:PullBuddy/00000001/action
 
 {
@@ -421,7 +421,7 @@ Topic:PullBuddy/00000001/action
    "data3":"",
    "data4":""
 }
-
+```
 **action “cmd” Definitions**
 
 Topic – \[robotModel\]/\[robotSerialNumber\]/action
@@ -514,7 +514,7 @@ md.update(seed.getBytes("utf-8"));
 uid = UUID.*nameUUIDFromBytes*(md.digest());
 
 Python Sample:
-
+```javascript
 \# Generate a uuid that will be consistent for this robot
 
 md = hashlib.md5()
@@ -880,3 +880,4 @@ normal operation",
 "additionalProperties": false
 
 },
+```
