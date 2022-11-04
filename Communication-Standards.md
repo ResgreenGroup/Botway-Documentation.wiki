@@ -207,7 +207,6 @@ by that robot’s robotModel & robotSerialNumber. A sample JSON
 ```javascript
 
 Topic: PullBuddy/00000001/statusReport
-
 {
    "uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
    "timestamp":"2021-12-21T17:59:09.774",
@@ -279,7 +278,6 @@ by that device’s deviceType & deviceSerialNumber. A sample JSON
 **statusReport JSON Sample (Device)**
 ```javascript
 Topic: WirelessButton/VB000001/statusReport
-
 {
    "uuid": "62692d8e-f01c-3cf9-bbf2-fc70ff2e3941",
    "timestamp": "2022-01-22T13:06:48.107573300",
@@ -371,7 +369,6 @@ message may look like this:
 **tagRead JSON Sample**
 ```javascript
 Topic:PullBuddy/00000001/tagRead
-
 {
    "uuid":"bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a",
    "timestamp":"2021-12-21T17:59:09.774",
