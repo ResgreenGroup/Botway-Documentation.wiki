@@ -204,6 +204,7 @@ by that robot’s robotModel & robotSerialNumber. A sample JSON
 **statusReport** for a robot may look like this:
 
 **statusReport JSON Sample (Robot)**
+```javascript
 
 Topic: PullBuddy/00000001/statusReport
 
@@ -226,7 +227,7 @@ Topic: PullBuddy/00000001/statusReport
    "route":"10",
    "tag":"107"
 }
-
+```
 **statusReport Definitions (Robot)**
 
 Topic – \[robotModel\]/\[robotSerialNumber\]/statusReport
