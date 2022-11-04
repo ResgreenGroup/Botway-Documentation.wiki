@@ -507,9 +507,9 @@ seed = “PullBuddy” + “00000001”;
 md.update(seed.getBytes("utf-8"));
 
 uid = UUID.*nameUUIDFromBytes*(md.digest());
-
+```
 Python Sample:
-
+```javascript
 \# Generate a uuid that will be consistent for this robot
 
 md = hashlib.md5()
@@ -519,9 +519,10 @@ seed = “PullBuddy” + “00000001”
 md.update(seed.encode('utf-8'))
 
 uid = uuid.UUID(md.hexdigest())
+```
 
 **<u>identityReport Topic</u>**
-
+```javascript
 "identityReport": {
 
 "type": "object",
