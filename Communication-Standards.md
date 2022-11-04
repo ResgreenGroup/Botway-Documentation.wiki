@@ -497,7 +497,7 @@ value – Value related to action e.g. “5” (seconds) for Hold time, “20”
 **Producing the uuid**
 
 Java Sample:
-
+```javascript
 // Generate a uuid that will be consistent for this robot
 
 md = MessageDigest.*getInstance*("MD5");
@@ -509,7 +509,7 @@ md.update(seed.getBytes("utf-8"));
 uid = UUID.*nameUUIDFromBytes*(md.digest());
 
 Python Sample:
-```javascript
+
 \# Generate a uuid that will be consistent for this robot
 
 md = hashlib.md5()
