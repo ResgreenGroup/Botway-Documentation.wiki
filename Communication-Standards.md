@@ -277,7 +277,7 @@ by that device’s deviceType & deviceSerialNumber. A sample JSON
 **statusReport** for a device may look like this:
 
 **statusReport JSON Sample (Device)**
-
+```javascript
 Topic: WirelessButton/VB000001/statusReport
 
 {
@@ -293,7 +293,7 @@ Topic: WirelessButton/VB000001/statusReport
       "sensor4Data": ""
    },
 }
-
+```
 **statusReport Definitions (Device)**
 
 Topic – \[deviceType\]/\[deviceSerialNumber\]/statusReport
