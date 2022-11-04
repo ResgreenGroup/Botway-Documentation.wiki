@@ -331,7 +331,6 @@ message may look like this:
 **action JSON Sample**
 ```javascript
 Topic:PullBuddy/00000001/action
-
 {
    "type":"HB",
    "data1":"",
@@ -401,7 +400,6 @@ field that holds the command values.
 **action “Cmd” JSON Sample**
 ```javascript
 Topic:PullBuddy/00000001/action
-
 {
    "type":"Cmd",
    "data1":
