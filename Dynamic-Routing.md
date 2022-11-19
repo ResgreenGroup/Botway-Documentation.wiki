@@ -104,3 +104,6 @@ The StageReturn command tells BotWay to reroute the robot to the same cell from 
 
 **StageResume**
 The StageResume command tells botway to reroute the robot to the same route it was on just before the StageGet command.  Use this after retrieving the cart form the cell so that you can resume delivering it to the desired station. 
+
+## BotWay Staging Table View
+BotWay displays a table containing cells as defines in the stagingData.xml file. This table gives the user a view of the current status of all cells in the staging area.  Additionally, the table can be updated manually by clicking on the cell while holding the Control Key.  Each click will update to the next status as defined by the ```<toggleList>``` element of the ```<asar>``` section in the BotWay.properties file.
