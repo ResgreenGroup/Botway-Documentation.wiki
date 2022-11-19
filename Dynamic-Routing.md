@@ -109,3 +109,20 @@ The StageResume command tells botway to reroute the robot to the same route it w
 ![ASAR Table Shadow](https://user-images.githubusercontent.com/90463213/202872665-356a4523-9f9e-4792-b0e0-d942d8c0affe.png)
 
 BotWay displays a table containing cells as defines in the stagingData.xml file. This table gives the user a view of the current status of all cells in the staging area.  Additionally, the table can be updated manually by clicking on the cell while holding the Control Key.  Each click will update to the next status as defined by the ```<toggleList>``` element of the ```<asar>``` section in the BotWay.properties file.
+
+## ASAR settings in the BotWay.properties file
+Some features of Dynamic Routing can be adjusted via the ASAR section of the Setting Dialog with in BotWay.  Additionally, these setting can be directly accessed in the BotWay.properties file.  Below are the ASAR (Dynamic Routing) settings not accessible from the Setting Dialog:
+```XML
+<toggleList>NONE,EMPTY,LHF,LHF_FULL</toggleList>
+<defaultGetType>LHF</defaultGetType>
+<pauseOnFull>false</pauseOnFull>
+```
+```<toggleList>NONE,EMPTY,LHF,LHF_FULL</toggleList>``` 
+This entry allows the declaration of the useable states for each cell.  The full list of possible states are:  NONE, EMPTY, LHF, LHF_PALLET, LHF_FULL
+If the user desires a subset or different order, they may list them in toggleList.
+
+```<defaultGetType>LHF</defaultGetType>```
+The defaultGetType sets the default status BotWay will use for selecting the next Get cell in the ASAR table.
+
+```<pauseOnFull>false</pauseOnFull>```
+The ASAR table maintains a status for the entire Staging Area.  The status include: OK, EMPTY, FULL.  A status of EMPTY means that the table does not contain a cell meeting the required Get Status.  A status of FULL means that the table does not contain a cell meeting the required Put status.  If desired BotWay can pause the Job Queue if the Staging Area becomes full.  
