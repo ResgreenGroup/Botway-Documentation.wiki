@@ -1,6 +1,6 @@
-BotWay Dynamic Routing 
-Dynamic Routing: A method of changing routes on-the-fly based on conditions in a BotWay Staging Area.  
-Staging Area: A grouping of tags that are used to track the status of carts (LHF).  The staging area is controlled by the stagingData.xml file in the data folder.  It has the following format:
+# BotWay Dynamic Routing
+**Dynamic Routing:** A method of changing routes on-the-fly based on conditions in a BotWay Staging Area.  
+**Staging Area:** A grouping of tags that are used to track the status of carts (LHF).  The staging area is controlled by the stagingData.xml file in the data folder.  It has the following format:
 <stagingAreas rev="1">
 	<area id="L">
 		<cell col="0" id="1" row="0">
