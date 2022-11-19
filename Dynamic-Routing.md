@@ -81,6 +81,7 @@ Below is a sample of a complete stagingData.xml file
 Dynamic Routing adds several BotWay commands that can be used in defining routes. They are all variations of the BotWay Action Command
 ```XML
 <BotWay>{action:"StageGet", value:"L", data1="LHF"}</BotWay>
+<BotWay>{action:"StagePut", value:"L", data1="EMPTY"}</BotWay>
 <BotWay>{action:"StageSet", value:"1", data1="LHF_FULL"}</BotWay>
 <BotWay>{action:"StageReturn"}</BotWay>
 <BotWay>{action:"StageResume"}</BotWay>
@@ -89,4 +90,16 @@ Dynamic Routing adds several BotWay commands that can be used in defining routes
 ***NOTE:*** to use these commands, the robot must be in a ***Hold 0*** state!  This way the robot will remain stopped until rerouted by BotWay.
 
 **StageGet:**
-The StageGet command tells BotWay to reroute the current robot to an available cell in a staging area that contains a specific status.  In the above command, BotWay will reroute the robot to a cell in Area "L" that has a status of "LHF". To accomplish this, BotWay "looks" at all the cells in the specified staging area (from left-to-right) and finds the first one with the specified status.  If found, BotWay sends a Route Action command to the current robot using the cells getRouteId. If a suitable cell is not found, no route will be issued and the robot will remain stopped.  BotWay will continue to rescan the area and when a cell is available it will then send the route command.
+The StageGet command tells BotWay to reroute the current robot to an available cell in a staging area that contains a specific status.  In the above command, BotWay will reroute the robot to a cell in Area "L" that has a status of "LHF". To accomplish this, BotWay scans all the cells in the specified staging area (from left-to-right) and finds the first one with the specified status.  If found, BotWay sends a Route Action command to the current robot using the cells getRouteId. If a suitable cell is not found, no route will be issued and the robot will remain stopped.  BotWay will continue to rescan the area and when a cell is available it will then send the route command.
+
+**StagePut:**
+BotWay uses the same scanning logic as in the StageGet command, but instead reroutes the current robot using the cells putRouteId.  In the above command, BotWay will reroute the robot to a cell in Area "L" that has a status of "EMPTY". If you need to Put to the same cell as the Get command, see **StageReturn**.
+
+**StageSet:**
+The StageSet command tells BotWay to update the status of the cell specified by **value** to the status specified by **data1**.  Use this command to update the status after removing or storing a cart in the staging area.  This is necessary so that BotWay knows the status of the staging area cells.
+
+**StageReturn**
+The StageReturn command tells BotWay to reroute the robot to the same cell from which the robot retrieved the cart. Use this in place of **StagePut** if you want to allways return to the same cell that was used in the **StageGet** command.
+
+**StageResume**
+The StageResume command tells botway to reroute the robot to the same route it was on just before the StageGet command.  Use this after retrieving the cart form the cell so that you can resume delivering it to the desired station. 
