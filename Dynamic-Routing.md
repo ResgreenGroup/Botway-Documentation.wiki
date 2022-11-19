@@ -1,6 +1,10 @@
 # BotWay Dynamic Routing
 **Dynamic Routing:** A method of changing routes on-the-fly based on conditions in a BotWay Staging Area.  
-**Staging Area:** A grouping of tags that are used to track the status of carts (LHF).  The staging area is controlled by the stagingData.xml file in the data folder.  It has the following format:
+**Staging Area:** A grouping of tags that are used to track the status of carts (LHF).  The staging area is controlled by the stagingData.xml file in the data folder.  
+
+## stagingData.xml file
+This file defines the staging areas used by BotWay and specifies the associated properties. 
+It has the following format:
 ```xml
 <stagingAreas rev="38">
       <area id="L">
@@ -14,28 +18,28 @@
    </area>
 </stagingAreas>
 ```
-**\<stagingAreas rev="1"\>**
+```<stagingAreas rev="1"\>```
 Delineates a list of one or more staging areas.  The rev is used to track changes.
 
-**\<area id="L"\>**
+```<area id="L"\>```
 Defines an Area. The id field is the name of the area and will be used in references to this area. Within an Area is a list of one or more cells
 
-**\<cell col="0" id="1" row="0"\>**
-Defines a single cell in a table used to display and control the status of the cart.  Each cell contains the following properties:
+```<cell col="0" id="1" row="0"\>```
+Defines a single cell in a table used to display and control the status of the cart.
 
-**\<tag>LA</tag\>**
-      Specifies the routing tag associated with this cell
+```<tag>LA</tag\>```
+   Specifies the routing tag associated with this cell
 
-**\<putRouteId>LAP</putRouteId\>**
-   Specifies the route use to “put” a cart in this cell 
+```<putRouteId>LAP</putRouteId\>```
+   Specifies the route use to “put” a cart in this cell.
 
-**\<getRouteId>LAG</getRouteId\>**
-   Specifies the route use to “get” a cart from this cell 
+```<getRouteId>LAG</getRouteId\>```
+   Specifies the route use to “get” a cart from this cell. 
 
-**\<completorId>JobMon01.1</completorId\>**
+```<completorId>JobMon01.1</completorId\>```
    Specifies the button that is used to complete the job associated with the cell. 
 
-**\<status>EMPTY</status\>**
+```<status>EMPTY</status\>```
    Holds the current status of the cell. This is used for persistence between BotWay executions.
 
 Below is a sample of a complete stagingData.xml file
@@ -73,4 +77,12 @@ Below is a sample of a complete stagingData.xml file
 	</area>
 </stagingAreas>
 ```
-Each tag is assigned a row and column in a table that is used to display and control the status of the cell. 
+## BotWay Staging Action Commands
+Dynamic Routing adds several BotWay commands that can be used in defining routes. They are all variations of the BotWay Action Command
+```XML
+<BotWay>{action:"StageGet",value:"L", data1="LHF"}</BotWay>
+<BotWay>{action:"StageSet",value:"1", data1="LHF_FULL"}</BotWay>
+<BotWay>{action:"StageReturn"}</BotWay>
+<BotWay>{action:"StageResume"}</BotWay>
+```
+
