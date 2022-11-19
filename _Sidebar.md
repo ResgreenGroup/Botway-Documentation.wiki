@@ -33,6 +33,10 @@
 
 ***
 
+### [Dynamic Routing](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Routing)
+
+***
+
 ### [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 <details>
   <summary>More</summary>
