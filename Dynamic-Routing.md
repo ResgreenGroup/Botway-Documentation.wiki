@@ -109,12 +109,15 @@ The StageResume command tells botway to reroute the robot to the same route it w
 ![ASAR Table Shadow](https://user-images.githubusercontent.com/90463213/202872665-356a4523-9f9e-4792-b0e0-d942d8c0affe.png)
 
 BotWay displays a table containing cells as defines in the stagingData.xml file. This table gives the user a view of the current status of all cells in the staging area. User selectable colors can be set to highlight the next Get and Put cells. Additionally, the table can be updated manually by clicking on the cell while holding the Control Key.  Each click will update to the next status as defined by the ```<toggleList>``` element of the ```<asar>``` section in the BotWay.properties file. The image associated with each state are kept in the images folder.  By default they are:
- 
-![asar0](https://user-images.githubusercontent.com/90463213/202873347-677b7604-f115-4cc3-8b9c-6f536500c806.png) (asar0.png) - NONE   
-![asarEmpty](https://user-images.githubusercontent.com/90463213/202873426-4ae0ab5c-1e7e-4d62-9b8c-979a8cd09232.png) (no image) - EMPTY   
-![asar1](https://user-images.githubusercontent.com/90463213/202873386-a9aad013-6f64-4322-bc36-bedab151059e.png) (asar1.png) - LHF   
-![asar2](https://user-images.githubusercontent.com/90463213/202873398-f7242831-61cd-446e-ac72-7b65a215e55a.png) (asar2.png) - LHF_PALLET   
-![asar3](https://user-images.githubusercontent.com/90463213/202873405-556ea09a-61ad-4a4b-8429-d1f3fac1c8c2.png) (asar3.png) - LHF_FULL
+| File        |    Image    |  Status  |
+|-------------|-------------|----------|
+| asar0.png   |![asar0](https://user-images.githubusercontent.com/90463213/202874005-c2c89d32-f4b1-4b8a-bf01-e3dfc712e391.png)|   NONE   |
+| --no file-- | |   EMPTY  |
+| asar1.png   |![asar1](https://user-images.githubusercontent.com/90463213/202873386-a9aad013-6f64-4322-bc36-bedab151059e.png)|    LHF   |
+| asar2.png   |![asar2](https://user-images.githubusercontent.com/90463213/202873398-f7242831-61cd-446e-ac72-7b65a215e55a.png)|LHF_PALLET|
+| asar3.png   |![asar3](https://user-images.githubusercontent.com/90463213/202873405-556ea09a-61ad-4a4b-8429-d1f3fac1c8c2.png)| LHF_FULL |
+
+Note: these files may be edited to suit the needs of the user. 
 
 ## ASAR settings in the BotWay.properties file
 Some features of Dynamic Routing can be adjusted via the ASAR section of the Settings Dialog within BotWay.  Additionally, these settings can be directly accessed in the BotWay.properties file.  Below are the ASAR (Dynamic Routing) settings not accessible from the Settings Dialog:
