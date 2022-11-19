@@ -80,9 +80,13 @@ Below is a sample of a complete stagingData.xml file
 ## BotWay Staging Action Commands
 Dynamic Routing adds several BotWay commands that can be used in defining routes. They are all variations of the BotWay Action Command
 ```XML
-<BotWay>{action:"StageGet",value:"L", data1="LHF"}</BotWay>
-<BotWay>{action:"StageSet",value:"1", data1="LHF_FULL"}</BotWay>
+<BotWay>{action:"StageGet", value:"L", data1="LHF"}</BotWay>
+<BotWay>{action:"StageSet", value:"1", data1="LHF_FULL"}</BotWay>
 <BotWay>{action:"StageReturn"}</BotWay>
 <BotWay>{action:"StageResume"}</BotWay>
 ```
 
+***NOTE:*** to use these commands, the robot must be in a ***Hold 0*** state!  This way the robot will remain stopped until rerouted by BotWay.
+
+**StageGet:**
+The StageGet command tells BotWay to reroute the current robot to an available cell in a staging area that contains a specific status.  In the above command, BotWay will reroute the robot to a cell in Area "L" that has a status of "LHF". To accomplish this, BotWay "looks" at all the cells in the specified staging area (from left-to-right) and finds the first one with the specified status.  If found, BotWay sends a Route Action command to the current robot using the cells getRouteId. If a suitable cell is not found, no route will be issued and the robot will remain stopped.  BotWay will continue to rescan the area and when a cell is available it will then send the route command.
