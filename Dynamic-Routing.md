@@ -108,7 +108,7 @@ The StageResume command tells botway to reroute the robot to the same route it w
 ## BotWay Staging Table View
 ![ASAR Table Shadow](https://user-images.githubusercontent.com/90463213/202872665-356a4523-9f9e-4792-b0e0-d942d8c0affe.png)
 
-BotWay displays a table containing cells as defines in the stagingData.xml file. This table gives the user a view of the current status of all cells in the staging area.  Additionally, the table can be updated manually by clicking on the cell while holding the Control Key.  Each click will update to the next status as defined by the ```<toggleList>``` element of the ```<asar>``` section in the BotWay.properties file.
+BotWay displays a table containing cells as defines in the stagingData.xml file. This table gives the user a view of the current status of all cells in the staging area. User selectable colors can be set to highlight the next Get and Put cells. Additionally, the table can be updated manually by clicking on the cell while holding the Control Key.  Each click will update to the next status as defined by the ```<toggleList>``` element of the ```<asar>``` section in the BotWay.properties file.
 
 ## ASAR settings in the BotWay.properties file
 Some features of Dynamic Routing can be adjusted via the ASAR section of the Settings Dialog within BotWay.  Additionally, these settings can be directly accessed in the BotWay.properties file.  Below are the ASAR (Dynamic Routing) settings not accessible from the Settings Dialog:
