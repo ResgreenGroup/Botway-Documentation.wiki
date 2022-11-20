@@ -11,9 +11,8 @@ It has the following format:
       <cell id="1" row="0" col="0">
          <tag>LA</tag>
          <getRouteId>LAG</getRouteId> 
-
-<putRouteId>LAP</putRouteId>
-          <completorId>JobMon01.1</completorId>
+         <putRouteId>LAP</putRouteId>
+         <completorId>JobMon01.1</completorId>
          <status>EMPTY</status>
       </cell>
    </area>
