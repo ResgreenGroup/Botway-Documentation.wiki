@@ -30,11 +30,11 @@ Defines a single cell in a table used to display and control the status of the c
 ```<tag>LA</tag\>```
    Specifies the routing tag associated with this cell
 
-```<putRouteId>LAP</putRouteId\>```
-   Specifies the route use to “put” a cart in this cell.
-
 ```<getRouteId>LAG</getRouteId\>```
    Specifies the route use to “get” a cart from this cell. 
+
+```<putRouteId>LAP</putRouteId\>```
+   Specifies the route use to “put” a cart in this cell.
 
 ```<completorId>JobMon01.1</completorId\>```
    Specifies the button that is used to complete the job associated with the cell. 
