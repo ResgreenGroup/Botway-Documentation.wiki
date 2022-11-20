@@ -7,7 +7,7 @@ This file defines the staging areas used by BotWay and specifies the associated 
 It has the following format:
 ```xml
 <stagingAreas rev="38">
-      <area id="L">
+   <area id="L">
       <cell col="0" id="1" row="0">
          <tag>LA</tag>
          <putRouteId>LAP</putRouteId>
