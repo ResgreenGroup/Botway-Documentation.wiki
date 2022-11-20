@@ -10,9 +10,10 @@ It has the following format:
    <area id="L">
       <cell id="1" row="0" col="0">
          <tag>LA</tag>
-         <putRouteId>LAP</putRouteId>
-         <getRouteId>LAG</getRouteId>
-         <completorId>JobMon01.1</completorId>
+         <getRouteId>LAG</getRouteId> 
+
+<putRouteId>LAP</putRouteId>
+          <completorId>JobMon01.1</completorId>
          <status>EMPTY</status>
       </cell>
    </area>
