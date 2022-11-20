@@ -8,7 +8,7 @@ It has the following format:
 ```xml
 <stagingAreas rev="38">
    <area id="L">
-      <cell col="0" id="1" row="0">
+      <cell id="1" row="0" col="0" >
          <tag>LA</tag>
          <putRouteId>LAP</putRouteId>
          <getRouteId>LAG</getRouteId>
