@@ -24,7 +24,7 @@ Delineates a list of one or more staging areas.  The rev is used to track change
 ```<area id="L"\>```
 Defines an Area. The id field is the name of the area and will be used in references to this area. Within an Area is a list of one or more cells
 
-```<cell col="0" id="1" row="0"\>```
+```<cell id="1" row="0" col="0"\>```
 Defines a single cell in a table used to display and control the status of the cart.
 
 ```<tag>LA</tag\>```
