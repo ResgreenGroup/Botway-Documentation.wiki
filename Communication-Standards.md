@@ -102,6 +102,7 @@ Topic: identityReport:
    "manufacturerName":"RGGI",
    "robotModel":"PullBuddy",
    "robotSerialNumber":"00000001",
+   "needsCmd": true,
    "baseRobotEnvelope":
    {
       "x":0.508,
@@ -126,6 +127,8 @@ robotModel – Name of robot model
 robotSerialNumber – Unique robot identifier that ideally can be
 physically linked to the robot
 
+needsCmd – Boolean flag specifying if the robot will receive CMD Action messages from BotWay
+
 baseRobotEnvelope – Footprint of robot based on orientation, centered on
 current location.
 
@@ -147,15 +150,9 @@ Topic: identityReport:
    "uuid":"62692d8e-f01c-3cf9-bbf2-fc70ff2e3941",
    "timestamp":"2022-01-23T11:23:58.122999600",
    "manufacturerName":"RGGI",
-   "deviceType":"Thing",
-   "deviceSerialNumber":"VD000001",
-   "sensorTypes":
-   {
-      “sensor1Type”:”PushButton”,
-      “sensor2Type”:””,
-      “sensor3Type”:””,
-      “sensor4Type”:””
-   },
+   "deviceType":"Button",
+   "useHB": true,
+   "deviceSerialNumber":"VD000001"
 }
 ```
 
@@ -174,16 +171,6 @@ deviceType – Type of device. See appendix
 
 deviceSerialNumber – Unique device identifier that ideally can be
 physically linked to the device
-
-sensorTypes – List of sensor types for up to 4 sensors: See appendix
-
-sensor1Type – Name of sensor type for sensor 1: eg “PushButton”
-
-sensor2Type – Name of sensor type for sensor 2
-
-sensor3Type – Name of sensor type for sensor 3
-
-sensor4Type – Name of sensor type for sensor 4
 
 \* The uuid field is generated using a md5 hash of the deviceType and
 deviceSerialNumber. For a code example, see appendix.
@@ -454,7 +441,7 @@ action – Desired action for robot (N=None, H=Hold, J=Jump to new route)
 value – Value related to action e.g. “5” (seconds) for Hold time, “20”
 (new Route) for Jump
 
-**Appendix**
+# Appendix
 
 **Robot Types DeviceTypes SensorTypes**
 
@@ -511,369 +498,137 @@ uid = UUID.*nameUUIDFromBytes*(md.digest());
 Python Sample:
 ```javascript
 \# Generate a uuid that will be consistent for this robot
-
 md = hashlib.md5()
-
 seed = “PullBuddy” + “00000001”
-
 md.update(seed.encode('utf-8'))
-
 uid = uuid.UUID(md.hexdigest())
 ```
 
 **<u>identityReport Topic</u>**
 ```javascript
-"identityReport": {
-
-"type": "object",
-
-"required": \["uuid", "timestamp", "manufacturerName", "robotModel",
-"robotSerialNumber", "baseRobotEnvelope"\],
-
-"properties": {
-
-"uuid": {
-
-"description": "UUID specified by RFC4122 that all subsequent messages
-should reference",
-
-"type": "string",
-
-"format": "uuid",
-
-"pattern":
-"^\[0-9a-f\]{8}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{12}\$"
-
-},
-
-"timestamp": { "type": "string", "format": "date-time" },
-
-"manufacturerName": { "type": "string" },
-
-"robotModel": { "type": "string" },
-
-"robotSerialNumber": {
-
-"description": "Unique robot identifier that ideally can be physically
-linked to the AMR",
-
-"type": "string" },
-
-"baseRobotEnvelope": {
-
-"description": "Footprint of robot based on orientation - centered on
-current location.",
-
-"type": "object",
-
-"required": \["x", "y"\],
-
-"properties": {
-
-"x": { "type": "number" },
-
-"y": { "type": "number" },
-
-"z": {
-
-"type": "number",
-
-"default" : 0
-
+"identityReport": 
+{
+   "type": "object",
+   "required": \["uuid", "timestamp", "manufacturerName", "robotModel",
+   "robotSerialNumber", "baseRobotEnvelope"\],
+   "properties": 
+   {
+      "uuid": 
+      {
+         "description": "UUID specified by RFC4122 that all subsequent messages
+         should reference",
+         "type": "string",
+         "format": "uuid",
+         "pattern":
+         "^\[0-9a-f\]{8}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{12}\$"
+      },
+      "timestamp": { "type": "string", "format": "date-time" },
+      "manufacturerName": { "type": "string" },
+      "robotModel": { "type": "string" },
+      "robotSerialNumber": 
+      {
+          "description": "Unique robot identifier that ideally can be physically linked to the AMR",
+          "type": "string"
+      },
+      "baseRobotEnvelope": 
+      {
+         "description": "Footprint of robot based on orientation - centered on current location.",
+         "type": "object",
+         "required": \["x", "y"\],
+         "properties": 
+         {
+            "x": { "type": "number" },
+            "y": { "type": "number" },
+            "z": {"type": "number", "default" : 0}
+         },
+         "additionalProperties": false
+      },
+      "maxSpeed":{"description": "Max robot speed in m/s", "type": "number"},
+      "maxRunTime": {"description": "Estimated Runtime in hours", "type": "number"},
+      "emergencyContactInformation": {"description": "Emergency Contact - preferrably phone number", "type": "string"},
+      "chargerType": {"description": "Type of charger", "type": "string"},
+      "supportVendorName": {"description": "Vendor that supplied robot", "type": "string"},
+      "supportVendorContactInformation": {"description": "Contect information for vendor", "type": "string"},
+      "productDocumentation": {"description": "Link to product documenation", "type": "string", "format": "uri"},
+      "thumbnailImage": {"description": "Link to thumbnail graphic stored as PNG", "type": "string", "format": "uri"},
+      "cargoType": {"description": "Discription of cargo", "type": "string"},
+      "cargoMaxVolume": {"description": "Max volume of cargo in meters", "type": "object", "required": \["x", "y"\],
+         "properties": 
+         {
+            "x": { "type": "number" },
+            "y": { "type": "number" },
+            "z": {"type": "number", "default" : 0}
+          },
+         "additionalProperties": false
+      },
+      "cargoMaxWeight": {"description": "Max weight of cargo in kg", "type": "string"}
+   },
+   "additionalProperties": false
 }
-
-},
-
-"additionalProperties": false
-
-},
-
-"maxSpeed": {
-
-"description": "Max robot speed in m/s",
-
-"type": "number"
-
-},
-
-"maxRunTime": {
-
-"description": "Estimated Runtime in hours",
-
-"type": "number"
-
-},
-
-"emergencyContactInformation": {
-
-"description": "Emergency Contact - preferrably phone number",
-
-"type": "string"
-
-},
-
-"chargerType": {
-
-"description": "Type of charger",
-
-"type": "string"
-
-},
-
-"supportVendorName": {
-
-"description": "Vendor that supplied robot",
-
-"type": "string"
-
-},
-
-"supportVendorContactInformation": {
-
-"description": "Contect information for vendor",
-
-"type": "string"
-
-},
-
-"productDocumentation": {
-
-"description": "Link to product documenation",
-
-"type": "string",
-
-"format": "uri"
-
-},
-
-"thumbnailImage": {
-
-"description": "Link to thumbnail graphic stored as PNG",
-
-"type": "string",
-
-"format": "uri"
-
-},
-
-"cargoType": {
-
-"description": "Discription of cargo",
-
-"type": "string"
-
-},
-
-"cargoMaxVolume": {
-
-"description": "Max volume of cargo in meters",
-
-"type": "object",
-
-"required": \["x", "y"\],
-
-"properties": {
-
-"x": { "type": "number" },
-
-"y": { "type": "number" },
-
-"z": {
-
-"type": "number",
-
-"default" : 0
-
-}
-
-},
-
-"additionalProperties": false
-
-},
-
-"cargoMaxWeight": {
-
-"description": "Max weight of cargo in kg",
-
-"type": "string"
-
-}
-
-},
-
-"additionalProperties": false
-
-}
+```
 
 **<u>statusReport Topic</u>**
-
-"statusReport": {
-
-"type": "object",
-
-"required": \["uuid", "timestamp", "operationalState", "location" \],
-
-"properties": {
-
-"uuid": {
-
-"description": "UUID specified in the identityAndCapability message",
-
-"type": "string",
-
-"format": "uuid",
-
-"pattern":
-"^\[0-9a-f\]{8}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{12}\$"
-
-},
-
-"timestamp": { "type": "string", "format": "date-time" },
-
-"operationalState": {
-
-"description": "Current action the robot is performing",
-
-"type": "string",
-
-"enum": \["navigating", "idle", "disabled", "offline", "charging",
-"waitingHumanEvent", "waitingExternalEvent", "waitingInternalEvent",
-"manualOverride"\]
-
-},
-
-"location": {
-
-"description": "Current Location of AMR",
-
-"\$ref": "#/definitions/location"
-
-},
-
-"velocity": {
-
-"description": "Current velocity of AMR",
-
-"type": "object",
-
-"required": \["linear"\],
-
-"properties": {
-
-"linear": {
-
-"description": "Linear velocity in m/s in heading direction, forward is
-postive",
-
-"type": "number"
-
-},
-
-"angular" : {
-
-"description": "Angular velocity in quaternions per second",
-
-"\$ref": "#/definitions/quaternion"
-
+```javascript
+"statusReport": 
+{
+    "type": "object",
+    "required": \["uuid", "timestamp", "operationalState", "location" \],
+    "properties": 
+    {
+       "uuid": 
+       {
+          "description": "UUID specified in the identityAndCapability message",
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^\[0-9a-f\]{8}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{4}-\[0-9a-f\]{12}\$"
+       },
+       "timestamp": { "type": "string", "format": "date-time" },
+       "operationalState": 
+       {
+          "description": "Current action the robot is performing",
+          "type": "string",
+          "enum": \["navigating","idle","disabled","offline","charging","waitingHumanEvent","waitingExternalEvent","waitingInternalEvent","manualOverride"\]
+       },
+       "location": {"description": "Current Location of AMR", "\$ref": "#/definitions/location"},
+       "velocity": 
+       {
+          "description": "Current velocity of AMR",
+          "type": "object",
+          "required": \["linear"\],
+          "properties": 
+          {
+             "linear": {"description": "Linear velocity in m/s in heading direction, forward is postive", "type": "number"},
+             "angular": {"description": "Angular velocity in quaternions per second", "\$ref": "#/definitions/quaternion"}
+          },
+          "additionalProperties": false
+       },
+       "batteryPercentage" : {"description": "Percentage of battery remaining", "type": "number", "minimum": 0, "maximum": 100},
+       "remainingRunTime" : {"description": "Estimated remaining runtime in hours", "type": "number", "minimum": 0},
+       "loadPercentageStillAvailable" : {"description": "Percentage of capacity still available", "type": "number", "minimum": 0, "maximum": 100},
+       "errorCodes" : 
+       {
+          "description": "List of current error states - should be omitted for normal operation",
+          "type": "array",
+          "items": {"type": "string"},
+          "uniqueItems": true
+       },
+       "destinations" : 
+       {
+          "description": "Target destination(s) of AGV",
+          "type": "array",
+          "items": {"\$ref": "#/definitions/predictedLocation"},
+          "maxItems": 10,
+          "uniqueItems": true
+       },
+       "path" : 
+       {
+          "description": "Short term path of AGV \~10 sec",
+          "type": "array",
+          "items": {"\$ref": "#/definitions/predictedLocation"},
+          "maxItems": 10,
+          "uniqueItems": true
+       }
+    },
+    "additionalProperties": false
 }
-
-},
-
-"additionalProperties": false
-
-},
-
-"batteryPercentage" : {
-
-"description": "Percentage of battery remaining",
-
-"type": "number",
-
-"minimum": 0,
-
-"maximum": 100
-
-},
-
-"remainingRunTime" : {
-
-"description": "Estimated remaining runtime in hours",
-
-"type": "number",
-
-"minimum": 0
-
-},
-
-"loadPercentageStillAvailable" : {
-
-"description": "Percentage of capacity still available",
-
-"type": "number",
-
-"minimum": 0,
-
-"maximum": 100
-
-},
-
-"errorCodes" : {
-
-"description": "List of current error states - should be omitted for
-normal operation",
-
-"type": "array",
-
-"items": {
-
-"type": "string"
-
-},
-
-"uniqueItems": true
-
-},
-
-"destinations" : {
-
-"description": "Target destination(s) of AGV",
-
-"type": "array",
-
-"items": {
-
-"\$ref": "#/definitions/predictedLocation"
-
-},
-
-"maxItems": 10,
-
-"uniqueItems": true
-
-},
-
-"path" : {
-
-"description": "Short term path of AGV \~10 sec",
-
-"type": "array",
-
-"items": {
-
-"\$ref": "#/definitions/predictedLocation"
-
-},
-
-"maxItems": 10,
-
-"uniqueItems": true
-
-}
-
-},
-
-"additionalProperties": false
-
-},
 ```
