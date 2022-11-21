@@ -5,8 +5,7 @@ Welcome to ResGreen’s Wiki site! Here you can find manuals, tutorials and down
 To get started with our BotWay software, here are download instructions.
  
 If you would like more information about our products, please visit resgreengroup.com or please contact us directly at [info@resgreengroup.com](mailto:info@resgreengroup.com).
-![Botway Main Shadow](https://user-images.githubusercontent.com/90463213/160257955-57adeea8-15f9-4e4a-a32d-4d7c07283b9c.png)
-
+![BotWayMainScreen](https://user-images.githubusercontent.com/90463213/203103368-2acedc10-0c7b-4efa-ad3e-7768069dfcae.png)
 
 
 ## System Requirements
