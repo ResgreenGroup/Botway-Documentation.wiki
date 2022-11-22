@@ -3,11 +3,12 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 The Map Display shows the current map, all undocked [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and allows access to most of the windows an operator will ever need. The Map Display is broken up into the following areas of interest:
 * <a name="MapDisplayToolbar">Map Display Toolbar</a>
     * The Map Display Toolbar contains controls for creating, editing and deleting [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). It also contains access to the edit menus for [Buttons](*), [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) and [Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles). Items on the toolbar are restricted to Admins only. In order to enable editing you must click the "Edit" Button. While in edit mode, the toolbar will change as shown below:
-    * Image: Edit Mode NOT active
-    ![BW Map Toolbar NonEdit Shadow](https://user-images.githubusercontent.com/90463213/160256493-ab642c1f-f50e-4fa5-ac07-81c10e9f31a2.png)
+    * Image: Run Mode
+![BotWayMapMenuScreen](https://user-images.githubusercontent.com/90463213/203343822-37dfb276-ba31-498e-bdf9-05efb5948920.png)
 
     * Image: Edit Mode active
-    ![BW Map Toolbar Edit Shadow](https://user-images.githubusercontent.com/90463213/160256514-abff3fc7-df11-4180-aabb-a422b2331f37.png)
+![BotWayMapMenuEditScreen](https://user-images.githubusercontent.com/90463213/203344493-488390a8-2bcb-4e46-ad1e-fc2ff157aa95.png)
+
 
         * Edit
             * The Edit button enables Edit Mode.
@@ -50,21 +51,25 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
             ![BW Remove Tags Shadow](https://user-images.githubusercontent.com/90463213/160256854-26b95d56-eb15-4403-90ab-b8d6eaf9b3b3.png)
             * This is normally "Greyed-Out" unless the user is currently in Edit Mode.
         * Special Menus
-            * There are 3 buttons at the far right of the Map Display Toolbar. Each one opens a configuration menu that allows for advanced modifications to workflow and metrics. For more information visit the individual pages for each one.
+            * There are 4 Edit buttons on the Map Display Toolbar. Each one opens a configuration dialog that allows for advanced modifications to workflow and metrics. For more information visit the individual pages.
+
              Image: Special Menu Buttons
 
+             ![BotWayMapMenuEditButtonsScreen](https://user-images.githubusercontent.com/90463213/203345585-cf873826-dbe5-4781-9710-bb25a6550986.png)
             
-            ![BW Edit Buttons Shadow](https://user-images.githubusercontent.com/90463213/160256951-cc91acd4-9d57-4490-96d2-ab517a1ab06d.png)
+            * Edit Routes
+                * Edit Routes open the [Route Editor Dialog](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu).
+
             * Edit Buttons
-                * Edit Buttons opens the [Button Configuration Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu).
-                * More information about the Button Configuration Menu is available on it's specific page.
+                * Edit Buttons opens the [Button Configuration Dialog](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu).
+                * More information about the Button Configuration Dialog is available on it's specific page.
                 * This is normally "Greyed-Out" unless you are currently in Edit Mode.
             * Edit Triggers
-                * The "Edit Triggers" button opens the Trigger Configuration Menu.
+                * The "Edit Triggers" button opens the Trigger Configuration Dialog.
                 * Instructions for creating and editing triggers are available on the [Triggers Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers).
                 * This is normally "Greyed-Out" unless the user is currently in Edit Mode.
             * Edit Cycle Definitions
-                * Edit Cycle Definitions opens the Cycle Configuration Menu.
+                * Edit Cycle Definitions opens the Cycle Configuration Dialog.
                 * Instructions for creating and using cycles are on the [Cycles page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles).
                 * This is normally "Greyed-Out" unless the user is currently in Edit Mode.
 * Map Display Area
