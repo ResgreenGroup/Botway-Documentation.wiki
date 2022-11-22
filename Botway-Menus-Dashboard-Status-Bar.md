@@ -4,7 +4,7 @@ The [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botw
 
 Image: 
 
-![BW Status Bar Shadow](https://user-images.githubusercontent.com/90463213/160255819-b212e1fe-f64e-45fe-b5d5-71047581fb5e.png)
+![BotWayMetricsScreen](https://user-images.githubusercontent.com/90463213/203335644-61f031fb-c119-4bec-bebb-8a4be2365297.png)
 ***
 
 ## <a name="CommandButtons">Command Buttons</a>
