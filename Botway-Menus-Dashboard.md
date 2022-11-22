@@ -19,7 +19,7 @@ The [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botw
 
 Image: 
 
-![BW Status Bar Shadow](https://user-images.githubusercontent.com/90463213/160255819-b212e1fe-f64e-45fe-b5d5-71047581fb5e.png)
+![BotWayMetricsScreen](https://user-images.githubusercontent.com/90463213/203335644-61f031fb-c119-4bec-bebb-8a4be2365297.png)
 ***
 
 ### <a name="RobotTiles" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles">Robot Tiles</a>
@@ -27,7 +27,7 @@ Every [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 
 Image: Robot Tiles
 
-![BW Robot Tiles Shadow](https://user-images.githubusercontent.com/90463213/160255879-b191554b-3cde-4c74-8b8f-92b35ef4e92c.png)
+![BotWayTilesScreen](https://user-images.githubusercontent.com/90463213/203337168-d82d4882-d800-4897-bde4-7eb9a483d69c.png)
 ***
 
 ### <a name="MapDisplay" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display">Map Display</a>
@@ -37,11 +37,11 @@ The [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Bot
 
 Image: Map Display (No Active Vehicles)
 
-![BW Map View Empty Shadow](https://user-images.githubusercontent.com/90463213/160256074-6f8a7805-bb56-43e5-9e05-f0ae87789b30.png)
+![BotWayMapNoVehicles](https://user-images.githubusercontent.com/90463213/203338594-42cd9c4f-2d7f-44a6-aed1-0e3e6a9decfe.png)
 
 Image: Map Display (Several Vehicles)
 
-![BW Map View Full Shadow](https://user-images.githubusercontent.com/90463213/160256077-1de513ab-224c-43cc-9f55-ad8572f8feba.png)
+![BotWayMapVehicles](https://user-images.githubusercontent.com/90463213/203339068-90d13940-6f15-4a33-afaf-46914a76d804.png)
 ***
 
 ### <a name="StatusLog" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log">Status Log</a>
@@ -67,7 +67,7 @@ The Job Queue lists all of the queued Jobs that BotWay is waiting to send out to
 
 Image: Job Queue
 
-![BW Job Queue Example](https://user-images.githubusercontent.com/73597118/160467745-4b3c1fbe-6159-470f-9d57-1eed3487e1d7.PNG)
+![BotWayJobQueueScreen](https://user-images.githubusercontent.com/90463213/203339860-93220cc9-c66a-4126-b01c-0221ce9efbd1.png)
 
 ***
 
@@ -75,7 +75,7 @@ Image: Job Queue
 
 Image: ASAR Panel
 
-![BW ASAR Randomized](https://user-images.githubusercontent.com/73597118/160469826-bcc9e6d0-31cd-4f10-a318-c99cce89d967.PNG)
+![BotWayASARScreen](https://user-images.githubusercontent.com/90463213/203333936-1f95f38a-522f-4811-9e52-4b998adab44d.png)
 
 ***
 
@@ -84,6 +84,6 @@ All [Traffic Stops]() are displayed in the Traffic Status Table of the Dashboard
 
 Image: Traffic Status
 
-![BW Traffic Status New Example Shadow](https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png)
+![BotWayTrafficScreen](https://user-images.githubusercontent.com/90463213/203340787-01147c98-82f9-4e38-9ca9-e7dcfec3a774.png)
 
 ***
