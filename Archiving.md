@@ -1,0 +1,65 @@
+# BotWay Archiving
+**Archiving:** Backup files of any extension to a designated destination  
+
+## botway_properties.xml file
+In this file, you can find the settings for archiving in its own section. It will look like this:
+```xml
+   <archives>
+      <archive>
+         <enabled>true</enabled>
+         <name>bw</name>
+         <dest>C:/Archive</dest>
+         <count>1</count>
+         <days>0</days>
+         <nextDate>20221031-152110</nextDate>
+         <src>
+            <path>%dataPath%</path>
+            <pattern>*.xml</pattern>
+         </src>
+         <src>
+            <path>.</path>
+            <pattern>*.properties</pattern>
+         </src>
+      </archive>
+   </archives>
+```
+
+```<archives\>```
+Delineates a list of one or more archives.
+
+```<archive\>```
+Defines an Archive. Multiple archives may be created for different uses.
+
+```<enabled\>```
+Enables the function of archiving.
+
+```<name\>```
+Controls the name of the folder that will hold a copy of the archived files.
+
+```<dest\>```
+The location where one's files will be stored.
+
+```<count\>```
+Amount of backups of the files you would like to keep. If 1 is put archiving will only put one backup of files.
+
+```<days\>```
+This controls how often one wants to archive and is in days. For example, if the user inputs 7 Archiving will take place every 7 days from last archive.
+
+```<nextDate\>```
+The date that the files will archive at. This will be in the form(YYYYMMDD-HHMMSS).
+
+```<src\>```
+Src will hold the path and pattern. These will point to and specify which files you would like to archive.
+
+```<path\>```
+Specify where the files you would like to archive are.
+
+```<pattern\>```'
+The extension of the files you would like to archive. This is to specify which type of files you would like to archive. An example of this would be putting .xml or .png for the archiving function to archive all files of that extension.
+
+
+
+
+
+
+
