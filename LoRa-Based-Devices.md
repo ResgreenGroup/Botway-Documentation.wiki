@@ -60,10 +60,10 @@ Delineates a list of properties.  The rev is used to track changes.
    Delineates the Gateway Device properties
 
 ```<port>COM3</port>```
-   Specifies the serial communications port that the Gateway Device is plugged into. _See Device Manager section for further information._
+   Specifies the serial communications port that the Gateway Device is plugged into. _See Device Manager section for more information._
 
 ```<baud>19200</baud>```
-   Specifies the "speed" of the serial port. _See Device Manager section for further information._
+   Specifies the "speed" of the serial port. _See Device Manager section for more information._
 
 # Botway LoRa Switch Box
 The Botway LoRa Switch Box is a wirelessly controlled outlet containing two 120V outlets.  A 120V device such as a fan, light, alarm... etc can be plugged into the switch box's outlet and turned on or off via BotWay Triggers.
