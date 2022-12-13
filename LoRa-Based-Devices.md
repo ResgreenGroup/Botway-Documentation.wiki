@@ -51,10 +51,10 @@ Delineates a list of properties.  The rev is used to track changes.
    Specifies the network port assigned to the MQTT Broker.  Default is 1883
 
 ```<user/>```
-   Specifies the username for connecting the MQTT Broker.  Not used by default. 
+   Specifies the username for connecting to the MQTT Broker.  Not used by default. 
 
 ```<pass/>```
-   Specifies the password for connecting the MQTT Broker.  Not used by default. 
+   Specifies the password for connecting to the MQTT Broker.  Not used by default. 
 
 ```<gateway>```
    Delineates the Gateway Device properties
