@@ -65,9 +65,6 @@ Delineates a list of properties.  The rev is used to track changes.
 ```<baud>19200</baud>```
    Specifies the "speed" of the serial port. _See Device Manager section for more information._
 
-# Botway LoRa Switch Box
-The Botway LoRa Switch Box is a wirelessly controlled outlet containing two 120V outlets.  A 120V device such as a fan, light, alarm... etc can be plugged into the switch box's outlet and turned on or off via BotWay Triggers.
-
 # Connecting the Gateway Device
 The Gateway Device simply needs to be plugged into USB port.  However, the computer may need a software driver to support the USB-to-Serial device. The appropriate driver can be downloaded directly here: [USB-Serial Driver](https://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip)   
 Once the driver is installed, the plugged-in Gateway device will show up in the Windows Device Manager under Ports (COM & LPT). The driver should be listed as "Silicon Labs CP210x USB to UART Bridge (COM?)" where ? will depend on the computer.  
@@ -85,7 +82,9 @@ To set the "baud" rate of the port, double-click the "Silicon Labs CP210x USB to
 # Running the LoRa Gateway App
 Once the loraGateway.properties file settings are saved and the port is configured, run the LoRa Gateway App by double-clicking the LoRaGatway.jar file in the Botway folder. Data will be listed in the monitor to help with trouble shooting.
 
-# Connecting a LoRa Switch Box
+# Botway LoRa Switch Box
+The Botway LoRa Switch Box is a wirelessly controlled outlet containing two 120V outlets.  A 120V device such as a fan, light, alarm... etc can be plugged into the switch box's outlet and turned on or off via BotWay Triggers.
+
 ![LoRaSwitchBox](https://user-images.githubusercontent.com/90463213/207450213-65060348-1d47-45c2-9564-a0947b34b4b0.jpg)
 
 The LoRa Switch Box must be plugged into 120V to operate. Once plugged in, it will alternately flash the two indicator lights indicating that it is attempting to connect to the LoRa Gateway.  If it is unable to connect within 10 seconds, it will wait between 5 and 15 seconds to attempt again.  During the wait time, both lights will flash in unison.  Once a connection is established, both lights will turn off.  During operation, the indicator lights will illuminate to indicate that the outlets are turned on.  
