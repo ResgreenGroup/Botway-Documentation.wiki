@@ -116,10 +116,10 @@ Topic: identityReport:
 
 Topic: identityReport:
 {
-   "id":"10011",
+   "id":"RUR01",
    "mfr":"RGGI",
    "model":"PullBuddy",
-   "serial":"00000001",
+   "sn":"abc01",
    "cmd": true
 }
 ```
@@ -178,7 +178,7 @@ Topic: identityReport:
    "mfr":"RGGI",
    "type":"Button",
    "HB": true,
-   "serial":"VD000001"
+   "sn":"VD001"
 }
 ```
 
@@ -240,6 +240,20 @@ Topic: PullBuddy/00000001/statusReport
    "tag":"107"
 }
 ```
+**statusReport (short) JSON Sample (Robot)**
+```javascript
+
+Topic: PullBuddy/00000001/statusReport
+{
+   "id":"ABC123",
+   "state":"Navigating",
+   "battV":"26.4",
+   "error":"0",
+   "rte":"10",
+   "tag":"107"
+}
+```
+
 **statusReport Definitions (Robot)**
 
 Topic – \[robotModel\]/\[robotSerialNumber\]/statusReport
