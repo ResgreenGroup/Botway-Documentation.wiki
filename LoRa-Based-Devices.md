@@ -1,6 +1,6 @@
 # LoRa Based Devices
-**LoRa:** LoRa (Long Range) Radios allow long distance (about 2KM) data links between devices. It is used in environments where WIFI may be less stable due to interference, low coverage, high traffic... etc.   
-**LoRa Gateway Device:** A USB device that serves as the hub for all LoRa devices. This device connects to any computer that is on the same network as the MQTT broker and 
+**LoRa:** LoRa (Long Range) Radios allow long distance (about 2KM) data links between devices. It is used in environments where WIFI may be less stable due to distances, interference, low coverage, high traffic... etc.   
+**LoRa Gateway Device:** A USB device that serves as the hub for all LoRa devices. This device connects to any computer that is on the same network as the MQTT broker and translates LoRa packets into MQTT Packets.
 
 ## stagingData.xml file
 This file defines the staging areas used by BotWay and specifies the associated properties. 
