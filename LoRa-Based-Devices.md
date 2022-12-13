@@ -1,7 +1,7 @@
 # LoRa Based Devices
 **LoRa:** LoRa (Long Range) Radios allow long distance (about 2KM) data links between devices. It is used in environments where WIFI may be less stable due to distances, interference, low coverage, high traffic... etc.   
 **LoRa Gateway Device:** A USB device that serves as the hub for all LoRa devices. This device connects to any computer that is on the same network as the MQTT broker and relays LoRa packets to the LoRa Gateway App.   
-**LoRa Gateway App:** A Java app that translates LoRa packets into MQTT messages allowing the LoRa devices to recognized by BotWay.
+**LoRa Gateway App:** A Java app that translates LoRa packets into MQTT messages allowing the LoRa devices to be recognized by BotWay.
 
 ## LoRa Net Configuration
 
