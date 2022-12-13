@@ -75,7 +75,7 @@ The "port" is listed in parenthesis at the end of the driver entry. In the below
 ![DeviceManager](https://user-images.githubusercontent.com/90463213/207442492-894f0b63-8902-461a-9089-73ed8dee4c69.png)
 
 **Setting the Baud:**
-To set the "baud" rate of the port, double-click the "Silicon Labs CP210x USB to UART Bridge (COM3)" entry to display the Properties dialog box.  Move to the Port Settings tab and select the "Bits per second" that match the "baud" entry in the loraGateway.properties file.  It is recommended that 19200 is used for both.
+To set the "baud" rate of the port, double-click the "Silicon Labs CP210x USB to UART Bridge (COM3)" entry to display the Properties dialog box.  Move to the Port Settings tab and select the "Bits per second" that match the "baud" entry in the loraGateway.properties file.  It is recommended that 19200 be used for both.
 
 ![PortSettings](https://user-images.githubusercontent.com/90463213/207445926-455004d7-7bcd-49c5-99cb-d15c9bf2375e.png)
 
