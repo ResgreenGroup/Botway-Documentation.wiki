@@ -473,6 +473,27 @@ Topic:PullBuddy/00000001/action
    "data4":""
 }
 ```
+
+**action “Cmd” (short) JSON Sample**
+```javascript
+Topic:PullBuddy/00000001/action
+{
+   "type":"Cmd",
+   "data1":
+   {
+      "rte":"01",
+      "tag":"10",
+      "tape":"L",
+      "fScan":"0",
+      "spd":"300",
+      "dir":"F",
+      "pin":"U",
+      "act":"N",
+      "val:"0"
+   }"
+}
+```
+
 **action “cmd” Definitions**
 
 Topic – \[robotModel\]/\[robotSerialNumber\]/action
