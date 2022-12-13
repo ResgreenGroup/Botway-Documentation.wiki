@@ -1,137 +1,91 @@
 # LoRa Based Devices
 **LoRa:** LoRa (Long Range) Radios allow long distance (about 2KM) data links between devices. It is used in environments where WIFI may be less stable due to distances, interference, low coverage, high traffic... etc.   
-**LoRa Gateway Device:** A USB device that serves as the hub for all LoRa devices. This device connects to any computer that is on the same network as the MQTT broker and translates LoRa packets into MQTT Packets.
+**LoRa Gateway Device:** A USB device that serves as the hub for all LoRa devices. This device connects to any computer that is on the same network as the MQTT broker and relays LoRa packets to the LoRa Gateway App.   
+**LoRa Gateway App:** A Java app that translates LoRa packets into MQTT messages allowing the LoRa devices to recognized by BotWay.
 
-## stagingData.xml file
-This file defines the staging areas used by BotWay and specifies the associated properties. 
-It has the following format:
+## LoRa Net Configuration
+
+![LoRaNet1](https://user-images.githubusercontent.com/90463213/207430232-2a975125-fffc-494b-aa9a-af64ee9b0f87.png)
+
+Multiple LoRa devices all talk to a single Gateway that connects to MQTT via the Gateway App.  
+
+# Botway LoRa Gateway App
+![LoRaGatewayApp1](https://user-images.githubusercontent.com/90463213/207438312-9a62c418-d2ec-4715-a14a-0ee8bf058ab1.png)
+
+The LoRa Gateway App is the go-between connection from LoRa devices to BotWay. It's settings are controlled by the loraGateway.properties file described below.
+
+## LoRa Gateway App Properties File
+This file defines operational parameters for the LoRa Gateway app. 
 ```xml
-<stagingAreas rev="38">
-   <area id="L">
-      <cell id="1" row="0" col="0">
-         <tag>LA</tag>
-         <getRouteId>LAG</getRouteId> 
-         <putRouteId>LAP</putRouteId>
-         <completorId>JobMon01.1</completorId>
-         <status>EMPTY</status>
-      </cell>
-   </area>
-</stagingAreas>
+<properties rev="1">
+   <confirmExit>Yes</confirmExit>
+   <monitorLimit>1000</monitorLimit>
+   <mqtt>
+      <host>127.0.0.1</host>
+      <port>1883</port>
+      <user/>
+      <pass/>
+   </mqtt>
+   <gateway>
+      <port>COM3</port>
+      <baud>19200</baud>
+   </gateway>
+</properties>
 ```
-```<stagingAreas rev="1"\>```
-Delineates a list of one or more staging areas.  The rev is used to track changes.
+```<properties rev="1"\>```
+Delineates a list of properties.  The rev is used to track changes.
 
-```<area id="L"\>```
-Defines an Area. The id field is the name of the area and will be used in references to this area. Within an Area is a list of one or more cells
+```<confirmExit>Yes</confirmExit>```
+   Specifies whether to ask user if they are sure they want to exit app when closing the app.
 
-```<cell id="1" row="0" col="0"\>```
-Defines a single cell in a table used to display and control the status of the cart.
+```<monitorLimit>1000</monitorLimit>```
+   Specifies the number of lines to record in the monitor panel.
 
-```<tag>LA</tag\>```
-   Specifies the routing tag associated with this cell
+```<mqtt>```
+   Delineates the MQTT properties
 
-```<getRouteId>LAG</getRouteId\>```
-   Specifies the route use to “get” a cart from this cell. 
+```<host>127.0.0.1</host>```
+   Specifies the IP Address of the computer running the MQTT Broker. If the Gateway app is on the same computer, 127.0.0.1 can be used.
 
-```<putRouteId>LAP</putRouteId\>```
-   Specifies the route use to “put” a cart in this cell.
+```<port>1883</port>```
+   Specifies the network port assigned to the MQTT Broker.  Default is 1883
 
-```<completorId>JobMon01.1</completorId\>```
-   Specifies the button that is used to complete the job associated with the cell. 
+```<user/>```
+   Specifies the username for connecting the MQTT Broker.  Not used by default. 
 
-```<status>EMPTY</status\>```
-   Holds the current status of the cell. This is used for persistence between BotWay executions.
+```<pass/>```
+   Specifies the password for connecting the MQTT Broker.  Not used by default. 
 
-Below is a sample of a complete stagingData.xml file
-```xml
-<stagingAreas rev="1">
-	<area id="L">
-		<cell id="1" row="0" col="0">
-			<tag>LA</tag>
-			<getRouteId>LAG</getRouteId>
-			<putRouteId>LAP</putRouteId>
-			<completorId>JobMon01.1</completorId>
-			<status>EMPTY</status>
-		</cell>
-		<cell id="2" row="0" col="1">
-			<tag>LB</tag>
-			<getRouteId>LBG</getRouteId>
-			<putRouteId>LBP</putRouteId>
-			<completorId>JobMon01.2</completorId>
-			<status>LHF</status>
-		</cell>
-		<cell id="3" row="0" col="2">
-         		<tag>LC</tag>
-			<getRouteId>LCG</getRouteId>
-			<putRouteId>LCP</putRouteId>
-			<completorId>JobMon01.3</completorId>
-			<status>LHF_FULL</status>
-		</cell>
-		<cell id="4" row="0" col="3">
-			<tag>LD</tag>
-			<getRouteId>LDG</getRouteId>
-			<putRouteId>LDP</putRouteId>
-			<completorId>JobMon01.4</completorId>
-			<status>EMPTY</status>
-		</cell>
-	</area>
-</stagingAreas>
-```
-## BotWay Staging Action Commands
-Dynamic Routing adds several BotWay commands that can be used in defining routes. They are all variations of the BotWay Action Command
-```XML
-<BotWay>{action:"StageGet", value:"L", data1="LHF"}</BotWay>
-<BotWay>{action:"StagePut", value:"L", data1="EMPTY"}</BotWay>
-<BotWay>{action:"StageSet", value:"1", data1="LHF_FULL"}</BotWay>
-<BotWay>{action:"StageReturn"}</BotWay>
-<BotWay>{action:"StageResume"}</BotWay>
-```
+```<gateway>```
+   Delineates the Gateway Device properties
 
-***NOTE: to use these commands, the robot must be in a "Hold 0" state!  This way the robot will remain stopped until rerouted by BotWay.***
+```<port>COM3</port>```
+   Specifies the serial communications port that the Gateway Device is plugged into. See Device Manager section for further information.
 
-**StageGet:**
-The StageGet command tells BotWay to reroute the current robot to an available cell in a staging area that contains a specific status.  In the above command, BotWay will reroute the robot to a cell in Area "L" that has a status of "LHF". If using the stagingData.xml example, BotWay would determine that cell 2 has the correct status and would reroute the robot to route "LBG". To accomplish this, BotWay scans all the cells in the specified staging area and finds the first one with the specified status.  If found, BotWay sends a Route Action command to the current robot using the cell's **getRouteId**. If a suitable cell is not found, no route will be issued and the robot will remain stopped.  BotWay will continue to rescan the area and when a cell is available it will then send the route command.
+```<baud>19200</baud>```
+   Specifies the "speed" of the serial port.  Not used by default. See Device Manager section for further information. 
 
-**StagePut:**
-BotWay uses the same scanning logic as in the StageGet command, but instead reroutes the current robot using the cell's **putRouteId**.  In the above command, BotWay will reroute the robot to a cell in Area "L" that has a status of "EMPTY". If using the stagingData.xml example, BotWay would determine that cell 1 has the correct status and would reroute the robot to route "LAP". If you need to "Put" to the same cell as the Get command, see 
-**StageReturn**.
+# Botway LoRa Switch Box
+The Botway LoRa Switch Box is a wirelessly controlled outlet containing two 120V outlets.  A 120V device such as a fan, light, alarm... etc can be plugged into the switch box's outlet and turned on or off via BotWay Triggers.
 
-**StageSet:**
-The StageSet command tells BotWay to update the status of the cell specified by **value** to the status specified by **data1**.  Use this command to update the status after removing or storing a cart in the staging area.  This is necessary so that BotWay knows the status of the staging area cells.
+# Connecting the Gateway Device
+The Gateway Device simply needs to be plugged into USB port.  However, the computer may need a software driver to support the USB-to-Serial device. The appropriate driver can be downloaded directly here: [USB-Serial Driver](https://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip)   
+Once the driver is installed, the plugged-in Gateway device will show up in the Windows Device Manager under Ports (COM & LPT). The driver should be listed as "Silicon Labs CP210x USB to UART Bridge (COM?)" where ? will depend on the computer.  
 
-**StageReturn**
-The StageReturn command tells BotWay to reroute the robot to the same cell from which the robot retrieved the cart. Use this in place of **StagePut** if you want to always return to the same cell that was used in the **StageGet** command. In the above command, BotWay will reroute the robot back to cell 2 using the cell's **putRouteId**, "LBP". 
+**Determining the Port:**
+The "port" is listed in parenthesis at the end of the driver entry. In the below image, it is COM3. Ensure that the "port" setting in the loraGateway.properties file matches this name.  
 
-**StageResume**
-The StageResume command tells botway to reroute the robot to the same route it was on just before the StageGet command.  Use this after retrieving the cart from the cell so that you can resume delivering it to the desired station. 
+![DeviceManager](https://user-images.githubusercontent.com/90463213/207442492-894f0b63-8902-461a-9089-73ed8dee4c69.png)
 
-## BotWay Staging Table View
-![ASAR Table Shadow](https://user-images.githubusercontent.com/90463213/202872665-356a4523-9f9e-4792-b0e0-d942d8c0affe.png)
+**Setting the Baud:**
+To set the "baud" rate of the port, double-click the "Silicon Labs CP210x USB to UART Bridge (COM3)" entry to display the Properties dialog box.  Move to the Port Settings tab and select the "Bits per second" that match the "baud" entry in the loraGateway.properties file.  It is recommended that 19200 is used for both.
 
-BotWay displays a table containing cells as defined in the stagingData.xml file. This table gives the user a view of the current status of all cells in the staging area. User selectable colors can be set to highlight the next Get and Put cells. Additionally, the table can be updated manually by clicking on the cell while holding the Control Key.  Each click will update to the next status as defined by the ```<toggleList>``` element of the ```<asar>``` section in the BotWay.properties file. The images associated with each state are kept in the images folder.  By default they are:
-| File        |    Image    |  Status  |
-|-------------|-------------|----------|
-| asar0.png   |![asar0](https://user-images.githubusercontent.com/90463213/202874005-c2c89d32-f4b1-4b8a-bf01-e3dfc712e391.png)|   NONE   |
-| --no file-- | |   EMPTY  |
-| asar1.png   |![asar1](https://user-images.githubusercontent.com/90463213/202873386-a9aad013-6f64-4322-bc36-bedab151059e.png)|    LHF   |
-| asar2.png   |![asar2](https://user-images.githubusercontent.com/90463213/202873398-f7242831-61cd-446e-ac72-7b65a215e55a.png)|LHF_PALLET|
-| asar3.png   |![asar3](https://user-images.githubusercontent.com/90463213/202873405-556ea09a-61ad-4a4b-8429-d1f3fac1c8c2.png)| LHF_FULL |
+![PortSettings](https://user-images.githubusercontent.com/90463213/207445926-455004d7-7bcd-49c5-99cb-d15c9bf2375e.png)
 
-Note: these images may be edited to suit the needs of the user. 
+# Running the LoRa Gateway App
+Once the loraGateway.properties file settings are saved and the port is configured, run the LoRa Gateway App by double-clicking the LoRaGatway.jar file in the Botway folder. Data will be listed in the monitor to help with trouble shooting.
 
-## ASAR settings in the BotWay.properties file
-Some features of Dynamic Routing can be adjusted via the ASAR section of the Settings Dialog within BotWay.  Additionally, these settings can be directly accessed in the BotWay.properties file.  Below are the ASAR (Dynamic Routing) settings not accessible from the Settings Dialog:
-```XML
-<toggleList>NONE,EMPTY,LHF,LHF_FULL</toggleList>
-<defaultGetType>LHF</defaultGetType>
-<pauseOnFull>false</pauseOnFull>
-```
-```<toggleList>NONE,EMPTY,LHF,LHF_FULL</toggleList>``` 
-This entry allows the declaration of the useable states for each cell.  The full list of possible states are:  NONE, EMPTY, LHF, LHF_PALLET, LHF_FULL
-If the user desires a subset or different order, they may list them in toggleList.
+# Connecting a LoRa Switch Box
+![LoRaSwitchBox](https://user-images.githubusercontent.com/90463213/207450213-65060348-1d47-45c2-9564-a0947b34b4b0.jpg)
 
-```<defaultGetType>LHF</defaultGetType>```
-The defaultGetType sets the default status BotWay will use for selecting the next Get cell in the ASAR table.
-
-```<pauseOnFull>false</pauseOnFull>```
-The ASAR table maintains a status for the entire Staging Area.  The status include: OK, EMPTY, FULL.  A status of EMPTY means that the table does not contain a cell meeting the required Get Status.  A status of FULL means that the table does not contain a cell meeting the required Put status.  If desired, BotWay can pause the Job Queue if the Staging Area becomes full.  
+The LoRa Switch Box must be plugged into 120V to operate. Once plugged in, it will alternately flash the two indicator lights indicating that it is attempting to connect to the LoRa Gateway.  if it is unable to connect with in 10 seconds, it will wait between 5 and 15 seconds to attempt again.  During the wait time, the both lights will flash in unison.  Once a connection is established, both lights will turn off.  During operation, the indicator lights will illuminate anytime to power for the outlets are turned on.  
