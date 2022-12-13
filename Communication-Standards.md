@@ -111,7 +111,7 @@ Topic: identityReport:
 }
 ```
 
-**identityReport JSON Sample 2 (Robot)**
+**identityReport (short) JSON Sample (Robot)**
 ```javascript
 
 Topic: identityReport:
@@ -166,6 +166,19 @@ Topic: identityReport:
    "deviceType":"Button",
    "useHB": true,
    "deviceSerialNumber":"VD000001"
+}
+```
+
+**identityReport (short) JSON Sample (Device)**
+```javascript
+
+Topic: identityReport:
+{
+   "id":"ABC123",
+   "mfr":"RGGI",
+   "type":"Button",
+   "HB": true,
+   "serial":"VD000001"
 }
 ```
 
