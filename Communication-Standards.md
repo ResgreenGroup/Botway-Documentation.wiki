@@ -111,6 +111,19 @@ Topic: identityReport:
 }
 ```
 
+**identityReport JSON Sample 2 (Robot)**
+```javascript
+
+Topic: identityReport:
+{
+   "id":"10011",
+   "mfr":"RGGI",
+   "model":"PullBuddy",
+   "serial":"00000001",
+   "cmd": true
+}
+```
+
 **identityReport Definitions**
 
 Topic – identityReport
