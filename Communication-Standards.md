@@ -421,6 +421,17 @@ Topic:PullBuddy/00000001/tagRead
    "tag":"110"
 }
 ```
+
+**tagRead (short) JSON Sample**
+```javascript
+Topic:PullBuddy/00000001/tagRead
+{
+   "id":"ABC123",
+   "rte":"10",
+   "tag":"110"
+}
+```
+
 **tagRead Definitions**
 
 Topic – \[robotModel\]/\[robotSerialNumber\]/tagRead
