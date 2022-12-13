@@ -63,6 +63,7 @@
   * [Stacklight](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Stacklight)
   * [Scissor Lift](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ScissorLift)
   * [Proximity Sensor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-ProxSensor)
+  * [LoRa-Based-Devices](https://github.com/ResgreenGroup/Botway-Documentation/wiki/LoRa-Based-Devices)
 </details>
 
 ***
