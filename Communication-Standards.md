@@ -319,6 +319,24 @@ Topic: WirelessButton/VB000001/statusReport
    },
 }
 ```
+
+**statusReport (short) JSON Sample (Device)**
+```javascript
+Topic: WirelessButton/VB000001/statusReport
+{
+   "id": "ABC123",
+   "state": "Signaling",
+   "battP": 100,
+   "data":
+   {
+      "s1": "on",
+      "s2": "",
+      "s3": "",
+      "s4": ""
+   },
+}
+```
+
 **statusReport Definitions (Device)**
 
 Topic – \[deviceType\]/\[deviceSerialNumber\]/statusReport
