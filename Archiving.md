@@ -48,7 +48,7 @@ The date of the next archive run. This will be in the form(YYYYMMDD-HHMMSS).  Th
 Src will hold the path and pattern. These will point to and specify which files you would like to archive.
 
 ```<path\>```
-Specify where the files you would like to archive are. _Note: using %dataPath% will set the path to the same as the "dataPath" entry set at the top of this properties file._ 
+Specify the location (folder) of the files to be archived. _Note: using %dataPath% will set the path to the same as the "dataPath" entry set at the top of this properties file._ 
 
 ```<pattern\>```
 The types of files to be archived by name and wildcards. This is to specify which type of files you would like to archive. The asterisk (*) and question mark (?) are used as wildcard characters, as they are in MS-DOS and Windows. The asterisk matches any sequence of characters, whereas the question mark matches any single character. An example of this would be putting *.xml or *.png for the archiving function to archive all files having xml and png extensions.
