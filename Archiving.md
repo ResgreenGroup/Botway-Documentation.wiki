@@ -1,8 +1,8 @@
 # BotWay Archiving
-**Archiving:** Backup files of any extension to a designated destination  
+**Archiving:** An automated processes for backing-up files and maintaining multiple copies.
 
 ## botway_properties.xml file
-In this file, you can find the settings for archiving in its own section. It will look like this:
+The ```<archives>``` section lists and controls the archiving process.  It has the following format:
 ```xml
    <archives>
       <archive>
@@ -43,7 +43,7 @@ The location where one's files will be stored.
 Number of backups of the files to maintain. If more than "count" copies have been created, archiving will remove all copies older than the most recent "count" copies. For example, if set to 3, archiving will keep the most recent 3 archives of the files and delete any older copies.  
 
 ```<days\>```
-This controls how often one wants to archive and is in days. For example, if the user inputs 7 Archiving will take place every 7 days from last archive. _Note: A value of zero (0) will cause the archiver to archive every time Botway is run._
+This controls how often one wants to archive and is in days. For example, if set to 7, archiving will take place every 7 days from last archive. _Note: A value of zero (0) will cause the archiver to archive every time Botway is run._
 
 ```<nextDate\>```
 The date that the files will archive at. This will be in the form(YYYYMMDD-HHMMSS).
