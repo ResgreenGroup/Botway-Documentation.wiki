@@ -77,7 +77,7 @@ Below is a sample of a typical archive setup:
          <enabled>true</enabled>
          <name>reports</name>
          <dest>C:/Archive</dest>
-         <count>7</count>
+         <count>4</count>
          <days>10</days>
          <nextDate>20221212-090100</nextDate>
          <src>
@@ -87,9 +87,9 @@ Below is a sample of a typical archive setup:
       </archive>
       <archive>
          <enabled>true</enabled>
-         <name>log</name>
+         <name>logs</name>
          <dest>C:/Archive</dest>
-         <count>7</count>
+         <count>8</count>
          <days>1</days>
          <nextDate>20221212-090200</nextDate>
          <src>
@@ -99,7 +99,13 @@ Below is a sample of a typical archive setup:
       </archive>
    </archives>
 ```
-This above example would set archiving to archive all files in the "data" folder that have an xml extension and all files in the BotWay folder that have a properties extension to be archived each time BotWay runs.  Additionally, it will maintain the most recent 10 copies of these files.
+This above example has 3 distinct archives: "settings", "reports", "logs". Each archive is described below:
+
+**settings:** set to archive all files in the "data" folder that have an .xml extension **AND **all files in the BotWay folder that have a .properties extension to be archived each time BotWay runs.  BotWay will maintain the most recent 10 copies of these files.
+
+**reports:** set to archive all files in the "data" folder that have an .csv extension every 10 days. BotWay will maintain the most recent 4 copies of these files.
+
+**logs:** set to archive just monitor.log file in the "data" folder every day. BotWay will maintain the most recent 8 copies of these files.
 
 
 
