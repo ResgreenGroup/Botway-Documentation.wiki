@@ -51,7 +51,7 @@ Src will hold the path and pattern. These will point to and specify which files 
 Specifies the folder location of the files to be archived. _Note: using %dataPath% will set the path to the same as the "dataPath" entry set at the top of this properties file._ 
 
 ```<pattern\>```
-Specifies the type of files to be archived by name and wildcards. The asterisk (*) and question mark (?) are used as wildcard characters, as they are in MS-DOS and Windows. The asterisk matches any sequence of characters, whereas the question mark matches any single character. An example of this would be putting *.xml or *.png for the archiving function to archive all files having xml and png extensions.
+Specifies the type of files to be archived by name and wildcards. The asterisk (*) and question mark (?) are used as wildcard characters, as they are in Windows and Linux. The asterisk matches any sequence of characters, whereas the question mark matches any single character. An example of this would be putting *.xml or *.png for the archiving function to archive all files having xml and png extensions.
 
 ## Sample Archives Section
 Below is a sample of a typical archive setup:
