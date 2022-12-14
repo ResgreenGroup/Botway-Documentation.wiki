@@ -39,7 +39,7 @@ The location where archived files will be stored.
 Number of backups of the files to maintain. If more than "count" copies have been created, archiving will remove all copies older than the most recent "count" copies. For example, if set to 3, archiving will keep the most recent 3 archives of the files and delete any older copies.  
 
 ```<days\>```
-This controls how often, in days, the archive is to be run. For example, if set to 7, archiving will take place every 7 days from last archive. _Note: A value of zero (0) will cause the archiver to archive every time Botway is run._
+This controls how often, in days, the archive is to be run. For example, if set to 7, archiving will take place every 7 days from last archive. _Note: A value of zero (0) will cause the archive to be run, once and only once, every time Botway is restarted._
 
 ```<nextDate\>```
 The date that the files will archive at. This will be in the form(YYYYMMDD-HHMMSS).
