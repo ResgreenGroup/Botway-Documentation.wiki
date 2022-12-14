@@ -40,7 +40,7 @@ Controls the name of the folder that will hold a copy of the archived files.
 The location where one's files will be stored.
 
 ```<count\>```
-Amount of backups of the files you would like to keep. If more than "count" copies have been created, archiving will remove all copies older than the most recent "count" copies. For example, if set to 3, archiving will keep the most recent 3 archives of the files and delete any older copies.  
+Number of backups of the files you would like to keep. If more than "count" copies have been created, archiving will remove all copies older than the most recent "count" copies. For example, if set to 3, archiving will keep the most recent 3 archives of the files and delete any older copies.  
 
 ```<days\>```
 This controls how often one wants to archive and is in days. For example, if the user inputs 7 Archiving will take place every 7 days from last archive. _Note: A value of zero (0) will cause the archiver to archive every time Botway is run._
