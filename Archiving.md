@@ -43,7 +43,7 @@ The location where one's files will be stored.
 Amount of backups of the files you would like to keep. If 1 is put, archiving will only make one backup of files.
 
 ```<days\>```
-This controls how often one wants to archive and is in days. For example, if the user inputs 7 Archiving will take place every 7 days from last archive.
+This controls how often one wants to archive and is in days. For example, if the user inputs 7 Archiving will take place every 7 days from last archive. _Note: A value of zero (0) will cause the archiver to archive every time Botway is run._
 
 ```<nextDate\>```
 The date that the files will archive at. This will be in the form(YYYYMMDD-HHMMSS).
