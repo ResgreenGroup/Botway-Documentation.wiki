@@ -16,10 +16,6 @@ The ```<archives>``` section lists and controls the archiving process.  It has t
             <path>%dataPath%</path>
             <pattern>*.xml</pattern>
          </src>
-         <src>
-            <path>.</path>
-            <pattern>*.properties</pattern>
-         </src>
       </archive>
    </archives>
 ```
@@ -57,9 +53,53 @@ Specify where the files you would like to archive are. _Note: using %dataPath% w
 ```<pattern\>```
 The types of files you would like to archive by name and wildcards. This is to specify which type of files you would like to archive. The asterisk (*) and question mark (?) are used as wildcard characters, as they are in MS-DOS and Windows. The asterisk matches any sequence of characters, whereas the question mark matches any single character. An example of this would be putting *.xml or *.png for the archiving function to archive all files having xml and png extensions.
 
-
-
-
+## Sample Archives Section
+Below is a sample of a typical archive setup:
+```xml
+   <archives>
+      <archive>
+         <enabled>true</enabled>
+         <name>settings</name>
+         <dest>C:/Archive</dest>
+         <count>10</count>
+         <days>0</days>
+         <nextDate>20221031-152110</nextDate>
+         <src>
+            <path>%dataPath%</path>
+            <pattern>*.xml</pattern>
+         </src>
+         <src>
+            <path>.</path>
+            <pattern>*.properties</pattern>
+         </src>
+      </archive>
+      <archive>
+         <enabled>true</enabled>
+         <name>reports</name>
+         <dest>C:/Archive</dest>
+         <count>7</count>
+         <days>10</days>
+         <nextDate>20221212-090100</nextDate>
+         <src>
+            <path>%dataPath%</path>
+            <pattern>*.csv</pattern>
+         </src>
+      </archive>
+      <archive>
+         <enabled>true</enabled>
+         <name>log</name>
+         <dest>C:/Archive</dest>
+         <count>7</count>
+         <days>1</days>
+         <nextDate>20221212-090200</nextDate>
+         <src>
+            <path>%dataPath%</path>
+            <pattern>monitor.log</pattern>
+         </src>
+      </archive>
+   </archives>
+```
+This above example would set archiving to archive all files in the "data" folder that have an xml extension and all files in the BotWay folder that have a properties extension to be archived each time BotWay runs.  Additionally, it will maintain the most recent 10 copies of these files.
 
 
 
