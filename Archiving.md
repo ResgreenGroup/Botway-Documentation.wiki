@@ -33,7 +33,7 @@ Enables/Disables the archive. If set to "false", the archiver will skip this arc
 Controls the name of the folder that will hold a copy of the archived files.
 
 ```<dest\>```
-The location where archived files will be stored.
+The folder location where archived files will be created.
 
 ```<count\>```
 Number of backups of the files to maintain. If more than "count" copies have been created, archiving will remove all copies older than the most recent "count" copies. For example, if set to 3, archiving will keep the most recent 3 archives of the files and delete any older copies.  
