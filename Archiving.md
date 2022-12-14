@@ -27,7 +27,7 @@ Delineates a list of one or more archives.
 Defines an Archive. Multiple archives may be created for different uses.
 
 ```<enabled\>```
-Enables the function of archiving.
+Enables/Disables the archive. If set to "false", the archiver will skip this archive.
 
 ```<name\>```
 Controls the name of the folder that will hold a copy of the archived files.
