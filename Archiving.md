@@ -42,7 +42,7 @@ Number of backups of the files to maintain. If more than "count" copies have bee
 This controls how often, in days, the archive is to be run. For example, if set to 7, archiving will take place every 7 days from last archive. _Note: A value of zero (0) will cause the archive to be run, once and only once, every time Botway is restarted._
 
 ```<nextDate\>```
-The date that the files will archive at. This will be in the form(YYYYMMDD-HHMMSS).
+The date of the next archive run. This will be in the form(YYYYMMDD-HHMMSS).  This date only needs to be set once and then is maintained by the archiver.
 
 ```<src\>```
 Src will hold the path and pattern. These will point to and specify which files you would like to archive.
