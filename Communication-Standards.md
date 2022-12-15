@@ -576,13 +576,9 @@ value – Value related to action e.g. “5” (seconds) for Hold time, “20”
 Java Sample:
 ```javascript
 // Generate a uuid that will be consistent for this robot
-
 md = MessageDigest.*getInstance*("MD5");
-
 seed = “PullBuddy” + “00000001”;
-
 md.update(seed.getBytes("utf-8"));
-
 uid = UUID.*nameUUIDFromBytes*(md.digest());
 ```
 Python Sample:
