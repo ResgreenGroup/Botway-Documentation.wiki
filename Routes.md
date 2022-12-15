@@ -18,12 +18,11 @@ After logging in, click the "Edit Routes" Button to display an editable table. E
 
 * Command
 
-
-![image](https://user-images.githubusercontent.com/104447688/174653833-5f6faa93-5c40-47cb-be7e-8c26a8889ca4.png)
+![BotWayEditRouteScreen](https://user-images.githubusercontent.com/90463213/207889383-4f07981a-d4e4-4900-b4e7-c5a8082823ed.png)
 
 * Within the editor, the user may navigate to the desired cell by using standard keyboard and mouse inputs. To edit a cell, start typing in the selected cell. When editing cells, the cell will be displayed in yellow to indicated that it is being edited. 
 
-* The "Insert Row" Button will insert a single blank line to the end of the table. Inserted lines will require valid values for all columns in order to save; otherwise, the editor will display errors and prevent saving. 
+* The "Insert Above" and "Insert Below" buttons will insert a single blank line above or below the current line. Inserted lines will require valid values for all columns in order to save; otherwise, the editor will display errors and prevent saving. 
 
 * When pressing the Remove Row Button, the selected rows will be grayed out and no longer editable. Removed rows will be deleted after hitting the Save Button. Data will only be allowed to be saved if changes were made and no errors are present. 
 
