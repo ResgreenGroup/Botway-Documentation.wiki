@@ -85,6 +85,6 @@ Once the loraGateway.properties file settings are saved and the port is configur
 # Botway LoRa Switch Box
 The Botway LoRa Switch Box is a wirelessly controlled outlet containing two 120V outlets.  A 120V device such as a fan, light, alarm... etc can be plugged into the switch box's outlet and turned on or off via BotWay Triggers.
 
-![LoRaSwitchBox3 small](https://user-images.githubusercontent.com/90463213/208124420-9b9d6f07-07af-4cb0-b8b9-1e00bd3da7fd.png)
+![LoRaSwitchBox4 small](https://user-images.githubusercontent.com/90463213/208144190-e32bc094-8abb-48f4-b056-e0a975103b7a.png)
 
 **LoRa Switch Box Operation:** The LoRa Switch Box must be plugged into 120V to operate. Once plugged in, it will alternately flash the two indicator lights while it attempts to connect to the LoRa Gateway.  If it is unable to connect within 10 seconds, it will wait between 3 to 15 seconds to attempt again.  During the wait time, both lights will flash in unison.  Once a connection is established, both lights will turn off.  During operation, the indicator lights will illuminate to indicate that the outlets are turned on.  
