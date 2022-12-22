@@ -43,6 +43,7 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 | / | Division | 6 / 5 | 1.2 |
 | % | Modulo -- remainder| 15 % 6 | 3 |
 
+***
 ### Trigger Tokens
 
 When writing the conditions for a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if robot V1's route is needed for a trigger, the token %%R.V1.Route%% can be used. When the trigger is evaluated, the token, %%R.V1.Route%%, will be replaced with the actual route robot V1 is on at that time. The expression is then evaluated according to the logic of the trigger. 
@@ -77,7 +78,7 @@ To distinguish similar tokens, such as a robot with name "120" from a tag with n
 | %%T.145.TrafficStatus%% | UNOCCUPIED, OCCUPIED, LOCKED, WAITING | Outputs traffic status the tag. | WAITING |
 
 
-### Miscellaneous Tokens:
+### Miscellaneous Tokens
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
@@ -99,14 +100,10 @@ To distinguish similar tokens, such as a robot with name "120" from a tag with n
 |   |                         | "BQ50".matches("B.*50") | true  |
 |   |                         | "BQ150".matches("B.*50") | true |
 |   |                         | "BQ151".matches("B.*50") | false |
-|{n}| require n repeats       | "A2_10".matches("A{2}_10") | false |
-|   |                         | "AA_10".matches("A{2}_10") | true |
-|   |                         | "AAA_10".matches("A{2}_10") | false |
-|   |                         | "AA_20".matches("A{2}_10") | false |
 |[a]| require included character | "A100".matches("[A]100") | true |
 |   |                            | "a100".matches("[A]100") | false |
 |   |                            | "B100".matches("[A]100") | false |
-|[a,b]| require either character | "A100".matches("[A,B]100") | true |
+|[a,b]| require any character in list | "A100".matches("[A,B]100") | true |
 |   |                            | "B100".matches("[A,B]100") | true |
 |   |                            | "b100".matches("[A,B]100") | false|
 |[n-m]| require number in range  | "A100".matches("A[2-3]00") | false|
@@ -122,6 +119,10 @@ To distinguish similar tokens, such as a robot with name "120" from a tag with n
 |   |                                         | "B100".matches("[B-C, J-L]100") | true |
 |   |                                         | "K100".matches("[B-C, J-L]100") | true |
 |   |                                         | "F100".matches("[B-C, J-L]100")) | false|
+|{n}| require n repeats       | "A2_10".matches("A{2}_10") | false |
+|   |                         | "AA_10".matches("A{2}_10") | true |
+|   |                         | "AAA_10".matches("A{2}_10") | false |
+|   |                         | "AA_20".matches("A{2}_10") | false |
 
 
 For more information on Regular Expressions see: https://en.wikipedia.org/wiki/Regular_expression
