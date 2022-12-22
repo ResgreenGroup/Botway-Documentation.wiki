@@ -39,9 +39,9 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 ### Trigger Tokens
 
-When writing the conditions for the logic of a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if a robot's route is needed for evaluating a condition, the token %%R.V1.Route%% can be used. When the trigger is evaluated, the token, %%R.V1.Route%%, will be replaced with the actual route robot V1 is on at that time. The expression is then evaluated according to the logic of the trigger. 
+When writing the conditions for the logic of a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if robot V1's route is needed for a trigger, the token %%R.V1.Route%% can be used. When the trigger is evaluated, the token, %%R.V1.Route%%, will be replaced with the actual route robot V1 is on at that time. The expression is then evaluated according to the logic of the trigger. 
 
-To distinguish similar tokens, such as a robot with name "120" from a tag with name "120", a collection identifier can be used to proceed the name. The following collection ids can be used: R for robot, T for tag.  If no collection id is used, BotWay will assume the name refers to a robot. If no robot with that name is found, BotWay will check for a tag of the same name.  Therefore, if any robots and tags have the same name, it is recommended to use collection ids.
+To distinguish similar tokens, such as a robot with name "120" from a tag with name "120", a collection identifier can be used. These ids precede the name and are, currently, limited to: R for robot, T for tag.  If no collection id is used, BotWay will assume the name refers to a robot. If no robot with that name is found, BotWay will check for a tag of the same name.  Therefore, if any robots and tags have the same name, it is recommended to use collection ids to prevent trigger confusion.
 
 Below is a table detailing the various tokens in BotWay, their outputs and some examples of their use.
 
@@ -52,7 +52,7 @@ Below is a table detailing the various tokens in BotWay, their outputs and some 
 | %%JobQueue.Paused%% | True, False | Outputs true if the job queue is paused and false otherwise | true |
 | %%JobQueue.Count%% | Number | Outputs the number of queued jobs. | 21 |
 | %%ASAR.Status%% | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
-| %%R.V1.Batt%% | Number | Battery Voltage. VID is vehicle ID aka robot name. | 22.9 |
+| %%R.V1.Batt%% | Number | Battery Voltage. | 22.9 |
 | %%R.V1.Tag%% | Text | Outputs the Tag that the vehicle is at. | A55 |
 | %%R.V1.Route%% | Text | Outputs the route that the vehicle is on. | B1 |
 | %%R.V1.Speed%% | Number | Outputs vehicle speed in meters per second or percentage of maximum speed.| 2 |
