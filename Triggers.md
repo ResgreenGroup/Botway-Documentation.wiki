@@ -43,7 +43,7 @@ When writing the conditions for the logic of a trigger, placeholders, called tok
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
-| %%TIME%% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : second.  | 18:15:22 |
+| %%TIME%% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : seconds  | 18:15:22 |
 | %%BotWay.Version%% | VX.X.X | Outputs BotWay Version. | V2.4.34 |
 | %%JobQueue.Paused%% | True, False | Outputs true if the job queue is paused and false otherwise | true |
 | %%JobQueue.Count%% | Number | Outputs the number of queued jobs. | 21 |
