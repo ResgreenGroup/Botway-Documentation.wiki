@@ -2,17 +2,19 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 ## Triggers
 
-Triggers are a powerful tool in BotWay that allows for interaction with the world. They are conditional statements that can be used t cause an action to be taken; for instance, a Stacklight can be turned on when a vehicle arrives at a specified location. Data from devices, tags, time information, location information, and many more data elements can act as a condition to set off the trigger.
+Triggers are a powerful tool in BotWay that allows for interaction with the world. They are conditional statements that can be used to cause an action to be taken; for instance, a Stacklight can be turned on when a vehicle arrives at a specified location. Data from devices, tags, time information, location information, and many more data elements can act as a condition to set off the trigger.
 
 ### <a name= "How-to-Initialize-a-Trigger" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers">How to Initialize a Trigger</a>
 
 1. In the Toolbar of the Map Display, there is an "Edit Triggers" button. Clicking this will open a window called "Edit Triggers" that will display all created triggers and allow the user to create new triggers and delete or edit existing ones. In order to create a new trigger, click the "add" button in the top-left of the window. 
 
-2. First, the condition needs to be established; after clicking "add" the cursor will move to the input line next to the test button. In this line, the user will need to script conditions for the new trigger to activate using standard JAVA logic. Triggers always evaluate the condition to "True" or "False." When the condition evaluates to "True" the trigger is set off and the actions associated with it are performed. Usable Conditional operators are shown in the table below.
+![BotWayEditTriggerScreen](https://user-images.githubusercontent.com/90463213/209227314-707fa12f-013f-4b04-81d5-388b588320df.png)
+
+2. First, the condition needs to be established; after clicking "add" the cursor will move to the input line next to the test button. In this line, the user will need to script conditions for the new trigger to activate using standard JAVA logic. Triggers always evaluate the condition to "True" or "False." When the condition evaluates to "True" the trigger is set off and the actions associated with it are performed. Usable Conditional operators are shown in the tables below.
 
 3. The test button can be used before finalizing the conditions in order to see their output. Real-time changes to the physical environment may change the evaluation of the condition, so testing multiple times may be necessary. Once the evaluation behaves as desired, the trigger can be saved by selecting the "save" button on the top of the window.
 
-4. Now that the trigger is saved its condition and ID number should appear in the top half of the page in the first table. The next step is to select this trigger and press the "add" button on the lower half of the page. Each trigger can have one or more output actions associated with it. Once the "add" button is clicked the bottom-right table becomes editable. 
+4. Now that the trigger is saved, its condition and ID number should appear in the top half of the page in the first table. The next step is to select this trigger and press the "add" button on the lower half of the page to add an Action. Each trigger can have one or more output actions associated with it. Once the "add" button is clicked the bottom-right table becomes editable. 
 
 5. In the bottom-right table there are six fields that require user input and they may be different for each device type. The first field is a dropdown menu for the device ID that the trigger acts upon. The second field is the type of action that the trigger tells the device to perform. The next four fields are called Data 1-4 and this is where the actual changes in output are encoded. These fields do different things for different devices: for example, for the wireless Stacklight the first three Data fields are for RGB values between 0 and 255 and the fourth field is for blinking status, while for the Scissorlift cart, Data 1 requires a value between 0 and 100 that indicates what percent of its maximum height to raise its platform to while the fields Data 2-4 do nothing. For RGGI devices, a full description of usable values for these fields can be found on their accessories wiki page.
 
@@ -38,7 +40,7 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 | + | Addition | 1 + 2 | 3|
 | - | Subtraction | 10 - 4 | 7|
 | / | Division | 6 / 5 | 1.2 |
-| % | Modulo -- remainder| 5 % 2 | 1|
+| % | Modulo -- remainder| 15 % 6 | 3 |
 
 ### Trigger Tokens
 
@@ -84,8 +86,59 @@ To distinguish similar tokens, such as a robot with name "120" from a tag with n
 | %%JobQueue.Count%% | Number | Outputs the number of queued jobs. | 21 |
 | %%ASAR.Status%% | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
 
+
+### Trigger Regular Expressions (Regex) Expressions
+
+| Operator | Description | Example | Evaluation |
+| ------ | ------ | ------ | ------ |
+| . | one character wildcard  | "B150".matches("B.50") | true  |
+|   |                         | "BQ50".matches("B.50") | true  |
+|   |                         | "BQ150".matches("B.50") | false |
+| .*| many character wildcard | "B150".matches("B.*50") | true  |
+|   |                         | "BQ50".matches("B.*50") | true  |
+|   |                         | "BQ150".matches("B.*50") | true |
+|   |                         | "BQ151".matches("B.*50") | false |
+|{n}| require n repeats       | "A2_10".matches("A{2}_10") | false |
+|   |                         | "AA_10".matches("A{2}_10") | true |
+|   |                         | "AAA_10".matches("A{2}_10") | false |
+|   |                         | "AA_20".matches("A{2}_10") | false |
+|[a]| require included character | "A100".matches("[A]100") | true |
+|   |                            | "a100".matches("[A]100") | false |
+|   |                            | "B100".matches("[A]100") | false |
+|[a,b]| require either character | "A100".matches("[A,B]100") | true |
+|   |                            | "B100".matches("[A,B]100") | true |
+|   |                            | "b100".matches("[A,B]100") | false|
+|[n-m]| require number in range  | "A100".matches("A[2-3]00") | false|
+|   |                            | "A200".matches("A[2-3]00") | true |
+|   |                            | "A300".matches("A[2-3]00") | true |
+|   |                            | "A400".matches("A[2-3]00") | false|
+|[a-b]| require character in range| "A100".matches("[B-C]100") | false|
+|   |                             | "B100".matches("[B-C]100") | true |
+|   |                             | "C100".matches("[B-C]100") | true |
+|   |                             | "D100".matches("[B-C]100") | false|
+|   |                             | "b100".matches("[B-C]100") | false|
+|[a-b, x-z]| require character in either range| "A100".matches("[B-C, J-L]100")) | false|
+|   |                                         | "B100".matches("[B-C, J-L]100") | true |
+|   |                                         | "K100".matches("[B-C, J-L]100") | true |
+|   |                                         | "F100".matches("[B-C, J-L]100")) | false|
+
+
+For more information on Regular Expressions see: https://en.wikipedia.org/wiki/Regular_expression
+
 ***
 
 ### Trigger Examples and Use
+Note: for these examples: 
+Robot V01 is at Tag St128 on Route A200. 
+Robot V10 is at Tag H17 on Route A201. 
+Robot V11 is at Tag H22 on Route B100. 
 
+| Trigger |  After Token Replacement | Evaluation | Notes |
+| ----------- | ------------ | ------------ | ------------ |
+| %%TIME%%.charAt(7) > '5' | '15:29:38'.charAt(7) > '5' | true | Evaluates to true whenever the last digit of the time is greater than 5 |
+| %%T.H17.Vehicle%%  == 'V11' | 'V10' == 'V11' | false | Evaluates to true whenever tag H17 has robot V11|
+| %%T.H17.isOccupied%%  | true | true |Evaluates to true whenever tag H17 has any robot |
+| %%R.V01.Route%% == 'A201' | 'A200' == 'A201' | false | Evaluates to whether or not robot V01 is on route A201 |
+| %%T.St128.Route%%.matches([A,B].00) | 'A200'.matches([A,B].00) | true | Evaluates to true if tag St128 has a robot that is on any route that begins with A or B, followed by a single character, and ends with 00 |
+| %%JobQueue.Count%% > 5 | 8 > 5 | true | Evaluates to true whenever the number or queued jobs is greater than 5 |
 ***
