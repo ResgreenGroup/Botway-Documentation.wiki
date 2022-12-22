@@ -18,6 +18,8 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 6. Once the action table is filled, click the "save" button on the toolbar in the middle of the page. Steps 4-6 can be repeated many times for each created trigger to instruct changes in multiple devices when the trigger is activated. When the trigger is triggered, the associated actions are carried out sequentially in the order of their creation.
 
+## Trigger Logic Operators
+
 | Operator | Description | Example |
 | ------ | ------ | ------ |
 | == | Is Equal to | 1 == 2 returns false |
