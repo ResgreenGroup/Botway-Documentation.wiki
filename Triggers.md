@@ -43,15 +43,10 @@ When writing the conditions for the logic of a trigger, placeholders, called tok
 
 To distinguish similar tokens, such as a robot with name "120" from a tag with name "120", a collection identifier can be used. These ids precede the name and are, currently, limited to: R for robot, T for tag.  If no collection id is used, BotWay will assume the name refers to a robot. If no robot with that name is found, BotWay will check for a tag of the same name.  Therefore, if any robots and tags have the same name, it is recommended to use collection ids to prevent trigger confusion.
 
-Below is a table detailing the various tokens in BotWay, their outputs and some examples of their use.
+Sample Robot Tokens
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
-| %%TIME%% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : seconds  | 18:15:22 |
-| %%BotWay.Version%% | VX.X.X | Outputs BotWay Version. | V2.4.34 |
-| %%JobQueue.Paused%% | True, False | Outputs true if the job queue is paused and false otherwise | true |
-| %%JobQueue.Count%% | Number | Outputs the number of queued jobs. | 21 |
-| %%ASAR.Status%% | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
 | %%R.V1.Batt%% | Number | Battery Voltage. | 22.9 |
 | %%R.V1.Tag%% | Text | Outputs the Tag that the vehicle is at. | A55 |
 | %%R.V1.Route%% | Text | Outputs the route that the vehicle is on. | B1 |
@@ -65,4 +60,15 @@ Below is a table detailing the various tokens in BotWay, their outputs and some 
 | %%R.V1.LastCycleTime%% | Number | Outputs time taken to complete most recent cycle in HH:MM:SS | 00:15:51 |
 | %%R.V1.TotalCycleTime%% | Number | Outputs total amount of time spent running cycles in HH:MM:SS | 02:09:11 |
 | %%R.V1.ArrivalStatus%% | UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED | Outputs arrival/departure status of vehicle. | AT_TAG |
+
+
+Miscellaneous Trigger Tokens:
+
+| Tokens | Output Type | Notes | Example Output |
+| ----------- | ------------ | ------------ | ------------ |
+| %%TIME%% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : seconds  | 18:15:22 |
+| %%BotWay.Version%% | VX.X.X | Outputs BotWay Version. | V2.4.34 |
+| %%JobQueue.Paused%% | True, False | Outputs true if the job queue is paused and false otherwise | true |
+| %%JobQueue.Count%% | Number | Outputs the number of queued jobs. | 21 |
+| %%ASAR.Status%% | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
 
