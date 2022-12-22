@@ -61,6 +61,15 @@ To distinguish similar tokens, such as a robot with name "120" from a tag with n
 | %%R.V1.TotalCycleTime%% | Number | Outputs total amount of time spent running cycles in HH:MM:SS | 02:09:11 |
 | %%R.V1.ArrivalStatus%% | UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED | Outputs arrival/departure status of vehicle. | AT_TAG |
 
+### Tag Tokens
+
+| Tokens | Output Type | Notes | Example Output |
+| ----------- | ------------ | ------------ | ------------ |
+| %%T.145.IsOccupied%% | True, False | Indicates whether or not a robot is at the tag | true |
+| %%T.145.Vehicle%% | Text | Outputs the name of the robot that this tag. | V12 |
+| %%T.145.Route%% | Text | Outputs the route of the robot that is at this tag. | B1 |
+| %%T.145.TrafficStatus%% | UNOCCUPIED, OCCUPIED, LOCKED, WAITING | Outputs traffic status the tag. | WAITING |
+
 
 ### Miscellaneous Tokens:
 
