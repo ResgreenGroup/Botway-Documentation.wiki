@@ -43,7 +43,7 @@ When writing the conditions for the logic of a trigger, placeholders, called tok
 
 To distinguish similar tokens, such as a robot with name "120" from a tag with name "120", a collection identifier can be used. These ids precede the name and are, currently, limited to: R for robot, T for tag.  If no collection id is used, BotWay will assume the name refers to a robot. If no robot with that name is found, BotWay will check for a tag of the same name.  Therefore, if any robots and tags have the same name, it is recommended to use collection ids to prevent trigger confusion.
 
-Sample Robot Tokens
+### Robot Tokens
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
@@ -62,7 +62,7 @@ Sample Robot Tokens
 | %%R.V1.ArrivalStatus%% | UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED | Outputs arrival/departure status of vehicle. | AT_TAG |
 
 
-Miscellaneous Trigger Tokens:
+### Miscellaneous Tokens:
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
