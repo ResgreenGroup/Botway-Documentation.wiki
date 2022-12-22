@@ -39,7 +39,11 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 ### Trigger Tokens
 
-When writing the conditions for the logic of a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if the time is needed for evaluating a condition, the token %%Time%% can be used. When the condition is evaluated, the token, %%time%%, will be replaced with the actual time in a HH:MM:SS format. The expression is then evaluated according to the logic of the condition. Below is a table detailing the various tokens in BotWay, their outputs and some examples of their use.
+When writing the conditions for the logic of a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if a robot's route is needed for evaluating a condition, the token %%R.V1.Route%% can be used. When the condition is evaluated, the token, %%R.V1.Route%%, will be replaced with the actual route robot V1 is on at that time. The expression is then evaluated according to the logic of the condition. 
+
+Tokens 
+
+Below is a table detailing the various tokens in BotWay, their outputs and some examples of their use.
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
