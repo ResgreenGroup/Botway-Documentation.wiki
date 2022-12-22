@@ -37,28 +37,28 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 ***
 
-### Trigger Limitations
+### Trigger Tokens
 
-When writing the conditions for the enactment of a trigger, placeholders called tokens are used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition: for example, if the time is needed for evaluating a condition then the token [Time] can be used. When the condition is evaluated, then "[time]" will be replaced with its actual timestamp in HH:MM:SS before it is evaluated according to the logic of the condition. Below is a table detailing the various tokens in BotWay, their outputs and some examples of their use.
+When writing the conditions for the logic of a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if the time is needed for evaluating a condition then the token %%Time%% can be used. When the condition is evaluated, then %%time%% will be replaced with the actual time in a HH:MM:SS format. The expression is then evaluated according to the logic of the condition. Below is a table detailing the various tokens in BotWay, their outputs and some examples of their use.
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
-| [TIME] | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : second.  | 18:15:22 |
-| [BotWay.Version] | VX.X.X | Outputs BotWay Version. | V2.4.34 |
-| [JobQueue.Paused] | True, False | Outputs true if the job queue is paused and false otherwise | true |
-| [JobQueue.Count] | Number | Outputs the number of queued jobs. | 21 |
-| [ASAR.Status] | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
-| [VID.Batt] | Number | Battery Voltage. VID is vehicle ID aka robot name. | 22.9 |
-| [VID.Tag] | Text | Outputs the Tag that the vehicle is at. | A55 |
-| [VID.Route] | Text | Outputs the route that the vehicle is on. | B1 |
-| [VID.Speed] | Number | Outputs vehicle speed in meters per second or percentage of maximum speed.| 2 |
-| [VID.CommLoss] | True, False | Outputs "true" if the vehicle is not communicating with BotWay and "false" otherwise | false |
-| [VID.Error] | NONE / UNKNOWN / E_STOP / BUMPER_STOP / TRACK_LOSS / PAYLOAD_ERROR / LOW_VOLTAGE / NO_CHARGE / NETWORK_LOSS / BOTWAY_LOSS / TAG_NOT_FOUND | Outputs the type of error when inquired. The abbreviations for all listed errors are enumerated in this table. | E_STOP |
-| [VID.Status] | IDLE / NAVIGATING / DISABLED / OFFLINE / CHARGING / WAITING_HUMAN_EVENT / WAITING_EXTERNAL_EVENT / WAITING_INTERNAL_EVENT / MANUAL_MODE | Outputs vehicle condition. Abbreviations for all available statuses are enumerated in this table. | WAITING |
-| [VID.CycleStatus] | 0, 1 | Outputs "1" if a [cycle](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles) is in process and outputs "0" otherwise. | 1 |
-| [VID.MinCycleTime] | Number | Outputs smallest time to complete a cycle in HH:MM:SS | 00:02:13 |
-| [VID.MaxCycleTime] | Number | Outputs longest time to complete a cycle in HH:MM:SS | 00:27:08 |
-| [VID.LastCycleTime] | Number | Outputs time taken to complete most recent cycle in HH:MM:SS | 00:15:51 |
-| [VID.TotalCycleTime] | Number | Outputs total amount of time spent running cycles in HH:MM:SS | 02:09:11 |
-| [VID.ArrivalStatus] | UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED | Outputs arrival/departure status of vehicle. | AT_TAG |
+| %%TIME%% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : second.  | 18:15:22 |
+| %%BotWay.Version%% | VX.X.X | Outputs BotWay Version. | V2.4.34 |
+| %%JobQueue.Paused%% | True, False | Outputs true if the job queue is paused and false otherwise | true |
+| %%JobQueue.Count%% | Number | Outputs the number of queued jobs. | 21 |
+| %%ASAR.Status%% | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
+| %%VID.Batt%% | Number | Battery Voltage. VID is vehicle ID aka robot name. | 22.9 |
+| %%VID.Tag%% | Text | Outputs the Tag that the vehicle is at. | A55 |
+| %%VID.Route%% | Text | Outputs the route that the vehicle is on. | B1 |
+| %%VID.Speed%% | Number | Outputs vehicle speed in meters per second or percentage of maximum speed.| 2 |
+| %%VID.CommLoss%% | True, False | Outputs "true" if the vehicle is not communicating with BotWay and "false" otherwise | false |
+| %%VID.Error%% | NONE / UNKNOWN / E_STOP / BUMPER_STOP / TRACK_LOSS / PAYLOAD_ERROR / LOW_VOLTAGE / NO_CHARGE / NETWORK_LOSS / BOTWAY_LOSS / TAG_NOT_FOUND | Outputs the type of error when inquired. The abbreviations for all listed errors are enumerated in this table. | E_STOP |
+| %%VID.Status%% | IDLE / NAVIGATING / DISABLED / OFFLINE / CHARGING / WAITING_HUMAN_EVENT / WAITING_EXTERNAL_EVENT / WAITING_INTERNAL_EVENT / MANUAL_MODE | Outputs vehicle condition. Abbreviations for all available statuses are enumerated in this table. | WAITING |
+| %%VID.CycleStatus%% | 0, 1 | Outputs "1" if a [cycle](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles) is in process and outputs "0" otherwise. | 1 |
+| %%VID.MinCycleTime%% | Number | Outputs smallest time to complete a cycle in HH:MM:SS | 00:02:13 |
+| %%VID.MaxCycleTime%% | Number | Outputs longest time to complete a cycle in HH:MM:SS | 00:27:08 |
+| %%VID.LastCycleTime%% | Number | Outputs time taken to complete most recent cycle in HH:MM:SS | 00:15:51 |
+| %%VID.TotalCycleTime%% | Number | Outputs total amount of time spent running cycles in HH:MM:SS | 02:09:11 |
+| %%VID.ArrivalStatus%% | UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED | Outputs arrival/departure status of vehicle. | AT_TAG |
 
