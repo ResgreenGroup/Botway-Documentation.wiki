@@ -18,30 +18,31 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 6. Once the action table is filled, click the "save" button on the toolbar in the middle of the page. Steps 4-6 can be repeated many times for each created trigger to instruct changes in multiple devices when the trigger is activated. When the trigger is triggered, the associated actions are carried out sequentially in the order of their creation.
 
-## Trigger Logic Operators
+### Trigger Logic Operators
 
-| Operator | Description | Example |
-| ------ | ------ | ------ |
-| == | Is Equal to | 1 == 2 returns false |
-| > | Is Greater Than | 1 > 2 Returns false |
-| < | Is Less Than | 1 < 2 returns true |
-| >= | Is Greater Than or Equal To | 1 >= 2 returns false |
-| <= | Is Less Than or Equal To | 1 <= 2 returns true |
-| && | Logical AND |  (4 > 3) && (-1 <= -1) returns true |
-| \|\| | Logical OR |  |
-| ! | Logical NOT |  |
+| Operator | Description | Example | Evaluation |
+| ------ | ------ | ------ | ------ |
+| == | Is Equal to | 1 == 2 | false |
+| > | Is Greater Than | 1 > 2 | false |
+| < | Is Less Than | 1 < 2 | true |
+| >= | Is Greater Than or Equal To | 1 >= 2 | false |
+| <= | Is Less Than or Equal To | 1 <= 2 | true |
+| && | Logical AND |  (4 > 3) && (3 <= -5) | false |
+| \|\| | Logical OR | (4 > 3) \|\| (3 <= -5) | true |
+| ! | Logical NOT | !true | false |
 
+### Trigger Math Operators
 
-
-***
-
-### Trigger Examples and Use
-
-***
+| Operator | Description | Example | Evaluation |
+| ------ | ------ | ------ | ------ |
+| + | Addition | 1 + 2 | 3|
+| - | Subtraction | 10 - 4 | 7|
+| / | Division | 6 / 5 | 1.2 |
+| % | Modulo -- remainder| 5 % 2 | 1|
 
 ### Trigger Tokens
 
-When writing the conditions for the logic of a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if robot V1's route is needed for a trigger, the token %%R.V1.Route%% can be used. When the trigger is evaluated, the token, %%R.V1.Route%%, will be replaced with the actual route robot V1 is on at that time. The expression is then evaluated according to the logic of the trigger. 
+When writing the conditions for a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if robot V1's route is needed for a trigger, the token %%R.V1.Route%% can be used. When the trigger is evaluated, the token, %%R.V1.Route%%, will be replaced with the actual route robot V1 is on at that time. The expression is then evaluated according to the logic of the trigger. 
 
 To distinguish similar tokens, such as a robot with name "120" from a tag with name "120", a collection identifier can be used. These ids precede the name and are, currently, limited to: R for robot, T for tag.  If no collection id is used, BotWay will assume the name refers to a robot. If no robot with that name is found, BotWay will check for a tag of the same name.  Therefore, if any robots and tags have the same name, it is recommended to use collection ids to prevent trigger confusion.
 
@@ -83,3 +84,8 @@ To distinguish similar tokens, such as a robot with name "120" from a tag with n
 | %%JobQueue.Count%% | Number | Outputs the number of queued jobs. | 21 |
 | %%ASAR.Status%% | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
 
+***
+
+### Trigger Examples and Use
+
+***
