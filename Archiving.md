@@ -101,7 +101,7 @@ Below is a sample of a typical archive setup:
 ```
 The above example has 3 distinct archives: "settings", "reports", "logs". Each archive is described below:
 
-**settings:** set to archive all files in the "data" folder that have an .xml extension & all files in the BotWay folder that have a .properties extension to be archived each time BotWay runs.  BotWay will maintain the most recent 10 copies of these files.
+**settings:** This archive has two different sources.  One is set to archive all files in the "data" folder that have an .xml extension. The other is set to archive all files in the BotWay folder that have a .properties extension.  Each source will be archived each time BotWay runs.  BotWay will maintain the most recent 10 copies of these files.
 
 **reports:** set to archive all files in the "data" folder that have an .csv extension every 10 days. BotWay will maintain the most recent 3 copies of these files.
 
