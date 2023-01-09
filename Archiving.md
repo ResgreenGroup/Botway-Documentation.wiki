@@ -48,7 +48,7 @@ The date of the next archive run. This will be in the form(YYYYMMDD-HHMMSS).  Th
 Src will hold the path and pattern. These will point to and specify which files you would like to archive.
 
 ```<path\>```
-Specifies the folder location of the files to be archived. _Note: using %dataPath% will set the path to the same as the "dataPath" entry set at the top of this properties file._ 
+Specifies the folder location of the files to be archived. _Note: using %dataPath% will set the path to the same as the "dataPath" entry set at the top of this properties file. Additionally using . or .. refers to the BotWay working folder or the parent of the BotWay working folder, respectively._ 
 
 ```<pattern\>```
 Specifies the type of files to be archived by name and wildcards. The asterisk (*) and question mark (?) are used as wildcard characters, as they are in Windows and Linux. The asterisk matches any sequence of characters, whereas the question mark matches any single character. For example, a pattern of *.xml would archive all files having an xml extension.
