@@ -46,7 +46,7 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 ***
 ### Trigger Tokens
 
-When writing the conditions for a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if robot V1's route is needed for a trigger, the token %%R.V1.Route%% can be used. When the trigger is evaluated, the token, %%R.V1.Route%%, will be replaced with the actual route robot V1 is on at that time. The expression is then evaluated according to the logic of the trigger. 
+When writing the conditions for a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if robot V1's route is needed for a trigger, the token %R.V1.Route% can be used. When the trigger is evaluated, the token, %R.V1.Route%, will be replaced with the actual route robot V1 is on at that time. The expression is then evaluated according to the logic of the trigger. 
 
 To distinguish similar tokens, such as a robot with name "120" from a tag with name "120", a collection identifier can be used. These ids precede the name and are, currently, limited to: R for robot, T for tag.  If no collection id is used, BotWay will assume the name refers to a robot. If no robot with that name is found, BotWay will check for a tag of the same name.  Therefore, if any robots and tags have the same name, it is recommended to use collection ids to prevent trigger confusion.
 
@@ -54,39 +54,40 @@ To distinguish similar tokens, such as a robot with name "120" from a tag with n
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
-| %%R.V1.Batt%% | Number | Battery Voltage. | 22.9 |
-| %%R.V1.Tag%% | Text | Outputs the Tag that the vehicle is at. | A55 |
-| %%R.V1.Route%% | Text | Outputs the route that the vehicle is on. | B1 |
-| %%R.V1.Speed%% | Number | Outputs vehicle speed in meters per second or percentage of maximum speed.| 2 |
-| %%R.V1.CommLoss%% | True, False | Outputs "true" if the vehicle is not communicating with BotWay and "false" otherwise | false |
-| %%R.V1.Error%% | NONE / UNKNOWN / E_STOP / BUMPER_STOP / TRACK_LOSS / PAYLOAD_ERROR / LOW_VOLTAGE / NO_CHARGE / NETWORK_LOSS / BOTWAY_LOSS / TAG_NOT_FOUND | Outputs the type of error when inquired. The abbreviations for all listed errors are enumerated in this table. | E_STOP |
-| %%R.V1.Status%% | IDLE / NAVIGATING / DISABLED / OFFLINE / CHARGING / WAITING_HUMAN_EVENT / WAITING_EXTERNAL_EVENT / WAITING_INTERNAL_EVENT / MANUAL_MODE | Outputs vehicle condition. Abbreviations for all available statuses are enumerated in this table. | WAITING |
-| %%R.V1.CycleStatus%% | 0, 1 | Outputs "1" if a [cycle](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles) is in process and outputs "0" otherwise. | 1 |
-| %%R.V1.MinCycleTime%% | Number | Outputs smallest time to complete a cycle in HH:MM:SS | 00:02:13 |
-| %%R.V1.MaxCycleTime%% | Number | Outputs longest time to complete a cycle in HH:MM:SS | 00:27:08 |
-| %%R.V1.LastCycleTime%% | Number | Outputs time taken to complete most recent cycle in HH:MM:SS | 00:15:51 |
-| %%R.V1.TotalCycleTime%% | Number | Outputs total amount of time spent running cycles in HH:MM:SS | 02:09:11 |
-| %%R.V1.ArrivalStatus%% | UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED | Outputs arrival/departure status of vehicle. | AT_TAG |
+| %R.V1.Batt% | Number | Battery Voltage. | 22.9 |
+| %R.V1.Tag% | Text | Outputs the Tag that the vehicle is at. | A55 |
+| %R.V1.Route% | Text | Outputs the route that the vehicle is on. | B1 |
+| %R.V1.Speed% | Number | Outputs vehicle speed in meters per second or percentage of maximum speed.| 2 |
+| %R.V1.CommLoss% | True, False | Outputs "true" if the vehicle is not communicating with BotWay and "false" otherwise | false |
+| %R.V1.Error% | NONE / UNKNOWN / E_STOP / BUMPER_STOP / TRACK_LOSS / PAYLOAD_ERROR / LOW_VOLTAGE / NO_CHARGE / NETWORK_LOSS / BOTWAY_LOSS / TAG_NOT_FOUND | Outputs the type of error when inquired. The abbreviations for all listed errors are enumerated in this table. | E_STOP |
+| %R.V1.Status% | IDLE / NAVIGATING / DISABLED / OFFLINE / CHARGING / WAITING_HUMAN_EVENT / WAITING_EXTERNAL_EVENT / WAITING_INTERNAL_EVENT / MANUAL_MODE | Outputs vehicle condition. Abbreviations for all available statuses are enumerated in this table. | WAITING |
+| %R.V1.JOBSTATUS% | Text | Outputs the current status of the job | UNKNOWN / NONE / ASSIGNED / EXECUTING |
+| %R.V1.CycleStatus% | 0, 1 | Outputs "1" if a [cycle](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles) is in process and outputs "0" otherwise. | 1 |
+| %R.V1.MinCycleTime% | Number | Outputs smallest time to complete a cycle in HH:MM:SS | 00:02:13 |
+| %R.V1.MaxCycleTime% | Number | Outputs longest time to complete a cycle in HH:MM:SS | 00:27:08 |
+| %R.V1.LastCycleTime% | Number | Outputs time taken to complete most recent cycle in HH:MM:SS | 00:15:51 |
+| %R.V1.TotalCycleTime% | Number | Outputs total amount of time spent running cycles in HH:MM:SS | 02:09:11 |
+| %R.V1.ArrivalStatus% | UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED | Outputs arrival/departure status of vehicle. | AT_TAG |
 
 ### Tag Tokens
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
-| %%T.145.IsOccupied%% | True, False | Indicates whether or not a robot is at the tag | true |
-| %%T.145.Vehicle%% | Text | Outputs the name of the robot that this tag. | V12 |
-| %%T.145.Route%% | Text | Outputs the route of the robot that is at this tag. | B1 |
-| %%T.145.TrafficStatus%% | UNOCCUPIED, OCCUPIED, LOCKED, WAITING | Outputs traffic status the tag. | WAITING |
+| %T.145.IsOccupied% | True, False | Indicates whether or not a robot is at the tag | true |
+| %T.145.Vehicle% | Text | Outputs the name of the robot that this tag. | V12 |
+| %T.145.Route% | Text | Outputs the route of the robot that is at this tag. | B1 |
+| %T.145.TrafficStatus% | UNOCCUPIED, OCCUPIED, LOCKED, WAITING | Outputs traffic status the tag. | WAITING |
 
 
 ### Miscellaneous Tokens
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
-| %%TIME%% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : seconds  | 18:15:22 |
-| %%BotWay.Version%% | VX.X.X | Outputs BotWay Version. | V2.4.34 |
-| %%JobQueue.Paused%% | True, False | Outputs true if the job queue is paused and false otherwise | true |
-| %%JobQueue.Count%% | Number | Outputs the number of queued jobs. | 21 |
-| %%ASAR.Status%% | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
+| %TIME% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : seconds  | 18:15:22 |
+| %BotWay.Version% | VX.X.X | Outputs BotWay Version. | V2.4.34 |
+| %JobQueue.Paused% | True, False | Outputs true if the job queue is paused and false otherwise | true |
+| %JobQueue.Count% | Number | Outputs the number of queued jobs. | 21 |
+| %ASAR.Status% | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
 
 
 ### Trigger Regular Expressions (Regex) Expressions
@@ -137,10 +138,10 @@ Robot V11 is at Tag H22 on Route B100.
 
 | Trigger |  After Token Replacement | Evaluation | Notes |
 | ----------- | ------------ | ------------ | ------------ |
-| %%TIME%%.charAt(7) > '5' | '15:29:38'.charAt(7) > '5' | true | Evaluates to true whenever the last digit of the time is greater than 5 |
-| %%T.H17.Vehicle%%  == 'V11' | 'V10' == 'V11' | false | Evaluates to true whenever tag H17 has robot V11|
-| %%T.H17.isOccupied%%  | true | true |Evaluates to true whenever tag H17 has any robot |
-| %%R.V01.Route%% == 'A201' | 'A200' == 'A201' | false | Evaluates to whether or not robot V01 is on route A201 |
-| %%T.St128.Route%%.matches([A,B].00) | 'A200'.matches([A,B].00) | true | Evaluates to true if tag St128 has a robot that is on any route that begins with A or B, followed by a single character, and ends with 00 |
-| %%JobQueue.Count%% > 5 | 8 > 5 | true | Evaluates to true whenever the number or queued jobs is greater than 5 |
+| %TIME%.charAt(7) > '5' | '15:29:38'.charAt(7) > '5' | true | Evaluates to true whenever the last digit of the time is greater than 5 |
+| %T.H17.Vehicle%  == 'V11' | 'V10' == 'V11' | false | Evaluates to true whenever tag H17 has robot V11|
+| %T.H17.isOccupied%  | true | true |Evaluates to true whenever tag H17 has any robot |
+| %R.V01.Route% == 'A201' | 'A200' == 'A201' | false | Evaluates to whether or not robot V01 is on route A201 |
+| %T.St128.Route%.matches([A,B].00) | 'A200'.matches([A,B].00) | true | Evaluates to true if tag St128 has a robot that is on any route that begins with A or B, followed by a single character, and ends with 00 |
+| %JobQueue.Count% > 5 | 8 > 5 | true | Evaluates to true whenever the number or queued jobs is greater than 5 |
 ***
