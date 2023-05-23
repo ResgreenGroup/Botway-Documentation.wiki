@@ -27,6 +27,7 @@ This file defines operational parameters for the LoRa Gateway app.
       <pass/>
    </mqtt>
    <gateway>
+      <id>0001</id>
       <port>COM3</port>
       <baud>19200</baud>
    </gateway>
@@ -58,6 +59,9 @@ Delineates a list of properties.  The rev is used to track changes.
 
 ```<gateway>```
    Delineates the Gateway Device properties
+
+```<id>0001</id>```
+   Specifies the Gateway's unique identifier. All LoRa devices are matched to a specific Gateway id.
 
 ```<port>COM3</port>```
    Specifies the serial communications port that the Gateway Device is plugged into. _See Device Manager section for more information._
