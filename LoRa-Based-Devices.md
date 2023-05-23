@@ -29,7 +29,7 @@ This file defines operational parameters for the LoRa Gateway app.
    <gateway>
       <id>0001</id>
       <port>COM3</port>
-      <baud>19200</baud>
+      <baud>500000</baud>
    </gateway>
 </properties>
 ```
@@ -66,7 +66,7 @@ Delineates a list of properties.  The rev is used to track changes.
 ```<port>COM3</port>```
    Specifies the serial communications port that the Gateway Device is plugged into. _See Device Manager section for more information._
 
-```<baud>19200</baud>```
+```<baud>500000</baud>```
    Specifies the "speed" of the serial port. _See Device Manager section for more information._
 
 # Connecting the Gateway Device
