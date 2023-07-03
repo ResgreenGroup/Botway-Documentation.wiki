@@ -18,35 +18,38 @@ After logging in, click the "Edit" Button and then hit the Buttons button to dis
 
 A list of Buttons you can currently make is as follows:
 
-* Job Add
+## Job Add
+
+*The First combo box called "Queue" Holds a list of all the job queues in the jobdata.xml file. Type signifies which job type you would like it to run.
+Start Route, Start Tag, End Route and End Tag all tell the robot which job they would like the job to pick up from and where to end the job at. Start Status is the what status gets assigned to the robot when it is tied to the job. Status at end sets the jobs status when the robot who has this job gets to the selected End Route and End Tag. Completor Id and Completor number ties the job to a button that completes the job. Stage time limit is used for Jobmonitor.
 
 ![JobAdd](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a5e19ee-cf8c-444c-95ec-39cfc1c7dcd8)
 
-* Job Complete
+## Job Complete
 
 ![JobComplete](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/9dd81122-ee49-401d-ba1c-f53cac8a984e)
 
-* Job Pause
+## Job Pause
 
 ![JobPause](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/889c3ebe-73be-4f1c-a163-35ed92466a8a)
 
-* Job Release
+## Job Release
 
 ![JobRelease](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/28c1c892-0755-4ce7-b212-caa6025b1310)
 
-* Job Resume
+## Job Resume
 
 ![JobResume](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/bb4e65c7-50e8-4ded-bac4-64aba21403c1)
 
-* Job Stop All
+## Job Stop All
 
 ![JobStopAll](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/0c66cd36-c45c-4b68-afa2-ed23d720d566)
 
-* Job Trigger
+## Job Trigger
 
 ![JobTrigger](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/941f2527-227e-4661-87ad-56e359a384d5)
 
-* Job Status
+## Job Status
 
 ![JobStatus](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/22ffc2b6-e316-4de0-94a8-e43744396b13)
 
