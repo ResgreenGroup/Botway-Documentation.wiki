@@ -12,7 +12,7 @@ A list of Buttons you can currently make is as follows:
 
 * Job Add
 
-![JobAdd](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/46fa5686-24a1-4c63-bcd9-b924565edaf7)
+![JobAdd](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a5e19ee-cf8c-444c-95ec-39cfc1c7dcd8)
 
 * [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 
