@@ -52,35 +52,58 @@ A list of Buttons you can currently make is as follows:
 
 
 ## Manually Adding (XML)
-Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10.
+Bellow is a list of all the buttons types that can be located in the buttondata.xml file
 ```
-<route id="1A">
-    <tag id="A2">
-	<cmd>
-	    <PullBuddy jump="R1">{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"} 
-            </PullBuddy>
-	</cmd>
-    </tag>
-    <tag id="A4">
-	<cmd>
-	    <PullBuddy>{route:"1A",tag:"A4",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
-	</cmd>
-    </tag>
-    <tag id="A6">
-	<cmd>
-	    <PullBuddy>{route:"1A",tag:"A6",tapeSide:"L",fScan:"2",rScan:"0",speed:"300",direction:"F",pin:"U",action:"N",value:"0"}</PullBuddy>
-	</cmd>
-    </tag>
-    <tag id="A8">
-	<cmd>
-	    <PullBuddy>{route:"1A",tag:"A8",tapeSide:"L",fScan:"2",rScan:"0",speed:"275",direction:"F",pin:"U",action:"N",value:"0"}</PullBuddy>
-	</cmd>
-     </tag>
-     <tag id="A10">
-	<cmd>
-	    <PullBuddy>{route:"1A",tag:"A10",tapeSide:"R",fScan:"2",rScan:"0",speed:"275",direction:"F",pin:"U",action:"C",value:"10"}</PullBuddy>
-	</cmd>
-     </tag>
-</route>
+<buttonList rev="1">
+   <button>
+      <id>VD000001.1</id>
+      <type>JOB_ADD</type>
+      <queue>Q1-Line</queue>
+      <jobType>CONCURRENT</jobType>
+      <jobStartTag>100</jobStartTag>
+      <jobStartRoute>10</jobStartRoute>
+      <jobEndRoute>30</jobEndRoute>
+      <jobEndTag>201</jobEndTag>
+      <startJobStatus>ACTIVE</startJobStatus>
+      <jobStatusAtEndTag>COMPLETED</jobStatusAtEndTag>
+      <jobCompletorId/>
+      <stationTimeLimit>10</stationTimeLimit>
+   </button>
+   <button>
+      <id>VD000001.2</id>
+      <type>JOB_COMPLETE</type>
+   </button>
+   <button>
+      <id>VD000001.3</id>
+      <type>RELEASE</type>
+      <tagId>A10</tagId>
+      <releaseRoute>20</releaseRoute>
+   </button>
+   <button>
+      <id>VD000001.4</id>
+      <type>PAUSE_JOBS</type>
+      <queue>Q1-Line</queue>
+   </button>
+   <button>
+      <id>VD000001.5</id>
+      <type>RESUME_JOBS</type>
+      <queue>Q1-Line</queue>
+   </button>
+   <button>
+      <id>VD000001.6</id>
+      <type>TRIGGER</type>
+   </button>
+   <button>
+      <id>VD000001.7</id>
+      <type>STOP_ALL</type>
+   </button>
+   <button>
+      <id>VD000001.8</id>
+      <type>JOB_STATUS</type>
+      <newJobStatus>STAGED</newJobStatus>
+      <goAfterJobStatus>true</goAfterJobStatus>
+   </button>
+</buttonList>
+
 
 ```
