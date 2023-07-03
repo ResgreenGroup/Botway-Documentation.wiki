@@ -10,7 +10,9 @@ The "Edit Buttons" button on the toolbar allows for accessories to become associ
 After logging in, click the "Edit" Button and then hit the Buttons button to display the edit menu for buttons.
 A list of Buttons you can currently make is as follows:
 
-* Route
+* Job Add
+
+![JobAdd](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/46fa5686-24a1-4c63-bcd9-b924565edaf7)
 
 * [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 
