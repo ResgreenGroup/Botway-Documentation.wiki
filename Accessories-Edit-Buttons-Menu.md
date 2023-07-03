@@ -5,7 +5,7 @@ The "Edit Buttons" button on the toolbar allows for accessories to become associ
 
 ## Editing Through BotWay
 
-![Routes2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/956e9388-37d3-4545-9c81-2710ee497de6)
+![Buttons](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7c89c9f4-c3f0-4c0b-a348-314c86948216)
 
 After logging in, click the "Edit" Button and then hit the Buttons button to display the edit menu for buttons.
 
