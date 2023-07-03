@@ -20,7 +20,7 @@ A list of Buttons you can currently make is as follows:
 
 ## Job Add
 
-*The First combo box called "Queue" Holds a list of all the job queues in the jobdata.xml file. Type signifies which job type you would like it to run.
+   The First combo box called "Queue" Holds a list of all the job queues in the jobdata.xml file. Type signifies which job type you would like it to run.
 Start Route, Start Tag, End Route and End Tag all tell the robot which job they would like the job to pick up from and where to end the job at. Start Status is the what status gets assigned to the robot when it is tied to the job. Status at end sets the jobs status when the robot who has this job gets to the selected End Route and End Tag. Completor Id and Completor number ties the job to a button that completes the job. Stage time limit is used for Jobmonitor.
 
 ![JobAdd](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a5e19ee-cf8c-444c-95ec-39cfc1c7dcd8)
