@@ -68,7 +68,7 @@ Using the same example Route 1A let's break it down further with 1 Tag.
 <route id="1A">
     <tag id="A2">
 	<cmd>
-	    <PullBuddy jump="TESTJUMP">{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"} 
+	    <PullBuddy jump="R1">{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"} 
             </PullBuddy>
 	</cmd>
     </tag>
