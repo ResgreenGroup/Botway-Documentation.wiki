@@ -1,7 +1,7 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)->[Edit Buttons Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu)
 
 ## Summary
-The "Edit Buttons" button on the toolbar allows for accessories to become associated with tags and actually 
+The "Edit Buttons" button on the toolbar allows for accessories to become associated with tags
 
 ## Editing Through BotWay
 
@@ -27,29 +27,43 @@ Start Route, Start Tag, End Route and End Tag all tell the robot which job they 
 
 ## Job Complete
 
+   Completes the job
+
 ![JobComplete](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/9dd81122-ee49-401d-ba1c-f53cac8a984e)
 
 ## Job Pause
 
+   Pauses the Job
+
 ![JobPause](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/889c3ebe-73be-4f1c-a163-35ed92466a8a)
 
 ## Job Release
+   
+   Releases the job. This can also change the route.
 
 ![JobRelease](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/28c1c892-0755-4ce7-b212-caa6025b1310)
 
 ## Job Resume
 
+   Resumes the Queue to allow it to hand out jobs
+
 ![JobResume](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/bb4e65c7-50e8-4ded-bac4-64aba21403c1)
 
 ## Job Stop All
+
+   Stops all Jobs from being handed out in a queue.
 
 ![JobStopAll](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/0c66cd36-c45c-4b68-afa2-ed23d720d566)
 
 ## Job Trigger
 
+   Ties a button to a Trigger. Still requires Trigger in the Edit menu to be set up.
+
 ![JobTrigger](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/941f2527-227e-4661-87ad-56e359a384d5)
 
 ## Job Status
+
+   Changes the Status of the job when the button is hit.
 
 ![JobStatus](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/22ffc2b6-e316-4de0-94a8-e43744396b13)
 
