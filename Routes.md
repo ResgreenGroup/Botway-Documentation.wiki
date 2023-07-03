@@ -20,7 +20,7 @@ After logging in, click the "Edit Routes" Button to display an editable table. E
 
 * Command
 
-![BotWayEditRouteScreen](https://user-images.githubusercontent.com/90463213/207889383-4f07981a-d4e4-4900-b4e7-c5a8082823ed.png)
+![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
 
 * Within the editor, the user may navigate to the desired cell by using standard keyboard and mouse inputs. To edit a cell, start typing in the selected cell. When editing cells, the cell will be displayed in yellow to indicated that it is being edited. 
 
