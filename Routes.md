@@ -36,7 +36,8 @@ Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 t
 <route id="1A">
     <tag id="A2">
 	<cmd>
-	    <PullBuddy>{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
+	    <PullBuddy jump="R1">{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"} 
+            </PullBuddy>
 	</cmd>
     </tag>
     <tag id="A4">
@@ -79,4 +80,6 @@ Using the same example Route 1A let's break it down further with 1 Tag.
 * Tag id represents the Tag name. Tag names match the name of the Tags scanned by an AGV or by the waypoint names for an AMR. 
 * Cmd is used to store the commands you want to send to a robot when that Route and Tag combination are sent to Botway via the robots [TagRead](#) topic.
 * The Pullbuddy tag is used to set the specific elements of the command that will be sent to any Pullbuddy that scans RFID Tag A2 while on Route 1A
-* You can have any robot's tag included in cmd. You can also stack commands to run in Sequential order with [Stacked Commands](#) and [Delayed Commands](#)
+* You can have any robot's tag included in cmd. You can also stack commands to run in Sequential order with [Stacked Commands](#) and [Delayed Commands]
+* The Pullbuddy attribute called "jump" signifies a jump in a route. This is used to tell a robot when to switch routes
+(#)
