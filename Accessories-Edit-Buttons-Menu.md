@@ -14,21 +14,33 @@ A list of Buttons you can currently make is as follows:
 
 ![JobAdd](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a5e19ee-cf8c-444c-95ec-39cfc1c7dcd8)
 
-* [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
-
 * Job Complete
+
+![JobComplete](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/9dd81122-ee49-401d-ba1c-f53cac8a984e)
 
 * Job Pause
 
+![JobPause](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/889c3ebe-73be-4f1c-a163-35ed92466a8a)
+
 * Job Release
+
+![JobRelease](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/28c1c892-0755-4ce7-b212-caa6025b1310)
 
 * Job Resume
 
+![JobResume](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/bb4e65c7-50e8-4ded-bac4-64aba21403c1)
+
 * Job Stop All
+
+![JobStopAll](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/0c66cd36-c45c-4b68-afa2-ed23d720d566)
 
 * Job Trigger
 
+![JobTrigger](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/941f2527-227e-4661-87ad-56e359a384d5)
+
 * Job Status
+
+![JobStatus](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/22ffc2b6-e316-4de0-94a8-e43744396b13)
 
 ![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
 
