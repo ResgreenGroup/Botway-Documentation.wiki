@@ -16,6 +16,8 @@ After logging in, click the "Edit Routes" Button to display an editable table. E
 
 * Delay for command
 
+* Jump Route
+
 * Command
 
 ![BotWayEditRouteScreen](https://user-images.githubusercontent.com/90463213/207889383-4f07981a-d4e4-4900-b4e7-c5a8082823ed.png)
@@ -65,7 +67,8 @@ Using the same example Route 1A let's break it down further with 1 Tag.
 <route id="1A">
     <tag id="A2">
 	<cmd>
-	    <PullBuddy>{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
+	    <PullBuddy jump="TESTJUMP">{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"} 
+            </PullBuddy>
 	</cmd>
     </tag>
 </route>
