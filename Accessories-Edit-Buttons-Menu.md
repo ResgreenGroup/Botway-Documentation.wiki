@@ -7,7 +7,8 @@ The "Edit Buttons" button on the toolbar allows for accessories to become associ
 
 ![Routes2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/956e9388-37d3-4545-9c81-2710ee497de6)
 
-After logging in, click the "Edit Routes" Button to display an editable table. Each row displays the following:
+After logging in, click the "Edit" Button and then hit the Buttons button to display the edit menu for buttons.
+A list of Buttons you can currently make is as follows:
 
 * Route
 
