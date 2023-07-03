@@ -16,13 +16,19 @@ A list of Buttons you can currently make is as follows:
 
 * [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 
-* Device name 
+* Job Complete
 
-* Delay for command
+* Job Pause
 
-* Jump Route
+* Job Release
 
-* Command
+* Job Resume
+
+* Job Stop All
+
+* Job Trigger
+
+* Job Status
 
 ![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
 
