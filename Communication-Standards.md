@@ -55,6 +55,8 @@ messaging versions in this guide.
 
 - BotWay subscribes to the **identityReport** topic.
 
+- BotWay begins publishing to the **time** topic at a rate set in the botWays.properties file (defaults to 1000ms).
+
 - Device connects to the MQTT broker.
 
 - Device publishes an **identityReport** message and subscribes to its own **action** topic
