@@ -526,7 +526,7 @@ direction – Desired direction of robot (F,R)
 
 pin – Desired position for pin (U,D)
 
-action – Desired action for robot (N=None, H=Hold, J=Jump to new route)
+action – Desired action for robot (N=None, Y=Yield, H=Hold, J=Jump to new route)
 
 value – Value related to action e.g. “5” (seconds) for Hold time, “20”
 (new Route) for Jump
