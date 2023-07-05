@@ -457,8 +457,6 @@ Topic:PullBuddy/00000001/action
    "type":"Cmd",
    "data1":
    {
-      "route":"20",
-      "tag":"100",
       "tapeSide":"L",
       "fScan":"0",
       "rScan":"0",
@@ -468,7 +466,7 @@ Topic:PullBuddy/00000001/action
       "action":"N",
       "value":"0"
    }",
-   "data2":"",
+   "data2":"20",
    "data3":"",
    "data4":""
 }
@@ -481,8 +479,6 @@ Topic:PullBuddy/00000001/action
    "type":"Cmd",
    "data1":
    {
-      "rte":"01",
-      "tag":"10",
       "tape":"L",
       "fScan":"0",
       "spd":"300",
@@ -490,7 +486,8 @@ Topic:PullBuddy/00000001/action
       "pin":"U",
       "act":"N",
       "val:"0"
-   }"
+   }",
+   "data2":"20"
 }
 ```
 
@@ -502,17 +499,13 @@ type – ”Cmd” Action type
 
 data1 – Command JSON data. See definition below
 
-data2 – n/a
+data2 – Current Route
 
 data3 – n/a
 
 data4 – n/a
 
 **Command JSON Definition**
-
-route – Desired route
-
-tag – Last tag robot reported
 
 tapeSide – Desired tape side robot shall follow (R,L)
 
@@ -526,7 +519,7 @@ direction – Desired direction of robot (F,R)
 
 pin – Desired position for pin (U,D)
 
-action – Desired action for robot (N=None, Y=Yield, H=Hold, J=Jump to new route)
+action – Desired action for robot (N=None, Y=Yield, H=Hold)
 
 value – Value related to action e.g. “5” (seconds) for Hold time, “20”
 (new Route) for Jump
