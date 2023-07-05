@@ -1,5 +1,5 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Communication Standards](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
-
+## Tony added this
 ## Summary
 All RGGI Software, [Accessories]() and [Robots]() are interconnected over a wireless network. In order for all of these different pieces to work together and integrate with Third Party Vendors, RGGI has 3 standards of communication outlined below. For more details on each communication standard visit it's specific page on the wiki. 
 1. Everything on the network communicates using MQTT (Message Queueing Telemetry Transport) which is a type of publisher/subscriber communication system that works over standard TCP/IP. 
