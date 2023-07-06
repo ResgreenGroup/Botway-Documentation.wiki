@@ -4,7 +4,7 @@ The Job Queue is an essential part of BotWay that allows [Routes](https://github
 
 Image: Job Queue
 
-![JobQueue2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/5947e967-6ee3-435f-92dd-5191992b4888)
+![JobQueue2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/5865a5db-3880-4159-b07b-26446eec1b51)
 
 ***
 
