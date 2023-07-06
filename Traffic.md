@@ -4,6 +4,7 @@ BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) c
 
 ### <a name="Creating a New Traffic Stop" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic">Creating a new Traffic Stop</a>
 * You can create Traffic Stops by double-clicking on any active [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) on the map while in Edit Mode.
+* If you want a robot to stop at a traffic stop, then the command for that tag must have a "Y" as the action. This is done in the route editor.
 * When a Tag is in Traffic Mode the Tag number is highlighted Red.
 * To exit Traffic Mode you double-click, again, on the original Tag that started Traffic Mode.
 * Below is a Step-by-Step example of creating a new Traffic Group
