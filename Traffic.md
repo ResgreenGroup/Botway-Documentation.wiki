@@ -5,7 +5,7 @@ BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) c
 1. AGV1 is at Tag 100. AGV2 is arriving at Tag 200. 
     * Tags 100 and 200 are just before a merge point of two different paths.
     * 200's Locklist only has 1 dependent Tag which is number 100.
-    * NOTE: Any Tag that is a Traffic Stop must have a Route Command of Hold (H) or Yield (Y) at that same Tag for Traffic to work properly.
+    * NOTE: Any Tag that is a Traffic Stop must have a Route Command of Yield (Y) at that same Tag for Traffic to work properly.
 2. BotWay checks if a Locklist exists for Tag 200.
 3. If a Locklist exists BotWay checks the Tag numbers in the Locklist.
 4. Tag 100 is in Tag 200's Locklist.
