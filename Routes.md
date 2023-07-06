@@ -1,7 +1,7 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
 
 ## Summary
-Routes represent a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). A Tag can be used only once per route and must have a command linked to it. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) and are set in the "routeData.xml" file in the BotWay "data" folder or from BotWay itself. Each Tag within a route must contain a robot tag that matches any robot that can run that route and tag combination.
+Routes represent a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). Each Tag physically placed in the robot's path will trigger BotWay to send that robot a command when the Tag is read. A Tag can be used only once per route, but multiple routes can use the same Tag. Each route can have one unique command for the Tag. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) and are set in the "routeData.xml" file in the BotWay "data" folder or from the route editor in BotWay itself. Each Tag within a route must contain a robot type that matches any robot that can run that route and tag combination.
 ## Editing Through BotWay
 
 ![Routes2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/956e9388-37d3-4545-9c81-2710ee497de6)
@@ -12,13 +12,13 @@ After logging in, click the "Edit Routes" Button to display an editable table. E
 
 * [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 
-* Device name 
+* Appropriate robot
 
-* Delay for command
+* Delay for command implementation in ms
 
-* Jump Route
+* Jump Route: what route the robot will change to once the tag specified on this line is read
 
-* Command
+* Command sent to the robot
 
 ![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
 
@@ -29,6 +29,8 @@ After logging in, click the "Edit Routes" Button to display an editable table. E
 * When pressing the Remove Row Button, the selected rows will be grayed out and no longer editable. Removed rows will be deleted after hitting the Save Button. Data will only be allowed to be saved if changes were made and no errors are present. 
 
 * Errors are shown in the status bar at the bottom of the window; additionally, they will be colored light pink. Specific information about the error may be displayed by hovering over the light pink colored cell to display a message detailing the error.  
+
+* The Jump column is included for cases when the robot will pass over one tag multiple times when completing a task. Say a robot wants to pull into a station, drop off a cart, reverse out and return to its charging station. However, when it reverses, it sees a tag for a second time during the task. If the route is unchanged, then the robot would stop reversing and proceed back under the cart. If the route was changed when the robot dropped off the cart, then the robot may pass over the tag with a new command.
 
 ## Manually Adding (XML)
 Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10.
@@ -63,7 +65,7 @@ Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 t
 </route>
 
 ```
-Using the same example Route 1A let's break it down further with 1 Tag.
+Using the same example Route 1A, one of its tags is displayed below for more precise scurtiny.
 ```
 <route id="1A">
     <tag id="A2">
@@ -81,5 +83,3 @@ Using the same example Route 1A let's break it down further with 1 Tag.
 * Cmd is used to store the commands you want to send to a robot when that Route and Tag combination are sent to Botway via the robots [TagRead](#) topic.
 * The Pullbuddy tag is used to set the specific elements of the command that will be sent to any Pullbuddy that scans RFID Tag A2 while on Route 1A
 * You can have any robot's tag included in cmd. You can also stack commands to run in Sequential order with [Stacked Commands](#) and [Delayed Commands]
-* The Pullbuddy attribute called "jump" signifies a jump in a route. This is used to tell a robot when to switch routes
-(#)
