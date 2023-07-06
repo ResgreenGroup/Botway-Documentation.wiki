@@ -11,7 +11,19 @@ Image: Robot Tiles
 ## Popout Menu
 If Logged in one may Right click to open a popout menu for the clicked Robot. This menu currently holds 7 Options all of which with its own function. 
 
--"Go" - This gives the robot a go if the robot is able to.
+"Go"           - Sends the Robot a go;.
+
+"Stop"         - Sends the Robot an immediate Stop.
+
+"Set Route"    - Sets the robots Route.
+
+"Take Offline" - Takes the Robot offline.
+
+"Show Logs"    - Shows the Logs of the Robot 
+
+"Rename"       - Renames the Robot.
+
+"Remove"       - Removes the Robot Tile.
 
 ![RobotTilePopout](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/8fe75cdb-55b1-4932-9357-7130a32adb48)
 
