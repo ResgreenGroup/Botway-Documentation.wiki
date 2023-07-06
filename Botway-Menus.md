@@ -59,6 +59,7 @@ The [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway
 
 Image:
 
-![BotwaySettingsDefault Shadow](https://user-images.githubusercontent.com/90463213/160254465-6c73f1ac-3011-4fa8-b71d-2e08780d9e7b.png)
+![Settings](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/3b707107-451e-43a4-8c66-21e386af5b01)
+
 ***
 
