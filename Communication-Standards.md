@@ -67,11 +67,15 @@ messaging versions in this guide.
 
 - BotWay receives an **identityReport** message, registers the device and subscribes to that device’s **statusReport** topic.
 
-- BotWay begins publishing heartbeat **action** messages to each connected device.
+- BotWay treats any communications from a robot or device that are not status reports or identity reports as confirmation that the device or robot is on, connected, and working
+
+- If a Robot or device fails to communicate to BotWay for longer than 30 seconds, BotWay begins publishing heartbeat **action** messages to the silent Robot or device. This time is customizable in botway properties.xml.
 
 - Each device replies to the heartbeat with a **statusReport** message.
 
 - BotWay processes the **statusReport** message and updates all affected logic.
+
+- If BotWay does not receive **statusReport** messages in response to heartbeats, it displays a comms loss error for that robot or device
 
 **Additional for tag reading robots:**
 
