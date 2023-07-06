@@ -44,7 +44,8 @@ The Login menu is accessed under [Files](https://github.com/ResgreenGroup/Botway
 
 Image: 
 
-![BW Login Shadow](https://user-images.githubusercontent.com/90463213/160254453-31d8c68e-318d-41bc-874e-77691e4bb9ba.png)
+![Login](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/62ee5089-e8a2-464a-a65d-6eb697b37ba4)
+
 ***
 
 ### [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
