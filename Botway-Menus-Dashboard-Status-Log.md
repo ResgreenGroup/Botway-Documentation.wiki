@@ -21,4 +21,4 @@ The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botw
 
 Image: Example Status Log
 
-![BW Status Log Shadow](https://user-images.githubusercontent.com/90463213/160257193-58a13992-4e25-494e-b473-8f451551216d.png)
+![RobotLogs](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/ba624788-4e08-4688-b2fe-b80956d174fb)
