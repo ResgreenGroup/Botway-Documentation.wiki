@@ -11,4 +11,4 @@ Image: Robot Tiles
 ## Robot Tiles
 Image: Robot Tile Diagram
 
-![BotWayTileScreen](https://user-images.githubusercontent.com/90463213/203342541-27f5ec2c-df55-4687-b067-a0be8ed5dee0.png)
+![RobotTile](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a505b38-890d-4c11-9ca7-027257dc547a)
