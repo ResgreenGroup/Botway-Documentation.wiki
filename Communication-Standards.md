@@ -529,7 +529,7 @@ direction – Desired direction of robot (F,R)
 
 pin – Desired position for pin (U,D)
 
-action – Desired action for robot (N=None, Y=Yield, H=Hold)
+action – Desired action for robot (N=None, Y=Yield, H=Hold, C=Charge)
 
 value – Value related to action e.g. “5” (seconds) for Hold time
 
