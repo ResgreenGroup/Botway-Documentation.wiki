@@ -507,7 +507,7 @@ data3 – n/a
 
 data4 – n/a
 
-**Command JSON Definition**
+# Command JSON Definition
 
 tapeSide – Desired tape side robot shall follow (R,L)
 
