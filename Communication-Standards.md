@@ -53,9 +53,9 @@ messaging versions in this guide.
 
 - BotWay starts up and connects to the MQTT broker.
 
-- BotWay publishes to the **Instance** topic once whenever it starts up 
+- BotWay publishes to the **Instance** topic once whenever it starts up.
 
-- Any device subscribed to **Instance** attempts to reconnect to BotWay whenever **Instance** receives a new publication and updates
+- Any device subscribed to **Instance** attempts to reconnect to BotWay whenever **Instance** receives a new publication and updates.
 
 - BotWay subscribes to the **identityReport** topic.
 
