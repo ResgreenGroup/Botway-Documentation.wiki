@@ -9,7 +9,9 @@ Image: Robot Tiles
 ***
 
 ## Popout Menu
-If Logged in one may Right click to open a popout menu for the clicked Robot.
+If Logged in one may Right click to open a popout menu for the clicked Robot. This menu currently holds 7 Options all of which with its own function. 
+
+-"Go" - This gives the robot a go if the robot is able to.
 
 ![RobotTilePopout](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/8fe75cdb-55b1-4932-9357-7130a32adb48)
 
