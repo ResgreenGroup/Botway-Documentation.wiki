@@ -18,7 +18,7 @@ After logging in, click the "Edit Routes" Button to display an editable table. E
 
 * Jump Route: what route the robot will change to once the tag specified on this line is read
 
-* Command sent to the robot
+* Command sent to the robot. Click [Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#Command JSON Definition) for a description of all supported actions.
 
 ![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
 
