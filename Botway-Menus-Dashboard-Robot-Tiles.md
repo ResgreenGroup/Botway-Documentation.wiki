@@ -11,7 +11,7 @@ Image: Robot Tiles
 ## Popout Menu
 If Logged in one may Right click to open a popout menu for the clicked Robot. This menu currently holds 7 Options all of which with its own function. 
 
-"Go"           - Sends the Robot a go;.
+"Go"           - Sends the Robot a go.
 
 "Stop"         - Sends the Robot an immediate Stop.
 
