@@ -8,33 +8,24 @@ Image: Job Queue
 
 ***
 
-### <a name="What are Jobs?" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">What are Jobs?</a>
-* BotWay uses Jobs to queue routes to be sent to [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) that arrive at a specific location.
-* Jobs MUST have a Job Type, Starting Tag, Route to Start On, End Tag, End Route and a Status at End Tag
-    * Job Types
-        * Consecutive - This Job MUST be completed before the next Job can be started
-        * Concurrent - The next Job in the Queue can be started before this Job one is completed
-        * Exclusive - Only one instance of the Job with this Job's attributes can be queued at once
-    * Starting Tag
-        * The starting tag refers to the tag a Robot must be stopped at to be able to receive the job.
-        * The start tag is not tied to a specific Route #, any time a Robot is stopped at the tag with a status of WAITING it can get the Job.
-    * Route to Start On
-        * When a Job is sent to a Robot it is really being sent a route change and a GO command.
-        * This starts the Robot on the correct Route and it will follow the route commands for that Route.
-    * End Tag
-        * The end tag is used to know when the Job is complete.
-        * Your end tag can be any tag that the Robot will eventually reach when the job is complete.
-    * End Route
-        * The end route is used together with the end tag to specify what route the job ends on.
-        * Your end route should eventually be run by the Robot handling the Job.
-        * Example: 
-            * Assume Route 10 the the "Route to Start On".
-            * Route 10 jumps to Route 20 before passing the "End Tag" of the Job.
-            * The "End Route" will be Route 20, not Route 10.
-    * Status at End Tag
-        * When a Robot passes the "End Tag" and "End Route", the Job completes.
-        * The Status of the Job can either be Completed, or Staged.
-        * Completed finishes the Job entirely letting the Queue move on
-        * Staged requires an additional Completer to signal BotWay after the Robot passes the "End Tag" and "End Route".
+### <a name="The Job Queue" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">The Job Queue</a>
+* BotWay uses a Job queue to automatically assign Jobs to [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) that are available without active input from an operator. A group of tags are set up as stations within a queue. Any robot that arrives at a station may take the job if it is free to do so. Jobs can be added to a queue by using the "add" button in the queue's toolbar or by using any devices that add a job to the queue when pressed. Job queues can only be modified manually in the jobData.xml file.
 
+* What's in a Job Queue?
+    * Toolbar
+        * Add button: opens a menu that allows for addition of jobs to the queue. Operator may choose job type, start route and tag, end route and tag, start status, and end status.
+        * Remove Button: when a job in the queue is selected, allows the operator do remove a job from the queue when pressed.
+        * Status: when a job in the queue is selected, allows the operator to change the job status to QUEUED, ACTIVE, STAGED, or COMPLETE.
+        * Set Priority Button: when a job in the queue is selected, moves job to the top of the queue, meaning it will be the next one taken.
+        * Pause/Paused: halts disbursement of jobs from the queue when pressed and changes to "Paused." When pressed again, Resumes distribution of jobs and changes to "Pause."
+    * Job List: displays up to nine columns based on how wide the queue is made
+        * ID: the identification number assigned to the job.
+        * Status: the current condition of the job. 
+        * Type: How inclusive the job is. Can be concurrent, consecutive, or exclusive. Concurrent jobs are taken as soon as any robot reaches a station in the queue, 
+        * Start route: what the route of the robot accepting the job is changed to.
+        * Start tag: the tag where the job is taken.
+        * End route: the route the robot is taking when it reaches the end tag.
+        * End tag: the tag where the job is changed to complete.
+        * Vehicle name.
+        * Note: contains a note that can be configured for any job
 ***
