@@ -1,6 +1,32 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
 ## Summary
-BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) can be transformed into a Traffic Stop with a few simple clicks. Traffic occurs when multiple robots on different jobs have their paths of travel intersect. In situations where 2 AGVs meet without traffic, they may become gridlocked and bumper stopped. BotWay acts like a traffic cop stopping a robot at a Tag if any other Tags in the Locklist have [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) currently. The Locklist is a list of Tags that have priority over the Traffic Stop. Below is an example of the Traffic process with 2 AGVs:
+BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) can be transformed into a Traffic Stop with a few simple clicks. Traffic occurs when multiple robots have their paths of travel intersect. In situations where 2 AGVs meet without traffic, they may become gridlocked or bumper stopped. A traffic stop is a Tag that has special status in BotWay and aids in smooth operation of multiple vehicles. When an operator creates a traffic stop in BotWay, they must create a list of dependent tags called a locklist. This list is added to the traffic status display.  When a Robot arrives at a traffic stop, BotWay will stop the robot and check every tag in the locklist associated with that traffic stop. If there is a robot located at any tag on the locklist, then the robot stopped at the traffic stop will be prevented from proceeding until there are no tags in the locklist with robots at them. 
+
+### <a name="Creating a New Traffic Stop" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic">Creating a new Traffic Stop</a>
+* You can create Traffic Stops by double-clicking on any active [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) on the map while in Edit Mode.
+* When a Tag is in Traffic Mode the Tag number is highlighted Red.
+* To exit Traffic Mode you double-click, again, on the original Tag that started Traffic Mode.
+* Below is a Step-by-Step example of creating a new Traffic Group
+    * Double-click on the Tag that you want to become a Traffic Stop.
+                
+    Image: Entering Traffic Mode for a Tag
+![BWMapTrafficStart Shadow](https://user-images.githubusercontent.com/90463213/160252677-dc9ecd81-c8cd-40f7-a4aa-31a2d26a6a73.png)
+
+    * Double-click on any Tags that are to be in the Locklist for the highlighted Red Tag. These tags will show their Tag in a highlighted Blue.
+                
+    Image: Add a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to the Locklist
+    ![BW Traffic Add Shadow](https://user-images.githubusercontent.com/90463213/160253038-0783b137-b6bd-41e7-be5c-29d6bb0668c9.png)
+           
+    * Double-click, again, on the highlighted Red Tag to complete the assignment. This will exit Traffic Mode and remove the highlights.
+
+    Image: Exit Traffic Mode and see the New Traffic Stop
+    ![BW traffic New Shadow](https://user-images.githubusercontent.com/90463213/160253120-e0394efe-69b1-494a-92b8-f3f09115e2ac.png)
+           
+    Image: Traffic Status showing a new Traffic Stop
+
+    ![BW Traffic Status New Example Shadow](https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png)
+***
+Below is an example of the Traffic process with 2 AGVs:
 
 1. AGV1 is at Tag 100. AGV2 is arriving at Tag 200. 
     * Tags 100 and 200 are just before a merge point of two different paths.
@@ -13,32 +39,6 @@ BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) c
 6. AGV1 arrives at it's next location and Tag 100 is clear of all Robots
 5. BotWay sends a GO Command to AGV2.
 6. Repeat every-time Any AGV arrives at Tag 200.
-
-### <a name="Creating a New Traffic Stop" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic">Creating a new Traffic Stop</a>
-* You can create Traffic Stops by double-clicking on any active [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) on the map while in Edit Mode.
-* When a Tag is in Traffic Mode the Tag number is highlighted Blue.
-* To exit Traffic Mode you double-click, again, on the original Tag that started Traffic Mode.
-* Below is a Step-by-Step example of creating a new Traffic Group
-    * Double-click on the Tag that you want to become a Traffic Stop.
-                
-    Image: Entering Traffic Mode for a Tag
-![BWMapTrafficStart Shadow](https://user-images.githubusercontent.com/90463213/160252677-dc9ecd81-c8cd-40f7-a4aa-31a2d26a6a73.png)
-
-    * Double-click on any Tags that are to be in the Locklist for the highlighted blue Tag. These tags will show their Tag in a highlighted Yellow.
-                
-    Image: Add a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to the Locklist
-    ![BW Traffic Add Shadow](https://user-images.githubusercontent.com/90463213/160253038-0783b137-b6bd-41e7-be5c-29d6bb0668c9.png)
-           
-    * Double-click, again, on the highlighted blue Tag to complete the assignment. This will exit Traffic Mode and remove the highlights.
-
-    Image: Exit Traffic Mode and see the New Traffic Stop
-    ![BW traffic New Shadow](https://user-images.githubusercontent.com/90463213/160253120-e0394efe-69b1-494a-92b8-f3f09115e2ac.png)
-           
-    Image: Traffic Status showing a new Traffic Stop
-
-    ![BW Traffic Status New Example Shadow](https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png)
-***
-
 ### Checking Traffic <a name="CheckingTraffic">Status</a>
  * The current status of Traffic can be seen in 2 different ways.
     1. Individual **Traffic Stop**
