@@ -27,8 +27,8 @@ Image:
 Every [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) connected to Botway will have a Tile on the left side of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard). Tiles show basic status about the robot at a glance. Tiles are selectable. The currently selected tile also controls the data source for the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusBar), [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusLog) and [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#ErrorLog). 
 
 Image: Robot Tiles
+![RobotTiles](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/1cd3a43b-933f-4056-a30e-4866e69243ea)
 
-![BotWayTilesScreen](https://user-images.githubusercontent.com/90463213/203337168-d82d4882-d800-4897-bde4-7eb9a483d69c.png)
 ***
 
 ### <a name="MapDisplay" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display">Map Display</a>
