@@ -35,7 +35,8 @@ The [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-
 
 Image: 
 
-![BW Monitor Shadow](https://user-images.githubusercontent.com/90463213/160254442-32a93de1-7c2d-4f72-9406-b0cd57ee5da7.png)
+![Monitor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/1704978c-9e10-425a-a5fc-ee3454a824bf)
+
 ***
 
 ### [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
