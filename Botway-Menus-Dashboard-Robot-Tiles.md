@@ -4,7 +4,8 @@ Every [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 
 Image: Robot Tiles
 
-![BotWayTilesScreen](https://user-images.githubusercontent.com/90463213/203337168-d82d4882-d800-4897-bde4-7eb9a483d69c.png)
+![RobotTiles](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/00a25e95-e390-4330-ad44-7b1c1bd1af39)
+
 ***
 
 ## Robot Tiles
