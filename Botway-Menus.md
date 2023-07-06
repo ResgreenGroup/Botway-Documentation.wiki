@@ -10,7 +10,6 @@ This is ALWAYS located at the very top of Botway. and contains the following:
 
 Image: BotWay Toolbar
 
-![BWToolbar Shadow](https://user-images.githubusercontent.com/90463213/160254408-84941072-ee0a-44df-bb29-b4d9b8eb5d8f.png)
 ***
 
 ### [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
