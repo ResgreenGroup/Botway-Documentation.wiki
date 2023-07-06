@@ -51,7 +51,7 @@ The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botw
 
 Image: Status Log
 
-![StatusLog](https://user-images.githubusercontent.com/90463213/207884951-623620fb-28e9-4cb3-a8d9-a74d33cd6078.png)
+![RobotLogs](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/66df5b67-1da6-4e8a-9654-d138f337d73c)
 
 ***
 
