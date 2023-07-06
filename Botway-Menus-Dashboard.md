@@ -19,6 +19,8 @@ The [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botw
 
 Image: 
 
+![TopBanner](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/a383a2d0-8317-4322-903e-9a4f0495a358)
+
 ***
 
 ### <a name="RobotTiles" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles">Robot Tiles</a>
