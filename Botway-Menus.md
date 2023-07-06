@@ -8,7 +8,6 @@ This is ALWAYS located at the very top of Botway. and contains the following:
 - [Help](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Help)
 - [Display Tab Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#DisplayTabBar)
 
-Image: BotWay Toolbar
 
 ***
 
