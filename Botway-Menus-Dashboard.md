@@ -69,7 +69,7 @@ The Job Queue lists all of the queued Jobs that BotWay is waiting to send out to
 
 Image: Job Queue
 
-![BotWayJobQueueScreen](https://user-images.githubusercontent.com/90463213/203339860-93220cc9-c66a-4126-b01c-0221ce9efbd1.png)
+![JobQueue2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/856a5e56-c863-4a8c-9a3f-0cc396b3af62)
 
 ***
 
