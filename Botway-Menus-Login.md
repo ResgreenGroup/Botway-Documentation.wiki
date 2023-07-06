@@ -4,7 +4,7 @@ The Login menu is accessed under [Files](https://github.com/ResgreenGroup/Botway
 
 Image: 
 
-![BW Login Shadow](https://user-images.githubusercontent.com/90463213/160254453-31d8c68e-318d-41bc-874e-77691e4bb9ba.png)
+![Login](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/cd257fc1-5955-47e6-a34f-f1e137c0c539)
 ***
 
 ### How to Change the Access Level Passwords
