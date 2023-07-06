@@ -507,7 +507,7 @@ data3 – n/a
 
 data4 – n/a
 
-# Command JSON Definition
+### Command JSON Definition 
 
 tapeSide – Desired tape side robot shall follow (R,L)
 
@@ -523,8 +523,7 @@ pin – Desired position for pin (U,D)
 
 action – Desired action for robot (N=None, Y=Yield, H=Hold)
 
-value – Value related to action e.g. “5” (seconds) for Hold time, “20”
-(new Route) for Jump
+value – Value related to action e.g. “5” (seconds) for Hold time
 
 # Appendix
 
