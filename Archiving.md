@@ -1,6 +1,5 @@
 # BotWay Archiving
-**Archiving:** An automated processes for backing-up files and maintaining multiple copies.
-
+Botway will store data for the operator in zip files. This process can be customized in the BotWay Properties file.
 ## botway_properties.xml file
 The ```<archives>``` section lists and controls the archiving process.  It has the following format:
 ```xml
