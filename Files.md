@@ -53,13 +53,26 @@ BotWay can be customized and managed through a series of .xml files. A descripti
 * BotWay Properties: This file allows the operator to adjust several main properties about BotWay.
     * Many of the customizable features included in the BotWay Properties file can be accessed from the settings tab within BotWay
     * Allows the Admin to choose what file is used as the data path for BotWay. Each folder in Data can store its own triggers, button data, route data, job data, and more. Switching Data paths can allow for efficient housekeeping, preventing BotWay from being cluttered with too much information.
-* jobMonitor Properties
+    * One item of note in botWayProperties.xml is autoruns. BotWayProperties.xml can open other apps or programs on startup. Shown below are example autoruns. These open NodeJS, Notepad++, and Microsoft word.
+
+Image: example of autoruns
+![autoruns screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/c10b69d0-2eb2-4bcd-9e02-0af450aedf91)
+
+* jobMonitor Properties: Humans can interact with the robots that are run by BotWay. The interface controlled by this file is one such way. This file works on a computer or a tablet and allows operators to dispense jobs and summon robots without having a full instance of BotWay on their machines. Shown below is an example of jobMonitor.xml. It specifies the mqtt port to connect to, sets up colors for each different status a job can be, and sets up buttons corresponding to commands that can be issued to robots or devices. Each button has an ID, location, route, tag, and title.
+
+Image: jobMonitor.xml example
+![jobMonitor  screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/b91ad396-18cc-4ca1-9a77-41281c6dd770)
+
 * LoraGateway Properties: In order to use peripherals in an environment without Wi-Fi, LoRa signals may be used with a LoRa gateway. This .xml file specifies how many lines deep into the monitor to read, which mqtt host to connect to, which physical port to use, and the speed in bits per second between the software side and hardware side of a LoRa gateway. Shown below is an example of loraGateway.xml.
 
 Image: loraGateway.xml example
 ![LoraGateway screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/fe7c8afc-870f-447f-99f7-06829acfff93)
 
-* Monitor Properties
+* Monitor Properties: This adjusts parameters of the monitor window. Shown below is an example of monitor.xml. This file specifies zoom, which host to connect to, and which port to use.
+
+Image: monitor.xml example.
+![MOnitor properties screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/44e0a048-3b3e-4d40-9708-b48194362d07)
+
 * VirtualAGV Properties: virtualAGV.jar is a virtual robot used for testing. It has properties specified in virtualAGV.xml. Shown below is an example of virtualAGV.xml. It must follow the correct data path and connect to the proper IP host in order to work
 
 Image: virtualAGV.xml example
