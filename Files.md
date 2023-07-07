@@ -8,20 +8,48 @@ BotWay can be customized and managed through a series of .xml files. A descripti
     * ButtonData.xml: This stores all of the created button commands from BotWay. When an operator creates anything new from the "buttons" tab in edit mode in BotWay, the data for it can be found here. Each field in the button creation menu (top image) has an associated customizable line in the .xml file (bottom image). Shown below is an example created button and its associated data in buttonData.xml.
 
     Image: The button creation menu in BotWay Editor.
-![Button Creator Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/bf9a9398-17ec-48c4-8ceb-614199125d5b)
+![Button Creator Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/3013e297-11ab-444e-a2c6-741a1e48e9b5)
 
     Image: Associated data in buttonData.xml.
-![ButtonData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/37982384-daae-4bd6-ae63-1abe9f67479b)
+![ButtonData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/bc43bc85-e043-4519-8632-37b1fdc601fe)
 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
-    * 
+    * clientData.xml: This file stores information on every robot that has ever connected to this instance of BotWay including their uuid, vehicle name, manufacturer, client model, client serial number, timestamp of last connection, last route, and last tag read. Shown below is an example of clientData.xml.
+
+    Image: clientData.xml example
+![clientData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f60fa5cd-6d77-4bb1-b183-42138d1ea321)
+
+    * clientTypes.xml: This file stores all acceptable clients that may subscribe to and interact with BotWay. If a particular robot or device is not in this list, it will be ignored by BotWay. Shown below is an example of clientTypes.xml. This example details a list of acceptable robots that may interact with the instance of BotWay run by ResGreenGroup.
+
+    Image: clientTypes.xml example
+![clientTypes Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/fbac37b3-4b22-43e0-bed8-fec20c4571fc)
+
+    * jobData.xml: This file contains information that initializes each job queue in the Job list in BotWay as well as information on every job currently in each queue. Shown below is an example of jobData.xml. In this example, there is one queue initialized with one station in the queue that can dispense jobs. Furthermore, there are two completed jobs in the queue. To add additional queues and stations, creating them manually in jobData.xml is required; there is no way to do this in BotWay currently.
+
+    Image: jobData.xml example.
+![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/72bda914-b85e-4621-927f-a234c5b8843e)
+
+    * monitor.Log: This is a text document where the monitor displays from. It contains a static recording of monitored data up to however many lines are specified in the botwayProperties.xml file.
+    * routeData.xml: This file contains the route information that robots can travel along. Routes can be made from within BotWay or made directly in routeData.xml. Wherever a route is created, the other location is updated whenever route data is saved. Shown below is an example of routeData.xml. Be mindful of whether your robots accept short form or long form commands; this example has long from.
+
+    Image: routeData.xml example.
+![routeData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/582bd5ec-4552-4817-b0b4-5355f4433892)
+
+    * stagingData.xml <to be added>
+    * tagData.xml: This file contains information about every tag currently created in BotWay, whether they are displayed or docked. Shown below is an example of tagData.xml. Every tag is scaled a distance from the top left corner of the map image at x=0.0, y=0.0. Orientation describes where the text labeling the tag is in relation to the dot that represents the tag. Tag 10 is currently being displayed, while tag 11 was previously displayed and has now been docked. Its last location is saved so that when it is taken out of the dock, it returns to the same position. 
+
+    Image: tagData.xml example.
+![tagData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/e04aa411-cb48-450d-a40e-98d363d6ec66)
+
+    * triggerData.xml: This file contains information on any triggers created by an operator in BotWay Editor. Shown below is an example of triggerData.xml. Each trigger in this file has a Boolean condition, device or robot target name, and 4 spots for data modification. These data slots are identical in the .xml file across devices, despite the fact that devices that may be connected to BotWay may be very different. This leads to data information doing different things depending on the device. For example, if the device is a wireless stacklight, data 1data 2 and data 3 adjust RGB values and data 4 modifies the pattern that the light flashes. However, if the device is a Lora Gateway switch, data 1 controls on/off status and the other data slots do nothing.
+
+    Image: triggerData.xml example.
+![TriggerData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f3b704ac-4d95-46f1-b4e3-992a5740354e)
+
+    * vehicleData.xml: This file contains information about every vehicle that has connected to this version of BotWay since it was opened, but not every client ever like in clientData.xml. Shown below is an example of vehicleData.xml. Several pieces of information about the vehicle are shown here, including its uuid, route, tag, current battery voltage, minimum safe battery voltage, vehicle type, status, traffic status, error status, first communication, and last communication. Furthermore, cycle information is available for the vehicle.
+
+    Image: vehicleData.xml example.
+![vehicleData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/afb2a1b4-a009-4269-a510-44a02e72a63c)
+
 * BotWay Properties: This file allows the operator to adjust several main properties about BotWay.
     * Many of the customizable features included in the BotWay Properties file can be accessed from the settings tab within BotWay
     * Allows the Admin to choose what file is used as the data path for BotWay. Each folder in Data can store its own triggers, button data, route data, job data, and more. Switching Data paths can allow for efficient housekeeping, preventing BotWay from being cluttered with too much information.
