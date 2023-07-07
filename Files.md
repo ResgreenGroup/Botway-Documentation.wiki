@@ -13,7 +13,7 @@ BotWay can be customized and managed through a series of .xml files. A descripti
     Image: Associated data in buttonData.xml.
 ![ButtonData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/bc43bc85-e043-4519-8632-37b1fdc601fe)
 
-    * clientData.xml: This file stores information on every robot that has ever connected to this instance of BotWay including their uuid, vehicle name, manufacturer, client model, client serial number, timestamp of last connection, last route, and last tag read. Shown below is an example of clientData.xml.
+    * clientData.xml: This file stores information on every client that has ever connected to this instance of BotWay including their uuid, vehicle name, manufacturer, client model, client serial number, timestamp of last connection, last route, and last tag read. Shown below is an example of clientData.xml.
 
     Image: clientData.xml example
 ![clientData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f60fa5cd-6d77-4bb1-b183-42138d1ea321)
@@ -23,7 +23,7 @@ BotWay can be customized and managed through a series of .xml files. A descripti
     Image: clientTypes.xml example
 ![clientTypes Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/fbac37b3-4b22-43e0-bed8-fec20c4571fc)
 
-    * jobData.xml: This file contains information that initializes each job queue in the Job list in BotWay as well as information on every job currently in each queue. Shown below is an example of jobData.xml. In this example, there is one queue initialized with one station in the queue that can dispense jobs. Furthermore, there are two completed jobs in the queue. To add additional queues and stations, creating them manually in jobData.xml is required; there is no way to do this in BotWay currently.
+    * jobData.xml: This file contains information that initializes each job queue in the Job list in BotWay as well as information on every job currently in each queue. Shown below is an example of jobData.xml. In this example, there is one queue initialized with one station in the queue that can dispense jobs. Furthermore, there are two completed jobs in the queue. To add additional queues and stations, creating them manually in jobData.xml is required; there is no way to do this in BotWay currently. DO NOT modify individual jobs in the .xml file; that is handled by BotWay
 
     Image: jobData.xml example.
 ![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/72bda914-b85e-4621-927f-a234c5b8843e)
