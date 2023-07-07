@@ -53,7 +53,6 @@ BotWay can be customized and managed through a series of .xml files. A descripti
 * BotWay Properties: This file allows the operator to adjust several main properties about BotWay.
     * Many of the customizable features included in the BotWay Properties file can be accessed from the settings tab within BotWay
     * Allows the Admin to choose what file is used as the data path for BotWay. Each folder in Data can store its own triggers, button data, route data, job data, and more. Switching Data paths can allow for efficient housekeeping, preventing BotWay from being cluttered with too much information.
-    * Allows Admin
 * jobMonitor Properties
 * LoraGateway Properties
 * Monitor Properties
