@@ -1,11 +1,11 @@
 ## Summary
 
-BotWay can be customized and managed through a series of .xml files. A description of any files that do so can be found here.
+BotWay can be customized and managed through a series of .xml files. A description of any .xml files that modify BotWay can be found here.
 
 ***
 
 * Data: Each folder in Data includes several .xml files that store information regarding specific aspects of BotWay. The admin can specify which folder in Data is to be the current data path for BotWay in  BotWay Properties.
-    * ButtonData.xml: This stores all of the created button commands from BotWay. When an operator creates anything new from the "buttons" tab in edit mode in BotWay, the data for it can be found here. Each field in the button creation menu (top image) has an associated customizable line in the .xml file (bottom image). Shown below is an example created button and its associated data in buttonData.xml.
+    * ButtonData.xml: This stores all of the created button commands from BotWay. When an operator creates anything new from the "buttons" tab in edit mode in BotWay, the data for it can be found here. Shown below is an example created button and its associated data in buttonData.xml. Each field in the button creation menu (top image) has an associated customizable line in the .xml file (bottom image). 
 
     Image: The button creation menu in BotWay Editor.
 ![Button Creator Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/3013e297-11ab-444e-a2c6-741a1e48e9b5)
@@ -40,7 +40,7 @@ BotWay can be customized and managed through a series of .xml files. A descripti
     Image: tagData.xml example.
 ![tagData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/e04aa411-cb48-450d-a40e-98d363d6ec66)
 
-    * triggerData.xml: This file contains information on any triggers created by an operator in BotWay Editor. Shown below is an example of triggerData.xml. Each trigger in this file has a Boolean condition, device or robot target name, and 4 spots for data modification. These data slots are identical in the .xml file across devices, despite the fact that devices that may be connected to BotWay may be very different. This leads to data information doing different things depending on the device. For example, if the device is a wireless stacklight, data 1data 2 and data 3 adjust RGB values and data 4 modifies the pattern that the light flashes. However, if the device is a Lora Gateway switch, data 1 controls on/off status and the other data slots do nothing.
+    * triggerData.xml: This file contains information on any triggers created by an operator in BotWay Editor. Shown below is an example of triggerData.xml. Each trigger in this file has a Boolean condition, device or robot target name, and 4 spots for data modification. These data elements are identical in the .xml file across devices, despite the fact that devices that may be connected to BotWay may be very different. This leads to data elements doing different things depending on the device. For example, if the device is a wireless stacklight, data 1 data 2 and data 3 adjust RGB values and data 4 modifies the pattern that the light flashes. However, if the device is a Lora Gateway switch, data 1 controls on/off status and the other data elements do nothing.
 
     Image: triggerData.xml example.
 ![TriggerData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f3b704ac-4d95-46f1-b4e3-992a5740354e)
@@ -54,8 +54,24 @@ BotWay can be customized and managed through a series of .xml files. A descripti
     * Many of the customizable features included in the BotWay Properties file can be accessed from the settings tab within BotWay
     * Allows the Admin to choose what file is used as the data path for BotWay. Each folder in Data can store its own triggers, button data, route data, job data, and more. Switching Data paths can allow for efficient housekeeping, preventing BotWay from being cluttered with too much information.
 * jobMonitor Properties
-* LoraGateway Properties
+* LoraGateway Properties: In order to use peripherals in an environment without Wi-Fi, LoRa signals may be used with a LoRa gateway. This .xml file specifies how many lines deep into the monitor to read, which mqtt host to connect to, which physical port to use, and the speed in bits per second between the software side and hardware side of a LoRa gateway. Shown below is an example of loraGateway.xml.
+
+Image: loraGateway.xml example
+![LoraGateway screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/fe7c8afc-870f-447f-99f7-06829acfff93)
+
 * Monitor Properties
-* VirtualAGV Properties
-* VirtualDevice Properties
-* Virtual StackLight Properties
+* VirtualAGV Properties: virtualAGV.jar is a virtual robot used for testing. It has properties specified in virtualAGV.xml. Shown below is an example of virtualAGV.xml. It must follow the correct data path and connect to the proper IP host in order to work
+
+Image: virtualAGV.xml example
+![virtualAGV screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/60e9b952-0b70-42db-938c-4d9e23458e88)
+
+* VirtualDevice Properties: virtualDevice.jar is a virtual pushbutton used for testing. It has 4 buttons that can be used to create button commands in BotWay. virtualDevice.xml specifies which mqtt port to connect to. Shown below is an example of virtualDevice.xml.
+
+Image: virtualDevice.xml example
+![virtualDevice SCreenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/31f99b21-cc6d-4c5d-96e0-7f6ac70e3d59)
+
+* Virtual StackLight Properties: virtualStacklight.jar is a virtual device that is used for testing. It has 3 sections that light up diferent colors based on triggers created in BotWay. virtualStacklight.xml specifies the mqtt port to connect to. Shown below is an example of virtualStacklight.xml.
+
+Image virtualStacklight.xml example.
+![virtualStacklight screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/8f93a720-13d8-4747-8573-9f21aa4555c6)
+
