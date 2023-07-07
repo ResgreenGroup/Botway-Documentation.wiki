@@ -39,6 +39,9 @@
 ### [Archiving](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Archiving)
 
 ***
+### [Customization](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Files)
+
+***
 
 ### [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 <details>
