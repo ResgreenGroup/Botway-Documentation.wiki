@@ -28,7 +28,7 @@ BotWay can be customized and managed through a series of .xml files. A descripti
     Image: jobData.xml example.
 ![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/72bda914-b85e-4621-927f-a234c5b8843e)
 
-    * monitor.Log: This is a text document where the monitor displays from. It contains a static recording of monitored data up to however many lines are specified in the botwayProperties.xml file.
+    * monitor.Log: This is a text document where the BotWay writes all logged information to.
     * routeData.xml: This file contains the route information that robots can travel along. Routes can be made from within BotWay or made directly in routeData.xml. Wherever a route is created, the other location is updated whenever route data is saved. Shown below is an example of routeData.xml. Be mindful of whether your robots accept short form or long form commands; this example has long from.
 
     Image: routeData.xml example.
