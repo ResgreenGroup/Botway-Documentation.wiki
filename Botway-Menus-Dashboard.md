@@ -13,7 +13,8 @@ The Status Bar only shows the following information in BotWay versions earlier t
 * [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons)
     * There are 4 [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons) that act as shortcuts to send Go, Stop, New Routes to a [Robot](#) or to take a [Robot](#) offline. In version 2.5.0 or later, these commands are moved to a menu that is accessed by right-clicking the robot's tile in the tiles section of the dashboard. 
 
-![New Quick Commands menu](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/34fa360c-c3c5-4b7d-bf60-877613971cb7)
+![RobotTilePopout](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/8fe75cdb-55b1-4932-9357-7130a32adb48)
+
 
 * [Robot Info](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#RobotInfo)
     * There is basic information about the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) shown to the left side of the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar) next to the [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons). In version 2.5.0 or later, this information is no longer in the status bar. Instead, it can be found in the info tab of the robot's logs, shown below. This is opened by double-clicking the robot's tile, or right clicking the robot's tile and selecting "show logs" from the menu the opens.
