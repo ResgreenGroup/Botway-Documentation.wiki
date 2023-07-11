@@ -6,7 +6,7 @@ To get started with our BotWay software, here are download instructions.
  
 If you would like more information about our products, please visit resgreengroup.com or please contact us directly at [info@resgreengroup.com](mailto:info@resgreengroup.com).
 
-![BotWayMainScreen](https://user-images.githubusercontent.com/90463213/203331927-0f1bda5c-fc5e-4a33-b569-0928b48b6b75.png)
+![main](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/8c48f145-9070-4a11-b4d6-0432bc026372)
 
 
 ## System Requirements
