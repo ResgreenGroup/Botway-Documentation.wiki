@@ -1,5 +1,5 @@
 # BotWay Archiving
-Botway will store data for the operator in zip files. This process can be customized in the BotWay Properties file.
+Botway can create copies of important files and store them in zip files. This process can be customized in the BotWay Properties file and a detailed description of how to archive files is provided below. This is done so that, when a change is made to BotWay that leads to a malfunction or a slowdown, BotWay can be restored to an earlier version that was working and keep operations running.
 ## botway_properties.xml file
 The ```<archives>``` section lists and controls the archiving process.  It has the following format:
 ```xml
