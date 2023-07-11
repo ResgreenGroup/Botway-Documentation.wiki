@@ -71,7 +71,7 @@ Image: Error Log Example
 ***
 
 ### <a name="Job Queue" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">Job Queue</a>
-The Job Queue lists all of the queued Jobs that BotWay is waiting to send out to vehicles. Jobs are tied to [Tags]() and can be customized in a variety of ways. Jobs can be manually added/deleted from the queue with the GUI or Jobs can be added with [Pushbuttons]() or [Foot Pedals](). In BotWay version 2.5.0 or later, job queues are no longer tied to tags. Visit the [Job Queue page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue) to learn about the new method of initializing job queues
+The Job Queue lists all of the queued Jobs that BotWay is waiting to send out to vehicles. Jobs are tied to [Tags]() and can be customized in a variety of ways. Jobs can be manually added/deleted from the queue with the GUI or Jobs can be added with [Pushbuttons]() or [Foot Pedals](). In BotWay version 2.5.0 or later, job queues are no longer tied to tags. Visit the [Job Queue page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue#the-job-queue) to learn about the new method of initializing job queues
 
 Image: Job Queue for BotWay version 2.5.0 or later.
 
