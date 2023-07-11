@@ -28,7 +28,7 @@ Image:
 ***
 
 ### [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
-The [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor) Tab serves as a useful debugging tool and shows all currently connected devices and robots. It contains the following:
+The [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor) Tab serves as a useful debugging tool and shows all currently connected devices and robots. The monitor window is opened from the "help" menu in the toolbar as of BotWay version 2.5.0 or later. It contains the following:
 - Robot and Device Info
 - Message Board
 
