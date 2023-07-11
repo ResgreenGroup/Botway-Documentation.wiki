@@ -3,8 +3,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 The [Dashboard Tab](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) contains the Map, Status Logs, Error Logs, Job Queue, Traffic Status and more. Most users will use the Dashboard for everything they need to do in Botway. When Dashboard is selected from the [Display Tab Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#DisplayTabBar) the layout of the main window in Botway will change to Dashboard mode. In BotWay version 2.5.0 or later, BotWay will always display the dashboard. The monitor has been moved to the "help" menu in the toolbar and is now opened in a separate window.
 
 Image:
-
-![BotWayMainScreen](https://user-images.githubusercontent.com/90463213/203331927-0f1bda5c-fc5e-4a33-b569-0928b48b6b75.png)
+![main](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/8c48f145-9070-4a11-b4d6-0432bc026372)
 
 ***
 
