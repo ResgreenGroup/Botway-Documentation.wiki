@@ -11,6 +11,14 @@ Image: Job Queue
 ### <a name="The Job Queue" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">The Job Queue</a>
 * BotWay uses a Job queue to automatically assign Jobs to [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) that are available without active input from an operator. A group of tags are set up as stations within a queue. Any robot that arrives at a station may take the job if it is free to do so. Jobs can be added to a queue by using the "add" button in the queue's toolbar or by using any devices that add a job to the queue when pressed. Job queues can only be modified manually in the jobData.xml file.
 
+* Initializing a Job Queue
+    * Job queues are created in jobData.xml. Using a text editor like Notepad++, create a queue and any desired stations following the format shown below. This example has jobs that have already been inserted into the queue. DO NOT modify individual jobs after they have been created in jobData.xml. First, initialize a queue like on line 4; the name can be anything. The queue is completed on line 36. inside the queue, create as many stations as you want. Stations require a tag and a route to be initialized; the route specified is the route the robot will be on when it is about to complete the job and returning to the station. This accounts for any route changes the robot may have made. This example has only one station shown on line 5, but any number of tags can be made to be stations. Furthermore, multiple queues may be created, but each needs its own end statement. Stations do not need an end statement. When a queue is initialized and jobs are placed in it, any robot that arrives at any of the queue's stations may be assigned the job.
+
+Image: jobData.xml example.
+
+![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/66e0cd21-e7a4-44f2-89a6-e353d4972b9e)
+
+
 * What's in a Job Queue?
     * Toolbar
         * Add button: opens a menu that allows for addition of jobs to the queue. Operator may choose job type, start route and tag, end route and tag, start status, and end status.
