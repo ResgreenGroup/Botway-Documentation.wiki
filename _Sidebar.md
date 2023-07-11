@@ -39,7 +39,7 @@
 ### [Archiving](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Archiving)
 
 ***
-### [Customization](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Files)
+### [Customization](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customization)
 
 ***
 
