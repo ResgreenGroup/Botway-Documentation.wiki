@@ -58,7 +58,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
              ![BotWayMapMenuEditButtonsScreen](https://user-images.githubusercontent.com/90463213/203345585-cf873826-dbe5-4781-9710-bb25a6550986.png)
             
             * Edit Routes
-                * Edit Routes open the [Route Editor Dialog](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu).
+                * Edit Routes open the [Route Editor Dialog](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes).
 
             * Edit Buttons
                 * Edit Buttons opens the [Button Configuration Dialog](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu).
