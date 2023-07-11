@@ -18,7 +18,7 @@ The Status Bar only shows the following information in BotWay versions earlier t
 * [Robot Info](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#RobotInfo)
     * There is basic information about the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) shown to the left side of the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar) next to the [Command Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CommandButtons). In version 2.5.0 or later, this information is no longer in the status bar. Instead, it can be found in the info tab of the robot's logs, shown below. This is opened by double-clicking the robot's tile, or right clicking the robot's tile and selecting "show logs" from the menu the opens.
 
-![RObot info and cycle information](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a1803238-a457-4583-a59b-484309c7525d)
+![RObot info and cycle information](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a129b583-6650-42d5-9604-44f5ecd80593)
 
 * [Cycle Info](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar#CycleInfo)
     * There are [Cycle](#) metrics displayed for the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) on the right side of the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Bar). In BotWay version 2.5.0 or later, this information is no longer in the status bar. Instead, it is found in the robot's log, shown above. 
