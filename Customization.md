@@ -1,3 +1,5 @@
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)-> Customization
+
 ## Summary
 
 BotWay can be customized and managed through a series of .xml files. A description of any .xml files that modify BotWay can be found here.
