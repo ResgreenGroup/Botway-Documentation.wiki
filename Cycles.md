@@ -1,4 +1,4 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)->[Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
 
 ## Summary
 Cycles are pairs of tags used to collect performance metrics for robots. A cycle is defined by the user as starting on a particular route and tag and ending on a particular route and tag. When the robot crosses the first tag in the cycle while on the appropriate route, it begins updating cycle information and continues to do so until it passes the end tag while on the end route. This counts as completing one cycle. BotWay will compute and display the following:
