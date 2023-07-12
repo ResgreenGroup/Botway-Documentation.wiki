@@ -1,4 +1,4 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)->[Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
 
 ## Triggers
 
