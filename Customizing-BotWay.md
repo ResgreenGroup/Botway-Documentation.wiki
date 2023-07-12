@@ -11,3 +11,14 @@ BotWay will create copies of desired information and store those copies in Zip f
 ## Customizable Files
 
 BotWay can be modified by a set of .xml files within its data folder. [This page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customization) explains those .xml files in more detail.
+
+## Editing BotWay with Edit mode.
+
+When signed in as an admin, the user may adjust several parameters of BotWay with built-in GUIs. These include:
+    * [Edit Mode](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway)
+    * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
+    * [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
+    * [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
+    * [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
+    * [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
+    * [Dynamic Routing/ASAR]()
