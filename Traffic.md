@@ -5,7 +5,7 @@ BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) c
 ### <a name="Creating a New Traffic Stop" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic">Creating a new Traffic Stop</a>
 * You can create Traffic Stops by double-clicking on any active [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) on the map while in Edit Mode.
 * If you want a robot to stop at a traffic stop, then the command for that tag must have a "Y" as the action. This is done in the route editor.
-* When a Tag is in Traffic Mode the Tag number is highlighted Red.
+* When a Tag is in Traffic Mode the Tag number is highlighted Blue. It will be red if your version of BotWay is 2.5.0 or later..
 * To exit Traffic Mode you double-click, again, on the original Tag that started Traffic Mode.
 * Below is a Step-by-Step example of creating a new Traffic Group
     * Double-click on the Tag that you want to become a Traffic Stop.
@@ -13,12 +13,12 @@ BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) c
     Image: Entering Traffic Mode for a Tag
 ![BWMapTrafficStart Shadow](https://user-images.githubusercontent.com/90463213/160252677-dc9ecd81-c8cd-40f7-a4aa-31a2d26a6a73.png)
 
-    * Double-click on any Tags that are to be in the Locklist for the highlighted Red Tag. These tags will show their Tag in a highlighted Blue.
+    * Double-click on any Tags that are to be in the Locklist for the highlighted Blue Tag. These tags will show their Tag in a highlighted Yellow. They will be blue if your version of BotWay is 2.5.0 or later..
                 
     Image: Add a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to the Locklist
     ![BW Traffic Add Shadow](https://user-images.githubusercontent.com/90463213/160253038-0783b137-b6bd-41e7-be5c-29d6bb0668c9.png)
            
-    * Double-click, again, on the highlighted Red Tag to complete the assignment. This will exit Traffic Mode and remove the highlights.
+    * Double-click on the highlighted Blue (Red in 2.5.0 or later) Tag again to complete the assignment. This will exit Traffic Mode and remove the highlights.
 
     Image: Exit Traffic Mode and see the New Traffic Stop
     ![BW traffic New Shadow](https://user-images.githubusercontent.com/90463213/160253120-e0394efe-69b1-494a-92b8-f3f09115e2ac.png)
@@ -31,8 +31,8 @@ Below is an example of the Traffic process with 2 AGVs:
 
 1. AGV1 is at Tag 100. AGV2 is arriving at Tag 200. 
     * Tags 100 and 200 are just before a merge point of two different paths.
-    * 200's Locklist only has 1 dependent Tag which is number 100.
-    * NOTE: Any Tag that is a Traffic Stop must have a Route Command of Yield (Y) at that same Tag for Traffic to work properly.
+    * Tag 200 is a trafic stop and its Locklist includes Tag number 100.
+    * NOTE: Any Tag that is a Traffic Stop must have a Route Command of Yield (Y) for Traffic to work properly.
 2. BotWay checks if a Locklist exists for Tag 200.
 3. If a Locklist exists BotWay checks the Tag numbers in the Locklist.
 4. Tag 100 is in Tag 200's Locklist.
