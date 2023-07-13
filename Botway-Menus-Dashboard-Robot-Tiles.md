@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)->[Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles)
 ## Summary
-Every [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) connected to BotWay will have a Tile on the left side of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard). Tiles show basic status about the robot at a glance. Tiles are selectable; the currently selected tile also controls the data source for the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusBar) at the top of the screen, [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusLog) and [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#ErrorLog). Tiles show the Robot ID number, current [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) number, current [Route](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) number, current voltage and the current state of the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots).
+Every [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) connected to BotWay will have a Tile on the left side of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard). Tiles show basic status about the robot at a glance. Tiles show the Robot ID number, current [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) number, current [Route](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) number, current voltage and the current state of the [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots).
 
 Image: Robot Tiles
 
@@ -9,7 +9,7 @@ Image: Robot Tiles
 ***
 
 ## Popout Menu
-If Logged in one may Right click to open a popout menu for the clicked Robot. This menu currently holds 7 Options all of which with its own function. 
+If Logged in the user may Right click to open a menu for the selected Robot with the following operations:
 
 "Go"           - Sends the Robot a go.
 
@@ -19,11 +19,11 @@ If Logged in one may Right click to open a popout menu for the clicked Robot. Th
 
 "Take Offline" - Takes the Robot offline.
 
-"Show Logs"    - Shows the Logs of the Robot 
+"Show Logs"    - Shows the Robot information, Cycle information, and status logs of the Robot 
 
 "Rename"       - Renames the Robot.
 
-"Remove"       - Removes the Robot Tile.
+"Remove"       - Removes the Robot Tile from the list. Will reappear if the robot is not physically turned off.
 
 ![RobotTilePopout](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/8fe75cdb-55b1-4932-9357-7130a32adb48)
 
