@@ -3,7 +3,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 Botway has a variety of menus. Listed below are links to pages for each menu available as well as a basic description of the elements of each menu.
 
 ### [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
-This is ALWAYS located at the very top of Botway. and contains the following:
+This is ALWAYS located at the very top of Botway. It contains the following:
 - [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files)
 - [Help](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Help)
 - [Display Tab Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#DisplayTabBar)
@@ -12,7 +12,7 @@ This is ALWAYS located at the very top of Botway. and contains the following:
 ***
 
 ### [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
-The Dashboard Tab is a main window in Botway. Either the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) or the [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor) tabs are the main portion of the display. The [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) Tab contains the following: 
+The Dashboard Tab is a main window in Botway. The [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) Tab contains the following: 
 - [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles)
 - [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
 - [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log)
@@ -28,7 +28,7 @@ Image:
 ***
 
 ### [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
-The [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor) Tab serves as a useful debugging tool and shows all currently connected devices and robots. The monitor window is opened from the "help" menu in the toolbar as of BotWay version 2.5.0 or later. It contains the following:
+The [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor) Tab serves as a useful debugging tool and shows all currently connected devices and robots. The monitor window is opened from the "help" menu in the toolbar. It contains the following:
 - Robot and Device Info
 - Message Board
 
@@ -39,7 +39,7 @@ Image:
 ***
 
 ### [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
-The Login menu is accessed under [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). You can login by selecting an Access level and then typing in that access levels password. The [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login) menu will change to Logout when you are logged in. If you are not logged in as either Admin or Operator you will be a Monitor only.
+The Login menu is accessed under [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). You can login by selecting an Access level and then typing in that access level's password. The [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login) menu will change to Logout when you are logged in. If you are not logged in as either Admin or Operator you will be a Monitor only.
 
 Image: 
 
