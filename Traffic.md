@@ -11,18 +11,21 @@ BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) c
     * Double-click on the Tag that you want to become a Traffic Stop.
                 
     Image: Entering Traffic Mode for a Tag
-![BWMapTrafficStart Shadow](https://user-images.githubusercontent.com/90463213/160252677-dc9ecd81-c8cd-40f7-a4aa-31a2d26a6a73.png)
+    
+    ![Trafic STop CReation step 1](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/da45f26c-a3f3-4752-a316-02486c6a1a00)
 
     * Double-click on any Tags that are to be in the Locklist for the highlighted Red Tag. These tags will show their Tag in a highlighted Blue.
                 
     Image: Add a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to the Locklist
-    ![BW Traffic Add Shadow](https://user-images.githubusercontent.com/90463213/160253038-0783b137-b6bd-41e7-be5c-29d6bb0668c9.png)
+   
+    ![Traffic STop CReation Step 2](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a1901bc2-76a6-4e5a-bb2f-d1e5deecb71d)
            
     * Double-click on the highlighted Red Tag again to complete the assignment. This will exit Traffic Mode and remove the highlights.
 
     Image: Exit Traffic Mode and see the New Traffic Stop
-    ![BW traffic New Shadow](https://user-images.githubusercontent.com/90463213/160253120-e0394efe-69b1-494a-92b8-f3f09115e2ac.png)
-           
+    
+    ![Traffic Stop Creation Step 3](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/71c2fc72-e90a-4275-a599-27118f8f628b)
+ 
     Image: Traffic Status showing a new Traffic Stop
 
     ![BW Traffic Status New Example Shadow](https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png)
