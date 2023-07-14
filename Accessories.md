@@ -62,6 +62,6 @@ Image:
 ***
 
 ### Lora Accessories
-
-
+If Wi-Fi is not a viable option for using RGGI accessories, LoRa gateways can be used instead. These are an alternative to Wi-Fi for wireless communication between devices and BotWay.
+[Link to Device Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/LoRa-Based-Devices)
 
