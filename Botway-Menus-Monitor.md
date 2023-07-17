@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
 ## Summary
-The [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor) Tab serves as a useful debugging tool and shows all currently connected devices and robots. It has two panels: Robot/Device Info and the BotWay Monitor Log. This Monitor Tab can be disabled from the [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu by Admin users.
+The [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor) Tab serves as a useful debugging tool and shows all currently connected devices and robots. It has two panels: Robot/Device Info and the BotWay Monitor Log. This Monitor Tab can be disabled from the [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu by Admin users. The monitor window can be viewed by opening it from the settings menu.
 
 Image: 
 
