@@ -23,3 +23,4 @@ When signed in as an admin, the user may adjust several parameters of BotWay wit
 * [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
 * [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
 * [Dynamic Routing/ASAR]()
+* [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)
