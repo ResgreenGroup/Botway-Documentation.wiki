@@ -24,22 +24,11 @@
 
 ***
 
-### [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
-
-***
-
-### [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
-
-***
-
 ### [Dynamic Routing](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Routing)
 
 ***
 
 ### [Archiving](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Archiving)
-
-***
-### [Customization](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customization)
 
 ***
 
@@ -78,14 +67,6 @@
   * [Checking Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#CheckingTraffic)
   * [Best Practices](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#BestPractices)
 </details>
-
-***
-
-### [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
-
-***
-
-### [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
 
 ***
 
