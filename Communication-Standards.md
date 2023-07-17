@@ -59,21 +59,22 @@ messaging versions in this guide.
 
 - BotWay begins publishing to the **time** topic at a rate set in the botWays.properties file (defaults to 1000ms).
 
-- Client connects to the MQTT broker and subscribes the **time** topic.
+- Client connects to the MQTT broker and subscribes to the **time** topic.
 
 - Client publishes an **identityReport** message and subscribes to its own **action** topic
 
-- All clients shall republish their **identityReport** message whenever a new Instance is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
+- All clients shall republish their **identityReport** message whenever a new **Instance** is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
 
-- BotWay receives an **identityReport** message, registers the device and subscribes to that device’s **statusReport** topic. The statusReport topic is used to provide status and state information to BotWay. 
+- BotWay receives an **identityReport** message, registers the client and subscribes to that client’s **statusReport** topic. The statusReport topic is used to provide status and state information to BotWay. 
 
-- All robots will send a statusReport whenever a significant event occurs (such as a state change or error). 
+- All clients will send a **statusReport** whenever a significant event occurs (such as a state change or error). 
 
-- If BotWay has not received a statusReport from a robot in a set amount of time (see <heartBeatRate>), BotWay will publish a "HB" type action topic to the robot. All robots shall send a statusReport upon receiving a “heartbeat” message from BotWay.** 
+- All clients will send a **statusReport** whenever they receive a Heartbeat message. 
 
-- Devices may send two types of status reports. Devices can set the operational state of a status report to "Signaling" whenever something is done to the device like having a button pushed. To confirm that BotWay has received a “Signaling” message, BotWay will send an “Ack” action message after receiving the “Signaling” statusReport. If the device does not receive an “Ack” from BotWay after sending a “Signaling” message, the device should resend the message.
+- If BotWay has not received a **statusReport** from a robot in a set amount of time, BotWay will publish a Heartbeat to the robot.
 
-<!--To distinguish statusReport types received from different devices, the device will use operationalState = “Signaling” when a signal event has occurred. -->
+- Device type clients may send two types of status reports. The first type is the standard **statusReport** where the operationalState is set to "IDLE". 
+ When a devices wants to inform BotWay that an action has taken place (such as a button press for a button device), the device will send a statusReport  whith an operationalState = "SIGNALING". To confirm that BotWay has received a “Signaling” message, BotWay will "reply" by publishing an “Ack” action message. If the device does not receive an “Ack” from BotWay after sending a “Signaling” message, the device should resend the message.  _This does not apply to robot type clients._
 
 - BotWay treats any communications from a robot or device that are not status reports or identity reports as confirmation that the device or robot is on, connected, and working. This resets the timer for sending a heartbeat to a client.
 
