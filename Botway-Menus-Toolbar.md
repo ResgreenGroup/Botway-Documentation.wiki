@@ -4,7 +4,8 @@ Botway's [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Bo
 
 Image:
 
-![BWToolbar Shadow](https://user-images.githubusercontent.com/90463213/160254408-84941072-ee0a-44df-bb29-b4d9b8eb5d8f.png)
+![ToolBar New](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a35c9990-228a-4bad-886f-f6416f9a88c8)
+
 ***
 
 ### <a name="Files">Files</a>
@@ -12,11 +13,12 @@ Files contains access to the [Login Menu](https://github.com/ResgreenGroup/Botwa
 
 Image: While Logged In
 
-![BQ Files LoggedIn Shadow](https://user-images.githubusercontent.com/90463213/160255241-f2647c73-166b-451d-b4a3-24a62108ad71.png)
+![File Logged in](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/3306c431-952e-49da-a77b-818110ecbd8a)
 
 Image: While Logged Out
 
-![BQ Files LoggedOut Shadow](https://user-images.githubusercontent.com/90463213/160255247-0085a264-17b7-441b-949f-1cddc7c9fddc.png)
+![File Logged out](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/2573b1c8-b019-41f1-9b35-29e6122c13b8)
+
 ***
 
 ### <a name="Help">Help</a>
@@ -24,7 +26,8 @@ Help contains access to the About Page, a link to the Wiki, and the monitor can 
 
 Image:
 
-![BW Help Shadow](https://user-images.githubusercontent.com/90463213/160255402-c502ca50-d02c-4063-bd04-b508cc26fecf.png)
+![Help Menu New](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/6761b845-a90e-4350-b326-d46c1cba301e)
+
 ***
 
 <!--### <a name="DisplayTabBar">Display Tab Bar</a>
