@@ -1,4 +1,4 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[]()->[Buttons]()
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)->[Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)
 
 ## Summary
 The "Edit Buttons" button on the toolbar allows for Buttons to be configured to preform actions within BotWay
