@@ -55,8 +55,6 @@ messaging versions in this guide.
 
 - BotWay publishes a new value to the **Instance** topic.
 
-- All clients, upon start up, shall attempt to connect to BotWay. All clients shall attempt to reconnect to BotWay whenever a new Instance is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
-
 - BotWay subscribes to the **identityReport** topic. This topic is published by each robot or device that wants to connect to BotWay.
 
 - BotWay begins publishing to the **time** topic at a rate set in the botWays.properties file (defaults to 1000ms).
@@ -64,6 +62,8 @@ messaging versions in this guide.
 - Client connects to the MQTT broker and subscribes the **time** topic.
 
 - Client publishes an **identityReport** message and subscribes to its own **action** topic
+
+- All clients shall republish their **identityReport** message whenever a new Instance is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
 
 - BotWay receives an **identityReport** message, registers the device and subscribes to that device’s **statusReport** topic. The statusReport topic is used to provide status and state information to BotWay. **All robots will send a statusReport whenever a significant event occurs (such as an error). Additionally, all robots shall send a statusReport upon receiving a “heartbeat” message from BotWay.** 
 
