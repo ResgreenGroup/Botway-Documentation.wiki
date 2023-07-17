@@ -65,7 +65,11 @@ messaging versions in this guide.
 
 - All clients shall republish their **identityReport** message whenever a new Instance is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
 
-- BotWay receives an **identityReport** message, registers the device and subscribes to that device’s **statusReport** topic. The statusReport topic is used to provide status and state information to BotWay. **All robots will send a statusReport whenever a significant event occurs (such as an error). Additionally, all robots shall send a statusReport upon receiving a “heartbeat” message from BotWay.** 
+- BotWay receives an **identityReport** message, registers the device and subscribes to that device’s **statusReport** topic. The statusReport topic is used to provide status and state information to BotWay. 
+
+- All robots will send a statusReport whenever a significant event occurs (such as a state change or error). 
+
+- If BotWay has not received a statusReport from a robot in a set amount of time (see <heartBeatRate>), BotWay will publish a "HB" type action topic to the robot. All robots shall send a statusReport upon receiving a “heartbeat” message from BotWay.** 
 
 - Devices may send two types of status reports. Devices can set the operational state of a status report to "Signaling" whenever something is done to the device like having a button pushed. To confirm that BotWay has received a “Signaling” message, BotWay will send an “Ack” action message after receiving the “Signaling” statusReport. If the device does not receive an “Ack” from BotWay after sending a “Signaling” message, the device should resend the message.
 
