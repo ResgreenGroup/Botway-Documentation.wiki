@@ -53,9 +53,9 @@ messaging versions in this guide.
 
 - BotWay starts up and connects to the MQTT broker.
 
-- BotWay publishes to the **Instance** topic once whenever it starts up.
+- BotWay publishes a new value to the **Instance** topic.
 
-- All clients shall attempt to reconnect to BotWay whenever a new Instance is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
+- All clients shall attempt to connect to BotWay aty start up or whenever a new Instance is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
 
 - BotWay subscribes to the **identityReport** topic. This topic is published by each robot or device that wants to connect to BotWay.
 
