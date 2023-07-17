@@ -2,7 +2,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ### <a name="MapDisplay" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display">Map Display</a>
 The Map Display shows the current map, all undocked [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and allows access to most of the windows an operator will ever need. The Map Display is broken up into the following areas of interest:
 * <a name="MapDisplayToolbar">Map Display Toolbar</a>
-    * The Map Display Toolbar contains controls for creating, editing and deleting [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). It also contains access to the edit menus for [Buttons](*), [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) and [Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles). Items on the toolbar are restricted to Admins only. In order to enable editing you must click the "Edit" Button. While in edit mode, the toolbar will change as shown below:
+    * The Map Display Toolbar contains controls for creating, editing and deleting [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). It also contains access to the edit menus for [Buttons](), [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) and [Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles). Items on the toolbar are restricted to Admins only. In order to enable editing, click the "Edit" Button. While in edit mode, the toolbar will change as shown below:
     * Image: Run Mode
 ![BotWayMapMenuScreen](https://user-images.githubusercontent.com/90463213/203343822-37dfb276-ba31-498e-bdf9-05efb5948920.png)
 
@@ -12,12 +12,10 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
 
         * Edit
             * The Edit button enables Edit Mode.
-            * The "Go" and "Set Route" buttons on the status display will not be clickable when in edit mode.
+            * When in edit mode, the Admin will be unable to send robots a "go" or a "set route" command from the menu accessed by right-clicking a robot tile.
             * When you are in Edit Mode the button will change to "Save".
-            * The Edit button will be "Greyed-Out" unless you are logged in as Admin.
         * Cancel
             * The "Cancel" button removes any changes made while in Edit Mode and exits out of edit mode. 
-            * This is "Greyed-Out" unless the user is currently in Edit Mode.
         * Show Dock
             * The Show Dock checkbox shows or hides the [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) dock. 
             * The Dock is located on the left side of the Map and holds any Tags not placed on the Map.
@@ -26,14 +24,12 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
             
              ![BW Show Dock Shadow](https://user-images.githubusercontent.com/90463213/160256628-661b115b-d790-40c9-88c4-2d645faceece.png)
 
-            * This is normally "Greyed-Out" unless the user is currently in Edit Mode.
         * Zoom
             * The Zoom Selector changes the size of all tag icons on the Map. It does not increase the size of the tag ID. 
             * Changing the Zoom does NOT affect the position of a Tag, only the size of the icon.
             * Image: Zoom Selector
    
             ![BW Zoom Selector Shadow](https://user-images.githubusercontent.com/90463213/160256684-104b2810-0a41-419f-99f1-7aabed966ca2.png)
-            * This is normally "Greyed-Out" unless the user is currently in Edit Mode.
         * Add Tags
             * The "Add Tags" button opens a dialog box to enter new tag numbers. 
             * Tags can be added individually, comma separated or using multiple lines. example below:
@@ -41,7 +37,6 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
 
             
             ![BW Add Tag Shadow](https://user-images.githubusercontent.com/90463213/160256770-f156183f-f39c-424e-a12f-02c45a59a55e.png)
-            * This is normally "Greyed-Out" unless the user is currently in Edit Mode.
         * Remove Tags
             * The "Remove Tags" button opens a dialog box to enter tag numbers to remove. 
             * Tags can be removed individually, comma separated or using multiple lines. example below:
@@ -49,7 +44,6 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
 
             
             ![BW Remove Tags Shadow](https://user-images.githubusercontent.com/90463213/160256854-26b95d56-eb15-4403-90ab-b8d6eaf9b3b3.png)
-            * This is normally "Greyed-Out" unless the user is currently in Edit Mode.
         * Special Menus
             * There are 4 Edit buttons on the Map Display Toolbar. Each one opens a configuration dialog that allows for advanced modifications to workflow and metrics. For more information visit the individual pages.
 
@@ -63,22 +57,19 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
             * Edit Buttons
                 * Edit Buttons opens the [Button Configuration Dialog](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu).
                 * More information about the Button Configuration Dialog is available on it's specific page.
-                * This is normally "Greyed-Out" unless you are currently in Edit Mode.
             * Edit Triggers
                 * The "Edit Triggers" button opens the Trigger Configuration Dialog.
                 * Instructions for creating and editing triggers are available on the [Triggers Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers).
-                * This is normally "Greyed-Out" unless the user is currently in Edit Mode.
             * Edit Cycle Definitions
                 * Edit Cycle Definitions opens the Cycle Configuration Dialog.
                 * Instructions for creating and using cycles are on the [Cycles page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles).
-                * This is normally "Greyed-Out" unless the user is currently in Edit Mode.
 * Map Display Area
     * The Map Display Area shows the map, tags and currently active robots :
     * Map
         * The Map is a background image that tags are displayed over.
         * Your Map should be an accurate representation of your floor layout from a top-down perspective.
-            * View a guide [here](#) on how to create a map from an existing blueprint.
-            * View a guide [here](#) on how to create a map from scratch.
+            * View a guide [here]() on how to create a map from an existing blueprint.
+            * View a guide [here]() on how to create a map from scratch.
         * You can change the Map image in [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) while logged in as Admin.
         * Image: Example Map Image. NOTE: This example has a white background. You can use a transparent background for your map.
         
