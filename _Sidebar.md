@@ -59,7 +59,7 @@
 
 ***
 
-### [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
+<!--### [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
 <details>
   <summary>More</summary>
 
@@ -68,7 +68,7 @@
   * [Best Practices](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#BestPractices)
 </details>
 
-***
+***-->
 
 ### [Communication Standards](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
 <details>
