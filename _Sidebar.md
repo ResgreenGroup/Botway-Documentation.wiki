@@ -24,11 +24,11 @@
 
 ***
 
-### [Dynamic Routing](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Routing)
+[Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)
 
 ***
 
-### [Archiving](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Archiving)
+### [Dynamic Routing](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Routing)
 
 ***
 
