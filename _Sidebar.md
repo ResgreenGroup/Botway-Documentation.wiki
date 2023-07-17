@@ -16,7 +16,7 @@
       * [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log)
       * [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue)
       * [ASAR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR)
-      *  [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
+      * [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
    * [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
    * [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
    * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
@@ -25,6 +25,19 @@
 ***
 
 ### [Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)
+<details>
+  <summary>More</summary>
+
+  * [Archiving](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Archiving)
+  * [Customization](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customization)
+  * [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
+  * [Dynamic Routing](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Routing)
+  * [Edit Mode](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway)
+  * [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
+  * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
+  * [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
+  * [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
+</details>
 
 ***
 
