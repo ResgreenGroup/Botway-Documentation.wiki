@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
 ## Summary
-The [Dashboard Tab](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) contains the Map, Status Logs, Error Logs, Job Queue, Traffic Status and more. Most users will use the Dashboard for everything they need to do in Botway. 
+The [Dashboard Tab](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) contains the Map, Status Logs, Job Queue, Traffic Status and more. Most users will use the Dashboard for everything they need to do in Botway. 
 
 Image:
 ![main](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/8c48f145-9070-4a11-b4d6-0432bc026372)
@@ -30,7 +30,7 @@ Image:
 ***-->
 
 ### <a name="RobotTiles" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles">Robot Tiles</a>
-Every [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) connected to Botway will have a Tile on the left side of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard). Tiles show basic status about the robot at a glance. Tiles are selectable. The currently selected tile also controls the data source for the [Status Bar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusBar), [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#StatusLog) and [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#ErrorLog). 
+Every [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) connected to Botway will have a Tile on the left side of the [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard). Tiles show basic status about the robot including battery level, route number, tag number, and current status. In the robot tiles, the user may select a second tab that takes them to a similar menu for devices only. Right-clicking on a tile while logged in as an admin will allow the admin to access a [menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles) that interacts with the robot or device. 
 
 Image: Robot Tiles
 
@@ -53,7 +53,7 @@ Image: Map Display (Several Vehicles)
 ***
 
 ### <a name="StatusLog" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log">Status Log</a>
-The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log) shows the previous status messages received for the currently selected [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) from the [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard#RobotTiles). The number of lines to show in the Status Log can be changed via the [Settings Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings).
+The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log) shows the history of the selected robot in the form of status messages. These messages are sent on every tag read, error notification, power-on, and status change. The status log is opened from the robot tiles when logged in as an admin. The number of lines to show in the Status Log can be changed in the [Settings Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings).
 
 Image: Status Log
 
@@ -71,9 +71,9 @@ Image: Error Log Example
 ***
 
 ### <a name="Job Queue" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">Job Queue</a>
-The Job Queue lists all of the queued Jobs that BotWay is waiting to send out to vehicles. Job queues rely on tags called stations to assign their jobs to robots. Jobs can be manually added/deleted from the queue with the GUI or Jobs can be added with [Pushbuttons]() or [Foot Pedals](). Visit the [Job Queue page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue#the-job-queue) to learn about the new method of initializing job queues
+The Job Queue lists all of the queued Jobs that BotWay is waiting to send out to vehicles. Job queues rely on tags called stations to assign their jobs to robots. Jobs can be manually added/deleted from the queue with the add button in the job queue GUI or Jobs can be added with [Pushbuttons]() or [Foot Pedals]() that have the "Job Add" action assigned. Visit the [Job Queue page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue#the-job-queue) to learn about the new method of initializing job queues
 
-Image: Job Queue for BotWay version 2.5.0 or later.
+Image: Job Queue 
 
 ![JobQueue2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/856a5e56-c863-4a8c-9a3f-0cc396b3af62)
 
@@ -88,7 +88,7 @@ Image: ASAR Panel
 ***
 
 ### <a name="TrafficStatus" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status">Traffic Status</a>
-All [Traffic Stops]() are displayed in the Traffic Status Table of the Dashboard. The first column labeled "Tag" is the [Tag]() number of a [Traffic Stop](). The additional columns are the [Tags]() that are dependents of the stop.
+All [Traffic Stops]() are displayed in the Traffic Status Table of the Dashboard. The first column labeled "Tag" is the [Tag]() number of a particular [Traffic Stop](). Any cells to the right of a traffic stop in this section are dependent tags in locklist of the traffic stop. 
 
 Image: Traffic Status
 
