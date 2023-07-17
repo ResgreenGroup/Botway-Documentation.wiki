@@ -55,7 +55,7 @@ messaging versions in this guide.
 
 - BotWay publishes to the **Instance** topic once whenever it starts up.
 
-- Any client subscribed to **Instance** attempts to reconnect to BotWay whenever **Instance** receives a new publication and updates.
+- All clients shall attempt to reconnect to BotWay whenever a new Instance is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
 
 - BotWay subscribes to the **identityReport** topic. This topic is published by each robot or device that wants to connect to BotWay.
 
