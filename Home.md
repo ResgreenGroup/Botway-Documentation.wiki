@@ -19,6 +19,6 @@ If you would like more information about our products, please visit resgreengrou
 - [Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)
 - [BotWay Interface](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
 - [Communications](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
-- [Customizing BotWay]()
+- [Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)
 - [RGGI Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 - [Tutorials](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials)
