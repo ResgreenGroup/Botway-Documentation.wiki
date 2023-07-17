@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
 ## Summary
-The Login menu is accessed under [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). You can login by selecting an Access level and then typing in that access levels password. The [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login) menu will change to Logout when you are logged in. If you are not logged in as either Admin or Operator you will be a Monitor only.
+The Login menu is accessed under [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). By default, the user will be a monitor-only user when BotWay is opened. There are 2 roles that can be signed into: Operator and Admin. The [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login) menu will change to Logout when you are logged in. 
 
 Image: 
 
