@@ -76,12 +76,6 @@ messaging versions in this guide.
 - Device type clients may send two types of status reports. The first type is the standard **statusReport** where the operationalState is set to "IDLE". 
  When a devices wants to inform BotWay that an action has taken place (such as a button press for a button device), the device will send a statusReport  whith an operationalState = "SIGNALING". To confirm that BotWay has received a “Signaling” message, BotWay will "reply" by publishing an “Ack” action message. If the device does not receive an “Ack” from BotWay after sending a “Signaling” message, the device should resend the message.  _This does not apply to robot type clients._
 
-- BotWay treats any communications from a robot or device that are not status reports or identity reports as confirmation that the device or robot is on, connected, and working. This resets the timer for sending a heartbeat to a client.
-
-- If a Robot or device fails to communicate to BotWay for longer than 30 seconds, BotWay begins publishing heartbeat **action** messages to the silent Robot or device. This time is customizable in botway properties.xml.
-
-- Each device replies to the heartbeat with a **statusReport** message.
-
 - BotWay processes the **statusReport** message and updates all affected logic.
 
 - If BotWay does not receive **statusReport** messages in response to heartbeats, it displays a comms loss error for that robot or device
