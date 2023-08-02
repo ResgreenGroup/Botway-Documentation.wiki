@@ -61,7 +61,7 @@ messaging versions in this guide.
 
 - Client connects to the MQTT broker and subscribes to the **time** topic.
 
-- Client publishes an **identityReport** message and subscribes to its own **action** topic
+- Client publishes an **identityReport** message and subscribes to its own **action** topic.
 
 - All clients shall republish their **identityReport** message whenever a new **Instance** is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
 
@@ -78,11 +78,11 @@ messaging versions in this guide.
 
 - BotWay processes the **statusReport** message and updates all affected logic.
 
-- If BotWay does not receive **statusReport** messages in response to heartbeats, it displays a comms loss error for that robot or device
+- If BotWay does not receive **statusReport** messages in response to heartbeats, it displays a comms loss error for that robot or device.
 
 **Additional for tag reading robots:**
 
-- Robot sends a **tagRead** message to BotWay.
+- Robot sends a **tagRead** message to BotWay whenever it reads a new RFID tag.
 
 - BotWay receives the **tagRead** message and responds by sending an **action** message of type=“**Cmd**”.
 
@@ -96,9 +96,9 @@ messaging versions in this guide.
 
 - BotWay processes the **statusReport** message and updates all affected logic.
 
-**<u>Message Topic Details and Examples</u>**
+## Message Topic Details and Examples
 
-**<u>identityReport Topic</u>** (sent from robot)
+**identityReport Topic** (sent from robot)
 
 When BotWay starts, it will connect to the MQTT broker and subscribe to
 the **identityReport** topic. This topic is published by each robot that
