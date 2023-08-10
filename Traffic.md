@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[BotWay Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)->[Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)->[Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
 ## Summary
-BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) can be transformed into a Traffic Stop with a few simple clicks. Traffic occurs when multiple robots have their paths of travel intersect. In situations where 2 AGVs meet without traffic, they may become gridlocked or bumper stopped. A traffic stop is a Tag that has special status in BotWay and aids in smooth operation of multiple vehicles. When an operator creates a traffic stop in BotWay, they must create a list of dependent tags called a locklist. This list is added to the traffic status display.  When a Robot arrives at a traffic stop, BotWay will stop the robot and check every tag in the locklist associated with that traffic stop. If there is a robot located at any tag on the locklist, then the robot stopped at the traffic stop will be prevented from proceeding until there are no tags in the locklist with robots at them. 
+Any BotWay [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) can be transformed into a Traffic Stop. Traffic occurs when multiple robots have their paths of travel intersect. In situations where 2 AGVs meet without traffic, they may become gridlocked or bumper stopped. A traffic stop is a Tag that has special status in BotWay and aids in smooth operation of multiple vehicles. When an operator creates a traffic stop in BotWay, they must create a list of dependent tags called a locklist. This list is added to the traffic status display on the dashboard.  When a Robot arrives at a traffic stop, BotWay will stop the robot and check every tag in the locklist associated with that traffic stop. If there is a robot located at any tag on the locklist, then the robot stopped at the traffic stop will be prevented from proceeding until there are no tags in the locklist with robots at them. 
 
 ### <a name="Creating a New Traffic Stop" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic">Creating a new Traffic Stop</a>
 * You can create Traffic Stops by double-clicking on any active [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) on the map while in Edit Mode.
@@ -14,7 +14,7 @@ BotWay [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) c
     
     ![Trafic STop CReation step 1](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/da45f26c-a3f3-4752-a316-02486c6a1a00)
 
-    * Double-click on any Tags that are to be in the Locklist for the highlighted Red Tag. These tags will show their Tag in a highlighted Blue.
+    * Double-click on any Tags that are to be included in the Locklist for the highlighted Red Tag. These tags will show their Tag highlighted in Blue.
                 
     Image: Add a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to the Locklist
    
