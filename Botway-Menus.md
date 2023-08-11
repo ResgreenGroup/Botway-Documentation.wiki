@@ -21,7 +21,7 @@ The Dashboard Tab is a main window in Botway. The [Dashboard](https://github.com
 
 Image:
 
-![BotWayMainScreen](https://user-images.githubusercontent.com/90463213/203331927-0f1bda5c-fc5e-4a33-b569-0928b48b6b75.png)
+![BotWay Dashboard 2 5 8](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/60e9f7f2-562d-4652-971f-6a1871b08274)
 
 ***
 
