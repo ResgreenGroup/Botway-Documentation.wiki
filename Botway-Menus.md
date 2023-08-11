@@ -13,8 +13,6 @@ This is ALWAYS located at the very top of Botway. It contains the following:
 The Dashboard Tab is a main window in Botway. The [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) Tab contains the following: 
 - [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles)
 - [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
-- [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log)
-- [Error Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Error-Log)
 - [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue)
 - [ASAR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR)
 - [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
@@ -25,7 +23,7 @@ Image:
 
 ***
 
-### [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
+<!--### [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
 The [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor) Tab serves as a useful debugging tool and shows all currently connected devices and robots. The monitor window is opened from the "help" menu in the toolbar. It contains the following:
 - Robot and Device Info
 - Message Board
@@ -58,5 +56,5 @@ Image:
 
 ![Settings](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/3b707107-451e-43a4-8c66-21e386af5b01)
 
-***
+***-->
 
