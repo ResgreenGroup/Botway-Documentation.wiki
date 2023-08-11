@@ -52,17 +52,15 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
              ![BotWayMapMenuEditButtonsScreen](https://user-images.githubusercontent.com/90463213/203345585-cf873826-dbe5-4781-9710-bb25a6550986.png)
             
             * Edit Routes
-                * Edit Routes open the [Route Editor Dialog](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes).
+                * Opens a table, similar in nature to a spreadsheet, that allows the user to change the composition of routes. The user can add or remove tags to a route or change the command sent from BotWay to a robot at a specific tag. Visit the [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) page for more specific information regarding route creation and usage.
 
             * Edit Buttons
-                * Edit Buttons opens the [Button Configuration Dialog](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu).
-                * More information about the Button Configuration Dialog is available on it's specific page.
+                * Opens a table that allows the user to add or remove commands tied to specific physical or virtual buttons. These allow users to interact with BotWay without needing to be at the computer that runs it. Visit the [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu) page for more specific information on creating and using button commands.
+
             * Edit Triggers
-                * The "Edit Triggers" button opens the Trigger Configuration Dialog.
-                * Instructions for creating and editing triggers are available on the [Triggers Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers).
+                * Opens a table that allows the user to initialize or delete supplemental actions. Triggers are usually how devices interact with robots. This table allows the user to create a Boolean condition based on physical properties of a robot or the track it travels on; some properties that may be used include any robots arriving at a tag, robot traffic status, specific robot conditions, and more. The language used to create the conditions is Java. Every trigger ever created is stored and BotWay checks all of them when it evaluates triggers. When a condition is tripped, BotWay sends a command to a target vehicle or device. This command can be customized as well. Visit the [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) Page for more specific information on creating and using triggers.
             * Edit Cycle Definitions
-                * Edit Cycle Definitions opens the Cycle Configuration Dialog.
-                * Instructions for creating and using cycles are on the [Cycles page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles).
+                * Opens a table that allows the user to declare or delete cycles. Cycles are used for data collection regarding time to complete a task, uptime percentage, and more. Cycles begin with a start tag and start route, and they end with an end tag and end route. This means that multiple routes and jobs can make up one cycle. The cycle metrics are tracked by robot and are accessed from the robot's status page. Visit the [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles) page for more specific information on creating and using cycles.
 * Map Display Area
     * The Map Display Area shows the map, tags and currently active robots :
     * Map
