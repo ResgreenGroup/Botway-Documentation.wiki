@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
 ## Summary
-Botway has a variety of menus. Listed below are links to pages for each menu available as well as a basic description of the elements of each menu. This page aims to give any user of BotWay a description of everything they see when they open BotWay.
+This page aims to give any user of BotWay a description of everything they see when they open BotWay. Botway has a variety of menus. Listed below are links to pages for each menu available as well as a basic description of the elements of each menu.
 
 ### [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
 This is ALWAYS located at the very top of Botway. It contains the following:
