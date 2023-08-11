@@ -5,7 +5,6 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ## Robot functionality
 
 ### Robot oscillates and wobbles on straightaway
-### 
 
 ## Robot Internals
 
