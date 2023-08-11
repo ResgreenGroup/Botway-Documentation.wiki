@@ -11,15 +11,15 @@ Image: Robot Tiles
 ## Popout Menu
 If Logged in the user may Right click to open a menu for the selected Robot with the following operations:
 
-"Go"           - Sends the Robot a go.
+"Go"           - Sends the Robot a "go" command.
 
-"Stop"         - Sends the Robot an immediate Stop.
+"Stop"         - Sends the Robot an immediate "Stop" command. "Stop" commands have the highest priority of any that the robot receives.
 
-"Set Route"    - Sets the robots Route.
+"Set Route"    - Sets the robot's Route.
 
 "Take Offline" - Takes the Robot offline.
 
-"Show Logs"    - Shows the Robot information, Cycle information, and status logs of the Robot 
+"Show Logs"    - Shows the Robot information, Cycle information, and status logs. 
 
 "Rename"       - Renames the Robot.
 
@@ -28,7 +28,7 @@ If Logged in the user may Right click to open a menu for the selected Robot with
 ![RobotTilePopout](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/8fe75cdb-55b1-4932-9357-7130a32adb48)
 
 
-## Robot Tiles
+<!--## Robot Tiles
 Image: Robot Tile Diagram
 
-![RobotTile](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a505b38-890d-4c11-9ca7-027257dc547a)
+![RobotTile](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a505b38-890d-4c11-9ca7-027257dc547a)-->
