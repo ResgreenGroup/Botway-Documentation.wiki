@@ -16,6 +16,7 @@ The Dashboard Tab is a main window in Botway. The [Dashboard](https://github.com
 - [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue)
 - [ASAR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR)
 - [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
+- [Information Banner]()
 
 Image:
 
