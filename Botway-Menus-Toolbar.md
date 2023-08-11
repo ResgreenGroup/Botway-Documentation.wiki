@@ -41,11 +41,27 @@ Image:
 ***
 
 ### <a name="Help">Help</a>
-Help contains access to the About Page, a link to the Wiki, and the monitor can be found here as well.
-
-Image:
 
 ![Help Menu New](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/6761b845-a90e-4350-b326-d46c1cba301e)
+
+Help contains access to the About Page, a link to the Wiki, and the monitor window. The "About BotWay" option opens a window that contains the BotWay version number and a link to RGGI's website. The "BotWay Wiki" option takes you to this wiki's homepage. The monitor option opens a separate window that contains the monitor. The Monitor is a debugging tool and shows all currently connected devices and robots. It contains the following:
+- Robot and Device Info
+- Message Board
+
+Image: Monitor window
+
+![Monitor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/1704978c-9e10-425a-a5fc-ee3454a824bf)
+
+The monitor window shows a staggering amount of information including, but not limited to:
+- any clients connected to BotWay.
+- Information in the botWayProperties.xml file like heartbeat rate, comms loss time and trigger check rate, usually in ms.
+- The host that BotWay connects to.
+- The topics that BotWay subscribes to.
+- Which archives information is being written to.
+- Which route data is published.
+- Any communications between BotWay and its clients including statusReports, Heartbeats, and more.
+
+The monitor can be customized with the toggles on the top of its message board to show or hide messages of a given type, denoted by the two characters between the timestamp and the message as well as next to the toggles themselves. The Monitor can also filter out all communications between itself and all but a single client by selecting a client in the list of all connected clients, then clicking the "filter" toggle. The monitor also has a feature to halt all messages by clicking the "pause" toggle. Messages will resume when the pause toggle is selected again. Finally, it has a built in feature to wipe away all the text in the message board and a built in copy button.
 
 ***
 
