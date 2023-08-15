@@ -17,15 +17,15 @@ This option allows the user to modify cosmetic options about the job queue. Firs
 
 ### <a name="Monitor Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Monitor Settings</a>
 
-This section allows the user to toggle whether the monitor can be displayed as well as choosing how many lines at a time can be stored on the monitor before they are deleted. The new number can be entered manually on the keyboard or incremented using the arrows embedded in the section.
+This section allows the user to toggle whether the monitor can be displayed as well as choosing how many lines at a time can be stored on the monitor before they are deleted. The lines shown on the monitor window may be removed from the monitor, but the monitor writes to an archive as well and that file keeps everything regardless of how many lines the user instructs the monitor to keep. The new number can be entered manually on the keyboard or incremented using the arrows embedded in the section.
 
 ### <a name="Log Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Log Settings</a>
 
-This section allows the user to decide how many lines can be stored in the error log and the status log before they are deleted. The number of lines can be entered using the keyboard or incremented using the embedded arrows.
+This section allows the user to decide how many lines can be stored in the the robots' status logs before they are deleted. The number of lines can be entered using the keyboard or incremented using the embedded arrows.
 
 ### <a name="Login Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Login Settings</a>
 
-This section allows the user to change the password used by administrators and operators. The password must be entered using the keyboard and confirmed. While the password is being changed, the settings menu cannot be closed until the password and its confirmation match.
+This section allows the user to change the passwords used by administrators and operators. The passwords must be entered using the keyboard and confirmed. While the password is being changed, the settings menu cannot be closed until the password and its confirmation match.
 
 ### <a name="ASAR Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">ASAR Settings</a>
 
