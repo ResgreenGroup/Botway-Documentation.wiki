@@ -72,13 +72,13 @@ Image: Job Queue
 
 ![JobQueue2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/856a5e56-c863-4a8c-9a3f-0cc396b3af62)
 
-***
+<!--***
 
 ### <a name="ASAR" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR">Automated Storage and Retrieval</a>
 
 Image: ASAR Panel
 
-![BotWayASARScreen](https://user-images.githubusercontent.com/90463213/203333936-1f95f38a-522f-4811-9e52-4b998adab44d.png)
+![BotWayASARScreen](https://user-images.githubusercontent.com/90463213/203333936-1f95f38a-522f-4811-9e52-4b998adab44d.png)-->
 
 ***
 
