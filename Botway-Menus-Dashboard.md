@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
 ## Summary
-The [Dashboard Tab](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) contains the Map, Status Logs, Job Queue, Traffic Status and more. Most users will use the Dashboard for everything they need to do in Botway. 
+The Dashboard contains the Map, Status Logs, Job Queue, Traffic Status and more. Most users will use the Dashboard for everything they need to do in Botway. 
 
 Image:
 ![main](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/8c48f145-9070-4a11-b4d6-0432bc026372)
@@ -50,14 +50,9 @@ Image: Map Display (No Active Vehicles)
 Image: Map Display (Several Vehicles)
 
 ![BotWayMapVehicles](https://user-images.githubusercontent.com/90463213/203339068-90d13940-6f15-4a33-afaf-46914a76d804.png)
-***
 
-### <a name="StatusLog" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log">Status Log</a>
-The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log) shows the history of the selected robot in the form of status messages. These messages are sent on every tag read, error notification, power-on, and status change. The status log is opened from the robot tiles when logged in as an admin. The number of lines to show in the Status Log can be changed in the [Settings Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings).
+<!--### <a name="StatusLog" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log">Status Log</a>-->
 
-Image: Status Log
-
-![RobotLogs](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/66df5b67-1da6-4e8a-9654-d138f337d73c)
 
 <!--***
 
