@@ -9,7 +9,7 @@ This opens a file browser that allows the user to change the image used as the l
 
 ### <a name="Map Image" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Map Image</a>
 
-This option opens a file browser that allows the user to upload a new image to BotWay of a specific track layout. This is for when the user wants to update the displayed set of tape to match the physical layout of the tape in the actual environment. The uploaded image DOES NOT NEED TO MATCH THE PHYSICAL LAYOUT for the software to work, but it is a nice visual aid. BotWay does not care about how a robot gets from one tag to another; it just keeps track of which tag the robot has most recently reported to it. The map images need to be generated externally first as this option only allows for uploading of images to BotWay. Furthermore, the colors of the Vehicle ID text and the Tag ID text can be changed here.
+This option allows the user to upload a new image to BotWay that appears in the map display. Images of the form .jpg, .png, and .bitmap are accepted. The image usually represents the physical layout of the working area that the robots travel through. Furthermore, the colors of the Vehicle ID text and the Tag ID text can be changed here.
 
 ### <a name="Job Queue Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Job Queue Settings</a>
 
