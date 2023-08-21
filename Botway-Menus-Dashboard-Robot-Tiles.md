@@ -32,8 +32,22 @@ Image: Status Log
 
 ![RobotLogs](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/66df5b67-1da6-4e8a-9654-d138f337d73c)
 
-
-<!--## Robot Tiles
-Image: Robot Tile Diagram
-
-![RobotTile](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a505b38-890d-4c11-9ca7-027257dc547a)-->
+* Status Report Table
+    * ID
+        * Is a count of the Status Report messages since BotWay got it's first connection from the Robot after BotWay starts.
+    * Time
+        * The time the Status Report was received in the format MMDDYYYY-THH:MM:SS
+    * Vehicle
+        * The Robot display name for the Robot that sent the Status Report.
+    * Job
+        * The job number associated with the actions the robot performed
+    * Route
+        * The current [Route](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) number the Robot at the time Status Report was received.
+    * Tag
+        * The current [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) number the Robot at the time Status Report was received.
+    * Battery
+        * The current Voltage of the Robot at the time Status Report was received.
+    * Status
+        * Represents the current [Operational State]() of the Robot at the time Status Report was received.
+    * Error
+        * Lists any error associated with the status report. This replaces the error log in BotWay versions 2.5.0 or later.
