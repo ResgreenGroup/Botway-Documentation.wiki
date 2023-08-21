@@ -39,7 +39,7 @@ Image: Robot Tiles
 ***
 
 ### <a name="MapDisplay" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display">Map Display</a>
-The [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display) shows the current map, all undocked [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and allows access to most of the windows an operator will ever need. The [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display) is broken up into the follow areas of interest:
+The Map Display shows the current map, all undocked [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and allows access to most of the windows an operator will ever need. The Map Display is broken up into the following areas of interest:
 * [Map Display Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayToolbar)
 * [Map Display Area](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display#MapDisplayArea)
 
@@ -66,7 +66,7 @@ Image: Error Log Example
 ***
 
 ### <a name="Job Queue" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">Job Queue</a>
-The Job Queue lists all of the queued Jobs that BotWay is waiting to send out to vehicles. Job queues rely on tags called stations to assign their jobs to robots. Jobs can be manually added/deleted from the queue with the add button in the job queue GUI or Jobs can be added with [Pushbuttons]() or [Foot Pedals]() that have the "Job Add" action assigned. Visit the [Job Queue page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue#the-job-queue) to learn about the new method of initializing job queues
+The Job Queue lists all of the waiting tasks that BotWay is waiting to send out to vehicles. Job queues rely on tags called stations to assign their jobs to robots. Jobs can be manually added from the queue with the add button in the job queue GUI or Jobs can be added with [Pushbuttons]() or [Foot Pedals]() that have the "Job Add" action assigned. Visit the [Job Queue page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue#the-job-queue) to learn about the new method of initializing job queues
 
 Image: Job Queue 
 
