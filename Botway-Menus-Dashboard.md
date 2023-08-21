@@ -66,7 +66,7 @@ Image: Error Log Example
 ***
 
 ### <a name="Job Queue" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">Job Queue</a>
-The Job Queue lists all of the waiting tasks that BotWay is waiting to send out to vehicles. Job queues rely on tags called stations to assign their jobs to robots. Jobs can be manually added from the queue with the add button in the job queue GUI or Jobs can be added with [Pushbuttons]() or [Foot Pedals]() that have the "Job Add" action assigned. Visit the [Job Queue page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue#the-job-queue) to learn about the new method of initializing job queues
+The Job Queue lists all of the requested tasks that BotWay is waiting to send out to vehicles. Job queues rely on tags called stations to assign their jobs to robots. Jobs can be manually added from the queue with the add button, deleted with the remove button, or pushed to the top of the queue with the "set priority" button in the job queue GUI; furthermore, Jobs can be added with [Pushbuttons]() or [Foot Pedals]() that have the "Job Add" action assigned. Visit the [Job Queue page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue#the-job-queue) to learn about the new method of initializing job queues
 
 Image: Job Queue 
 
@@ -83,7 +83,7 @@ Image: ASAR Panel
 ***
 
 ### <a name="TrafficStatus" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status">Traffic Status</a>
-All [Traffic Stops]() are displayed in the Traffic Status Table of the Dashboard. The first column labeled "Tag" is the [Tag]() number of a particular [Traffic Stop](). Any cells to the right of a traffic stop in this section are dependent tags in locklist of the traffic stop. 
+All [Traffic Stops]() are displayed in the Traffic Status Table of the Dashboard. The first column labeled "Tag" is the [Tag]() number of a particular [Traffic Stop](). Any cells to the right of a traffic stop in this section are dependent tags in locklist of the traffic stop. The traffic status menu will update in real time when BotWay is checking the locklist or when a robot has arrived at a tag in the traffic status menu.
 
 Image: Traffic Status
 
