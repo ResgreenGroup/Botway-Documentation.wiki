@@ -10,7 +10,7 @@ This is ALWAYS located at the very top of Botway. It contains the following:
 ***
 
 ### [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
-The Dashboard Tab is a main window in Botway. The [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) Tab contains the following: 
+The Dashboard is the main window in Botway. The [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard) contains the following: 
 - [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles)
 - [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
 - [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue)
@@ -18,7 +18,7 @@ The Dashboard Tab is a main window in Botway. The [Dashboard](https://github.com
 - [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
 - [Information Banner]()
 
-Image:
+Image: BotWay Main window containing the Toolbar and the Dashboard.
 
 ![BotWay Dashboard 2 5 8](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/60e9f7f2-562d-4652-971f-6a1871b08274)
 
