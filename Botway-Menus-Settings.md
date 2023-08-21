@@ -9,7 +9,7 @@ This opens a file browser that allows the user to change the image used as the l
 
 ### <a name="Map Image" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Map Image</a>
 
-This option allows the user to upload a new image to BotWay that appears in the map display. Images of the form .jpg, .png, and .bitmap are accepted. The image usually represents the physical layout of the working area that the robots travel through. Furthermore, the colors of the Vehicle ID text and the Tag ID text can be changed here.
+This option allows the user to upload a new image to BotWay that appears in the map display. The map must be created externally; this option only uploads an image. Images of the form .jpg, .png, and .bitmap are accepted. The image usually represents the physical layout of the working area that the robots travel through. Furthermore, the colors of the Vehicle ID text and the Tag ID text can be changed here.
 
 ### <a name="Job Queue Settings" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Job Queue Settings</a>
 
