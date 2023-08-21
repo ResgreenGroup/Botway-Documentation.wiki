@@ -17,7 +17,6 @@
       * [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue)
       * [ASAR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-ASAR)
       * [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
-   * [Monitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Monitor)
    * [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
    * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
 </details>
