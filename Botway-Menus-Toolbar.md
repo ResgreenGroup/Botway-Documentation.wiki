@@ -35,13 +35,13 @@ The Settings menu is accessed under the "Files" menu in the [Toolbar](https://gi
 - [Log Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Log-Settings)
 - [Login Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Login-Settings)
 
-Image:
+Image: Settings menu
 
 ![Settings](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/3b707107-451e-43a4-8c66-21e386af5b01)
 
 
 
-*** Settings menu
+*** 
 
 ### <a name="Help">Help</a>
 
