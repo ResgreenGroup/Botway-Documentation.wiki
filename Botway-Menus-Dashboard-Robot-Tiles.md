@@ -9,7 +9,7 @@ Image: Robot Tiles
 ***
 
 ## Popout Menu
-If Logged in the user may Right click to open a menu for the selected Robot with the following operations:
+If the user is logged in as an admin, they may Right click to open a menu for the selected Robot with the following operations:
 
 "Go"           - Sends the Robot a "go" command.
 
