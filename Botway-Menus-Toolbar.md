@@ -41,7 +41,7 @@ Image:
 
 
 
-***
+*** Settings menu
 
 ### <a name="Help">Help</a>
 
