@@ -2,7 +2,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ## Summary
 Botway's [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar) is located at the very TOP of the screen at all times. The Toolbar lets you select from [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) and [Help](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Help).
 
-Image:
+Image: BotWay Toolbar
 
 ![ToolBar New](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a35c9990-228a-4bad-886f-f6416f9a88c8)
 
@@ -11,7 +11,7 @@ Image:
 ### <a name="Files">Files</a>
 Files contains access to the Login Menu/Logout Button and the Settings Menu. When logging in, there are 3 different access levels: monitor, operator, and admin. Each access level has its own password. The Login menu will change to Logout when you are logged in.
 
-Image: 
+Image: Password Input Window
 
 ![Login](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/62ee5089-e8a2-464a-a65d-6eb697b37ba4)
 
@@ -27,7 +27,7 @@ Image: While Logged Out
 View our tutorial here: [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#AccessLevels)
 
 ### [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
-The [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu is accessed under [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). You can only access [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) while logged in as Admin. The [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu lets you edit the following:
+The Settings menu is accessed under the "Files" menu in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). You can only access Settings while logged in as an Admin. The Settings menu lets you edit the following:
 - [Logo Image](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Logo-Image)
 - [Map Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Map-Image)
 - [Job Queue Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Job-Queue-Settings)
