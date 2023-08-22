@@ -74,9 +74,10 @@ To distinguish similar tokens, such as a robot with name "120" from a tag with n
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
 | %T.145.IsOccupied% | True, False | Indicates whether or not a robot is at the tag | true |----- |
-| %T.145.Vehicle% | Text | Outputs the name of the robot that this tag. | V12 |
-| %T.145.Route% | Text | Outputs the route of the robot that is at this tag. | B1 |
+| %T.145.Vehicle%, %T.145.Robot%  | Text | Outputs the name of the robot that this tag. | V12 |
+| %T.145.Route%| Text | Outputs the route of the robot that is at this tag. | B1 |
 | %T.145.TrafficStatus% | UNOCCUPIED, OCCUPIED, LOCKED, WAITING | Outputs traffic status the tag. | WAITING |
+| %T.145.ArrivalStatus% | ARRIVED, AT, DEPARTED | the first time a robot reaches a tag, its arrival status is set to "arrived." The next update cycle sets its arrival status to "at." Robot's arrival status is set to "departed" if it is still "navigating" while its arrival status is set to "at."| ARRIVED |
 
 ### Button Tokens
 
@@ -89,11 +90,12 @@ To distinguish similar tokens, such as a robot with name "120" from a tag with n
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
-| %TIME% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : seconds  | 18:15:22 |
-| %BotWay.Version% | VX.X.X | Outputs BotWay Version. | V2.4.34 |
-| %JobQueue.Paused% | True, False | Outputs true if the job queue is paused and false otherwise | true |
-| %JobQueue.Count% | Number | Outputs the number of queued jobs. | 21 |
-| %ASAR.Status% | UNKNOWN, OK, EMPTY, FULL | Outputs state of storage spots for staging of material. Refer to [ASAR wiki page]() for what ASAR is. | EMPTY |
+| %Sys.TIME% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : seconds  | 18:15:22 |
+| %Sys.Version% | VX.X.X | Outputs BotWay Version. | V2.4.34 |
+| %queue.Paused% | True, False | Outputs true if the job queue is paused and false otherwise | true |
+| %queue.Count% | Number | Outputs the number of queued jobs. | 21 |
+| %Stage.Status% | UNKNOWN, OK, EMPTY, FULL | Outputs state of entire staging area for ASAR. | EMPTY |
+| %Stage.**Cell**.Status% | NONE, EMPTY, LHF, LHF_PALLET, LHF_FULL | Outputs state of storage spot **Cell** for staging of material. Refer to [ASAR wiki page]() for what ASAR is.  | LHF_FULL |
 
 
 ### Trigger Regular Expressions (Regex) Expressions
