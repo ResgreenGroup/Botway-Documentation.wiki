@@ -27,7 +27,7 @@ Every button configured in the "Buttons" configurator must be given a button typ
 
 ## Robot Release
    
-   Buttons with this type are intended for use in situations that do not utilize job queues. These buttons act as one instead; when pressed, this button will direct a robot waiting at the specified tag onto the specified route. Also, these buttons may be used to release robots that take jobs from a queue where the start status is set to "staged." <!--Change this to reflect how stations and queues affect target. Shouldn't this button apply to a queue instead of a single tag? And why does it have the option to change the route at all? The route is specified in the job already.-->
+   Buttons with this type have the simple function of releasing a robot from an indefinite hold by sending it a "go" command when the button is pressed. <!--are intended for use in situations that do not utilize job queues. These buttons act as one instead; when pressed, this button will direct a robot waiting at the specified tag onto the specified route. Also, these buttons may be used to release robots that take jobs from a queue where the start status is set to "staged." Change this to reflect how stations and queues affect target. Shouldn't this button apply to a queue instead of a single tag? And why does it have the option to change the route at all? The route is specified in the job already.-->
 
 ![JobRelease](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/28c1c892-0755-4ce7-b212-caa6025b1310)
 
