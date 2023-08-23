@@ -22,5 +22,5 @@ When signed in as an admin, the user may adjust several parameters of BotWay wit
 * [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
 * [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
 * [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
-* [Dynamic Routing/ASAR]()
+* [Dynamic Routing/ASAR](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Routing)
 * [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)
