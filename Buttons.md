@@ -59,7 +59,7 @@ Every button configured in the "Buttons" configurator must be given a button typ
 
 ## Job Status
 
-   exclusively used with the JobMonitor tablet extension of BotWay. See the [JObMonitor]() page for more details. <!--This application has a grid of buttons used to manage the state of a staging area. One of these needs to be created in BotWay for every tile in the JobMonitor and for every status change the user would like to be able to perform in that tile. RGGI only creates buttons that turn jobs from "staged" to "active" so they have one job status button per tile in their job monitor app. If the user would like to be able to change jobs to completed, queued or staged, then more buttons will need to be made per tile.-->
+   Exclusively used with the JobMonitor tablet extension of BotWay. See the [JobMonitor]() page for more details. <!--This application has a grid of buttons used to manage the state of a staging area. One of these needs to be created in BotWay for every tile in the JobMonitor and for every status change the user would like to be able to perform in that tile. RGGI only creates buttons that turn jobs from "staged" to "active" so they have one job status button per tile in their job monitor app. If the user would like to be able to change jobs to completed, queued or staged, then more buttons will need to be made per tile.-->
 
 ![JobStatus](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/22ffc2b6-e316-4de0-94a8-e43744396b13)
 
