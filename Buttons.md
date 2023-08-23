@@ -5,6 +5,8 @@ Buttons are peripheral devices set up to interact with BotWay and its connected 
 
 The "Edit Buttons" button on the toolbar allows for Buttons to be configured to perform actions within BotWay. 
 
+[Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Pushbutton-Foot-Pedal) to visit the accessories page about RGGI's Pushbuttons.
+
 ## Editing Through BotWay
 
 ![Buttons](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7c89c9f4-c3f0-4c0b-a348-314c86948216)
