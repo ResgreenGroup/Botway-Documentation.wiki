@@ -1,7 +1,7 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)->[Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
 
 ## Summary
-Routes represent a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). Each Tag physically placed in the robot's path will trigger BotWay to send that robot a command when the Tag is read. An example command can be found at the bottom of this page. A Tag can be used only once per route, but multiple routes can use the same Tag. Each route can have one unique command for the Tag. When an AGV or AMR arrives at a Tag location the current Route number is used to know which command to run for that Tag. Commands vary by [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) and are set in the "routeData.xml" file in the BotWay "data" folder or from the route editor in BotWay itself. Each Tag within a route must contain a robot type that matches any robot that can run that route and tag combination.
+Routes represent a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). Each Tag physically placed in the robot's path will trigger BotWay to send that robot a command when the Tag is read. An example command can be found at the bottom of this page. Tags can have multiple commands associated with them, and they can have different sets of commands in different routes. When an AGV or AMR arrives at a Tag location the current Route number is used to know which commands to run for that Tag. Commands vary by [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) as well and are set in the "routeData.xml" file in the BotWay "data" folder or from the route editor in BotWay itself. Each Tag within a route must contain a robot type that matches any robot that can run that route and tag combination.
 ## Editing Through BotWay
 
 ![Routes2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/956e9388-37d3-4545-9c81-2710ee497de6)
@@ -22,15 +22,15 @@ After logging in as an admin, click the "Edit Routes" Button to display an edita
 
 ![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
 
-* Within the editor, the user may navigate to the desired cell by using standard keyboard and mouse inputs. To edit a cell, start typing in the selected cell. After a cell has been edited, it will turn yellow. 
+* Cells can be edited by single or double clicking the cell. Single clicking the cell will delete everything currently in the cell and then write what the user types. Double clicking will bring up the cursor and allows for precise editing of existing text. Once a cell has been edited and the user selects another cell, the changed cell will turn yellow to let the user know it has been changed.
 
-* The "Insert Above" and "Insert Below" buttons will insert a single blank line above or below the current line. Inserted lines will require valid values for all columns in order to save; otherwise, the editor will display errors and prevent saving. 
+* The "Insert Above" and "Insert Below" buttons are used to create new rows. When these are pressed after a cell is selected, a new empty row will appear above or below the row containing the cell. These buttons can also be used to add multiple rows. When the user selects a group of cells, then presses one of these buttons, BotWay will insert a number of new rows equal to the number of rows that the user highlighted; If the user were to highlight a column of 17 cells then press the "Insert Below" button, then 17 blank rows will be inserted below the bottom-most entry in the highlighted column.
 
-* When pressing the Remove Row Button, the selected rows will be grayed out and no longer editable. Removed rows will be deleted after hitting the Save Button. Data will only be allowed to be saved if changes were made and no errors are present. 
+* The "Remove Row" Button is used to delete selected rows. Highlight cells in one or more rows then press this button to put them into a "To Be Deleted" state; the row will be grayed out and its row number will be highlighted in red. The row will not actually be deleted until the user hits the "Save" button in the route editor. Only the save button on the route editor must be selected to finalize a row deletion; the "cancel" button on the map display toolbar will not undo row deletion.
 
-* Errors are shown in the status bar at the bottom of the window; additionally, they will be colored light pink. Specific information about the error may be displayed by hovering over the light pink colored cell to display a message detailing the error.  
+* Errors are shown when the user types something into a cell in an unacceptable format; for example, the "delay" column only accepts integers between 0 and 10000 and any character other than a number will trigger an error. Errors are denoted by the cell turning light pink. The user will be unable to save the route editor while an error is present within it. Error information is also displayed on the bottom of the route editor dialogue window. Specific information about the error may be displayed by hovering over the light pink colored cell to display a message detailing the error.  
 
-* The Jump column is included for cases when the robot will pass over one tag multiple times when completing a task. Say a robot wants to pull into a station, drop off a cart, reverse out and return to its charging station. However, when it reverses, it sees a tag for a second time during the task. If the route is unchanged, then the robot would stop reversing and proceed back under the cart. If the route was changed when the robot dropped off the cart, then the robot may pass over the tag with a new command.
+* The Jump column is included for cases when the robot will pass over one tag multiple times when completing a task and needs different commands to be sent each time it passes over the tag. Say a robot wants to pull into a station, drop off a cart, reverse out and return to its charging station. However, when it reverses, it sees a tag for a second time during the task. If the route is unchanged, then the robot would stop reversing and proceed back under the cart. If the route was changed when the robot dropped off the cart, then the robot may pass over the tag with a new command.
 
 ## Manually Adding (XML)
 Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10.
@@ -65,7 +65,7 @@ Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 t
 </route>
 
 ```
-Using the same example Route 1A, one of its tags is displayed below for more precise scurtiny.
+Using the same example Route 1A, one of its tags is displayed below for more precise scrutiny.
 ```
 <route id="1A">
     <tag id="A2">
@@ -78,8 +78,8 @@ Using the same example Route 1A, one of its tags is displayed below for more pre
 
 ```
 
-* Route id represents the Route name. Routes can be Alphanumeric strings that are unique.
-* Tag id represents the Tag name. Tag names match the name of the Tags scanned by an AGV or by the waypoint names for an AMR. 
+* Route ID represents the Route name. Route names can be unique alphanumeric strings.
+* Tag ID represents the Tag name. Tag names match the name of the Tags scanned by an AGV or by the waypoint names for an AMR. 
 * Cmd is used to store the commands you want to send to a robot when that Route and Tag combination are sent to Botway via the robots [TagRead](#) topic.
-* The Pullbuddy tag is used to set the specific elements of the command that will be sent to any Pullbuddy that scans RFID Tag A2 while on Route 1A
-* You can have any robot's tag included in cmd. You can also stack commands to run in Sequential order with [Stacked Commands](#) and [Delayed Commands]
+* The Pullbuddy identifier is used to set the specific elements of the command that will be sent to any Pullbuddy that scans RFID Tag A2 while on Route 1A. There can be additional commands for this tag under different robot names. A tag can have unique instructions for each robot type that reads it
+* You can have any robot's type included in cmd. You can also stack commands to run in Sequential order with [Stacked Commands](#) and [Delayed Commands]
