@@ -1,7 +1,9 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)->[Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)
 
 ## Summary
-The "Edit Buttons" button on the toolbar allows for Buttons to be configured to perform actions within BotWay. Buttons are peripheral devices set up to interact with BotWay and its connected robots. Buttons can be configured to perform a variety of functions like adding a job, stopping all robots, or managing staging areas. Buttons are intended to be used by workers that need to interact with robots.
+Buttons are peripheral devices set up to interact with BotWay and its connected robots. Buttons can be configured to perform a variety of functions like adding a job, releasing a robot, or managing staging areas. Buttons are intended to be used by workers that need to interact with robots.
+
+The "Edit Buttons" button on the toolbar allows for Buttons to be configured to perform actions within BotWay. 
 
 ## Editing Through BotWay
 
