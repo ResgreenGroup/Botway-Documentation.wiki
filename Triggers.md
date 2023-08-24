@@ -6,17 +6,17 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 ### <a name= "How-to-Initialize-a-Trigger" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers">How to Initialize a Trigger</a>
 
-1. In the Toolbar of the Map Display, there is an "Edit Triggers" button. Clicking this will open a window called "Edit Triggers" that will display all created triggers and allow the user to create new triggers and delete or edit existing ones. In order to create a new trigger, click the "add" button in the top-left of the window. 
+1. In the Toolbar of the Map Display, there is an "Edit Triggers" button. Clicking this will open a dialogue window called "Edit Triggers" that will display all created triggers and allow the user to create new triggers and delete or edit existing ones. In order to create a new trigger, click the "Add" button in the top-left of the window. Once the "Add" button is clicked, the "Edit" button turns into the "Save" button.
 
 ![Triggers](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/bc51cd96-f7f7-48ff-8399-4ae6d709e4b5)
 
-2. First, the condition needs to be established; after clicking "add" the cursor will move to the input line next to the test button. In this line, the user will need to script conditions for the new trigger to activate using standard JAVA logic. Triggers always evaluate the condition to "True" or "False." When the condition evaluates to "True" the trigger is set off and the actions associated with it are performed. Usable Conditional operators are shown in the tables below.
+2. Each trigger has a condition and an effect. First, the condition needs to be established; after clicking "add" the cursor will move to the input line next to the upper test button. In this line, the user will need to input conditions for the new trigger to activate using standard JAVA logic. Triggers always evaluate the condition to "True" or "False." When the condition evaluates to "True" the trigger is set off and the actions associated with it are performed. Many aspects of BotWay are tokenized  for use in creating trigger conditions. Usable Conditional operators and tokens are shown in the tables below.
 
-3. The test button can be used before finalizing the conditions in order to see their output. Real-time changes to the physical environment may change the evaluation of the condition, so testing multiple times may be necessary. Once the evaluation behaves as desired, the trigger can be saved by selecting the "save" button on the top of the window.
+3. The upper test button can be used before finalizing the conditions in order to verify their functionality; this will evaluate the condition based on current BotWay conditions to True or False. Real-time changes to the physical environment may change the evaluation of the condition, so testing multiple times may be necessary. Once the evaluation behaves as desired, the trigger condition can be saved by selecting the "save" button on the top of the window.
 
 4. Now that the trigger is saved, its condition and ID number should appear in the top half of the page in the first table. The next step is to select this trigger and press the "add" button on the lower half of the page to add an Action. Each trigger can have one or more output actions associated with it. Once the "add" button is clicked the bottom-right table becomes editable. 
 
-5. In the bottom-right table there are six fields that require user input and they may be different for each device type. The first field is a dropdown menu for the device ID that the trigger acts upon. The second field is the type of action that the trigger tells the device to perform. The next four fields are called Data 1-4 and this is where the actual changes in output are encoded. These fields do different things for different devices: for example, for the wireless Stacklight the first three Data fields are for RGB values between 0 and 255 and the fourth field is for blinking status, while for the Scissorlift cart, Data 1 requires a value between 0 and 100 that indicates what percent of its maximum height to raise its platform to while the fields Data 2-4 do nothing. For RGGI devices, a full description of usable values for these fields can be found on their accessories wiki page.
+5. In the bottom-right table there are six fields that require user input and they may be different for each device type. The first field is a dropdown menu for the device ID that the trigger acts upon. The second field is the type of action that the trigger tells the device to perform. The next four fields are called Data 1-4 and this is where the actual changes in output are encoded. These fields do different things for different devices: for example, for the wireless Stacklight the first three Data fields are for RGB values between 0 and 255 and the fourth field is for blinking pattern, while for the Scissorlift cart, Data 1 requires a value between 0 and 100 that indicates what percent of its maximum height to raise its platform to while the fields Data 2-4 do nothing. For RGGI devices, a full description of usable values for these fields can be found on their accessories wiki page.
 
 6. Once the action table is filled, click the "save" button on the toolbar in the middle of the page. Steps 4-6 can be repeated many times for each created trigger to instruct changes in multiple devices when the trigger is activated. When the trigger is triggered, the associated actions are carried out sequentially in the order of their creation.
 
@@ -39,7 +39,7 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 | Operator | Description | Example | Evaluation |
 | ------ | ------ | ------ | ------ |
 | + | Addition | 1 + 2 | 3|
-| - | Subtraction | 10 - 4 | 7|
+| - | Subtraction | 10 - 4 | 6 |
 | / | Division | 6 / 5 | 1.2 |
 | % | Modulo -- remainder| 15 % 6 | 3 |
 
@@ -48,7 +48,7 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 When writing the conditions for a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by double percent symbols.  For example, if robot V1's route is needed for a trigger, the token %R.V1.Route% can be used. When the trigger is evaluated, the token, %R.V1.Route%, will be replaced with the actual route robot V1 is on at that time. The expression is then evaluated according to the logic of the trigger. 
 
-To distinguish similar tokens, such as a robot with name "120" from a tag with name "120", a collection identifier can be used. These ids precede the name and are, currently, limited to: R for robot, T for tag.  If no collection id is used, BotWay will assume the name refers to a robot. If no robot with that name is found, BotWay will check for a tag of the same name.  Therefore, if any robots and tags have the same name, it is recommended to use collection ids to prevent trigger confusion.
+<!--To distinguish similar tokens, such as a robot with name "120" from a tag with name "120", a collection identifier can be used. These are letters or words placed at the beginning of a token that denote what type of object is being referenced. If no collection id is used, BotWay will assume the name refers to a robot. If no robot with that name is found, BotWay will check for a tag of the same name.  Therefore, if any robots and tags have the same name, it is recommended to use collection ids to prevent trigger confusion.-->
 
 ### Robot Tokens
 
