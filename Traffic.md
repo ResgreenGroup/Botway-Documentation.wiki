@@ -14,7 +14,7 @@ Any BotWay [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags
     
     ![Trafic STop CReation step 1](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/da45f26c-a3f3-4752-a316-02486c6a1a00)
 
-    * Double-click on any Tags that are to be included in the Locklist for the highlighted Red Tag. These tags will show their Tag highlighted in Blue.
+    * Double-click on any Tags that are to be included in the Locklist for the highlighted Red Tag. These tags will show their Tag ID highlighted in Blue.
                 
     Image: Add a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to the Locklist
    
