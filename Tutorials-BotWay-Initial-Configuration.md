@@ -10,7 +10,7 @@ Access Levels are used in Botway to limit the access to settings or features to 
 
 | Privilege | Admin  | Operator | Monitor (logged out)|
 | ------------- | ------------- | ------------- | ------------- |
-| Settings Menu | :heavy_check_mark: | ❌  | ❌  |
+| Settings Menu | :heavy_check_mark: |❌|❌|
 | Show Monitor | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: |
 | Logs  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
 | Send Go, Stop, Route | :heavy_check_mark: | :heavy_check_mark: | ❌ |
