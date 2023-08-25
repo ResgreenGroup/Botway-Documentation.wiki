@@ -76,9 +76,7 @@ Image: Job Queue
 
 ### <a name="Dynamic Staging" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Staging">Dynamic Staging</a>
 
-Image: ASAR Panel
-
-![BotWayASARScreen](https://user-images.githubusercontent.com/90463213/203333936-1f95f38a-522f-4811-9e52-4b998adab44d.png)
+Image: Dynamic Staging management panel
 
 ***
 
