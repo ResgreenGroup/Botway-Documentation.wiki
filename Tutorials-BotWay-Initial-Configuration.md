@@ -23,6 +23,7 @@ Access Levels are used in Botway to limit the access to settings or features to 
 | Remove Job| :heavy_check_mark:  | :heavy_check_mark:| ❌ |
 | Set Job Status| :heavy_check_mark:  | :heavy_check_mark:| ❌ |
 | Set Job Priority| :heavy_check_mark:  | :heavy_check_mark:| ❌ |
+| Set Staging Status| :heavy_check_mark:  | :heavy_check_mark:| ❌ |
 | Tag Layout| :heavy_check_mark:  | ❌ | ❌ |
 | Edit Tags| :heavy_check_mark:  | ❌ | ❌ |
 | Edit Routes| :heavy_check_mark:  | ❌ | ❌ |
