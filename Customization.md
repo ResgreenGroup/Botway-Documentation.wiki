@@ -2,12 +2,12 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 ## Summary
 
-BotWay can be customized and managed through a series of .xml files. A description of any .xml files that modify BotWay can be found here.
+BotWay can be customized and managed through a series of .xml files. A description of any .xml files that modify BotWay can be found here. Any .xml files where information is persisted are found in the "Data" folder. Any .properties files that modify aspects of BotWay are found in the BotWay folder itself.
 
 ***
 
-* Data: Each folder in Data includes several .xml files that store information regarding specific aspects of BotWay. The admin can specify which folder in Data is to be the current data path for BotWay in  BotWay Properties.
-    * ButtonData.xml: This stores all of the created button commands from BotWay. When an operator creates anything new from the "buttons" tab in edit mode in BotWay, the data for it can be found here. Shown below is an example created button and its associated data in buttonData.xml. Each field in the button creation menu (top image) has an associated customizable line in the .xml file (bottom image). If your version of BotWay is version 2.5.0 or later, button data is persisted here. If your version of BotWay is older than this, button data will be persisted in the tagData.xml folder instead.
+* Data:This folder contains locations where BotWay persists information in several .xml files that regarding specific aspects of BotWay. The admin can specify which folder in Data is to be the current data path for BotWay in BotWay Properties. SubFolders can be made here but that will require the user to change the working folder in BotWay.Properties.
+    * ButtonData.xml: This stores all of the created button commands from BotWay. When an operator creates anything new from the "buttons" tab in edit mode in BotWay, the data for it can be found here. Shown below is an example created button and its associated data in buttonData.xml. Each field in the button creation menu (top image) has an associated customizable line in the .xml file (bottom image). 
 
     Image: The button creation menu in BotWay Editor.
 ![Button Creator Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/3013e297-11ab-444e-a2c6-741a1e48e9b5)
