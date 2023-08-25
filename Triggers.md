@@ -95,7 +95,7 @@ When writing the conditions for a trigger, placeholders, called tokens, can be u
 | %queue.Paused% | True, False | Outputs true if the job queue is paused and false otherwise | true |
 | %queue.Count% | Number | Outputs the number of queued jobs. | 21 |
 | %Stage.Status% | UNKNOWN, OK, EMPTY, FULL | Outputs state of entire staging area for [Dynamic Staging](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Staging). | EMPTY |
-| %Stage.**Cell**.Status% | NONE, EMPTY, LHF, LHF_PALLET, LHF_FULL | Outputs state of storage spot **Cell** for staging of material. | LHF_FULL |
+| %Stage.**Cell**.Status% | NONE, EMPTY, LHF, LHF_PALLET, LHF_FULL | Outputs state of storage spot **Cell** for staging of material in Dynamic Staging. | LHF_FULL |
 
 
 ### Trigger Regular Expressions (Regex) Expressions
