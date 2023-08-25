@@ -30,7 +30,7 @@ To add new [Traffic Stops](https://github.com/ResgreenGroup/Botway-Documentation
 ***
 
 ### Adding Tags to <a name="AddTagsRoute">Routes</a>
-Currently to create [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) users must edit the routeData.xml file manually. This is due to the Commands users can add to the route varying. The routeData.xml file is located in the data folder of your BotWay version. [XML](https://www.w3schools.com/xml/xml_whatis.asp) is a type of markup language used by BotWay in multiple files to help it organize and save data. The typical format of the routeData.xml is shown below:
+To create [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) users may use BotWay's built-in route editor or manually edit the routeData,xml file. This is due to the Commands users can add to the route varying. The routeData.xml file is located in the data folder of your BotWay version. [XML](https://www.w3schools.com/xml/xml_whatis.asp) is a type of markup language used by BotWay in multiple files to help it organize and save data. The typical format of the routeData.xml is shown below:
 ```
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <routeList rev="1">
