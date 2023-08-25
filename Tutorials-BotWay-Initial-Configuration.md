@@ -10,17 +10,9 @@ Access Levels are used in Botway to limit the access to settings or features to 
 
 | Privilege | Admin  | Operator | Monitor (logged out)|
 | ------------- | ------------- | ------------- | ------------- |
-| Settings Menu | :heavy_check_mark: |❌|❌|
+| Settings Menu | :heavy_check_mark: | ❌ | ❌ |
 | Show Monitor | :heavy_check_mark: | :heavy_check_mark:  | :heavy_check_mark: |
 | Logs  | :heavy_check_mark:  | :heavy_check_mark: | :heavy_check_mark: |
-| Send Go, Stop, Route | :heavy_check_mark: | :heavy_check_mark: | ❌ |
-| Take Robot Offline | :heavy_check_mark: | :heavy_check_mark: | ❌ |
-| Add/Remove Job. | :heavy_check_mark: | :heavy_check_mark: | ❌ |
-| Tag Layout | :heavy_check_mark: | ❌ | ❌ |
-| Edit Buttons | :heavy_check_mark: | ❌ | ❌ |
-| Edit Trigger | :heavy_check_mark: | ❌ | ❌ |
-| Edit Cycle Defs. | :heavy_check_mark: | ❌ | ❌ |
-| Settings Menu | :heavy_check_mark: | ❌ | ❌ |
 
 In order to change the default password, edit tags, triggers, etc you need to login as Admin. The login menu is located under File/Login. The default Admin password is **RGGI!!**
 
