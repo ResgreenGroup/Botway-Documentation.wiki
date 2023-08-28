@@ -98,6 +98,14 @@
 ***-->
 
 ### [Communication Standards](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
+<details>
+    <summary>More</summary>
+    *[Summary](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#summary)
+    *[MQTT Information](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#mqtt-message-queueing-telemetry-transport)
+    *[BotWay protocols](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#botway-protocol)
+    *[Examples](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#message-topic-details-and-examples)
+    *[Appendix](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#appendix)
+</details>
 
 ***
 
