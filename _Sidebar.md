@@ -110,7 +110,7 @@
 </details>
 
 ***
-
+<!--
 ### Other Links
 <details>
   <summary>More</summary>
@@ -119,4 +119,4 @@
   2. [F.A.Q.](https://github.com/ResgreenGroup/Botway-Documentation/wiki/FAQ)
 </details>
 
-***
+*** -->
