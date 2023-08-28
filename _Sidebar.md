@@ -89,8 +89,8 @@
 
 ***
 
-### [First Time Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials)
-* <details>
+### [First Time Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup)
+<!--* <details>
     <summary>More</summary>
   
     ### Initial Setup
@@ -121,7 +121,7 @@
       7. [Adding Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Customizing-Botway#AddCycles)
       </details>
 
-</details>
+</details> -->
 
 ***
 
