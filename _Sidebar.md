@@ -10,7 +10,7 @@
   
   * [Downloads and Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#botway-associated-software-installation)
      * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-1-java-8-install-instructions)
-     * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Mosquitto](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-2-mosquitto-broker-install-instructions))
+     * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-2-mosquitto-broker-install-instructions)
      * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-3-mqtt-explorer-install-instructions)
   * [BotWay Initial Configuration](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#botway-initial-setup)
      * [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-1-setting-access-level-passwords)
