@@ -1,4 +1,4 @@
-Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Tutorials](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials)->[Downloads and Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install)
++Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Tutorials](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials)->[Downloads and Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install)
 
 ## BotWay Associated Software Installation
 If you are using a preconfigured Computer Image or Kiosk from RGGI it will be preconfigured already and tested. Otherwise, follow the instructions listed below. 
@@ -126,7 +126,7 @@ Below is an explanation for each of the settings you can control from the settin
     * You can change the Logo that is displayed in the upper section of BotWay.
 * Map Image
     * You can change the Map image that is displayed behind your Tags on the Dashboard Tab.
-    * Instructions here: [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Map-Images)
+    * Instructions here: [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-3-changing-map-images)
 * Colors
     * You can change the Color of the text for Vehicles(robots) and Tags
 * Job Queue
@@ -140,7 +140,7 @@ Below is an explanation for each of the settings you can control from the settin
 * Login
     * You can change the passwords for each access level under the Login section. You must type the new password and confirm it.
     * The OK button will be greyed out if the new password and confirmation do NOT match.
-    * More Information: [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Setting-Access-Level-Passwords)
+    * More Information: [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-1-setting-access-level-passwords)
 
 
 #### Changing the "botway.properties" File
@@ -236,7 +236,7 @@ Below is an explanation for each of the settings you can control from the settin
 ### Step 4. Confirming Network/Server <a name="ConfirmNetwork">Communication</a>
 
 1. Access the "botway.properties" file in your Botway folder
-    - More Information Here: [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Changing-Properties-and-Settings)
+    - More Information Here: [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-2-changing-properties-and-settings)
     - Confirm or edit the IP address and Port listed under the <mqtt> tag
     - NOTE: If your Broker and Botway are located on the same computer the default address of 127.0.0.1 (localhost) will work. Otherwise you must change the "host" tag to your Broker computer's IP address.
     - ```
