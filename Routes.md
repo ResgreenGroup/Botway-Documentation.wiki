@@ -32,6 +32,17 @@ After logging in as an admin, click the "Edit Routes" Button to display an edita
 
 * The Jump column is included for cases when the robot will pass over one tag multiple times when completing a task and needs different commands to be sent each time it passes over the tag. Say a robot wants to pull into a station, drop off a cart, reverse out and return to its charging station. However, when it reverses, it sees a tag for a second time during the task. If the route is unchanged, then the robot would stop reversing and proceed back under the cart. If the route was changed when the robot dropped off the cart, then the robot may pass over the tag with a new command.
 
+***
+
+## Adding a Route in BotWay
+
+This example is for a single route where each tag has one command.
+
+1. Log in as an admin and enter edit mode. Then click the "Routes" button in the map display toolbar.
+2. Add a number of rows equal to the number of tags that the route is made up of. 
+3. Fill out each row with the route number, tag number, Robot type, time delay, target route for a jump, and command message. The jump column can be left blank if no route switching occurs, but every other cell must be filled in with something, including the time delay column.
+4. Click the "Save" button in the route editor dialogue window, then click the "Save" save button in the map display toolbar to finalize any route changes. Both buttons must be clicked to save the route data changes. Examples of a command can be found below. Commands must be properly formed JSON if they are enclosed by curly braces. 
+
 ## Manually Adding (XML)
 Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10.
 ```
