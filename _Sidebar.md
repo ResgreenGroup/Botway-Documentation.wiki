@@ -5,7 +5,7 @@
 ***
 
 ### [First Time Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup)
-* <details>
+<details>
     <summary>More</summary>
   
     * [Downloads and Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#botway-associated-software-installation)
