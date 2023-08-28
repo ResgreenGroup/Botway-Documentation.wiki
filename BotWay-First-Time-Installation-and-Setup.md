@@ -1,7 +1,7 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Tutorials](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials)->[Downloads and Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install)
 
-## Summary
-In order for BotWay to work properly there is some initial setup needed. If you are using a preconfigured Computer Image or Kiosk from RGGI it will be preconfigured already and tested.
+## BotWay Associated Software Installation
+If you are using a preconfigured Computer Image or Kiosk from RGGI it will be preconfigured already and tested. Otherwise, follow the instructions listed below. 
 
 ### Step 1. Java 8 Install <a name="Java">Instructions</a>
 
@@ -59,6 +59,8 @@ Image: Screenshot of Services in Windows to confirm Mosquitto Broker is running
              - You can select a topic by clicking on it to view more data. More extensive video guide for MQTT Explorer here:
                  - [http://mqtt-explorer.com/video.mp4](http://mqtt-explorer.com/video.mp4)
 ***
+
+## BotWay Initial Setup
 
 ### Step 1. Setting Access Level <a name="AccessLevels">Passwords</a>
 
