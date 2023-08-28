@@ -6,17 +6,17 @@
 
 ### [First Time Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup)
 <details>
-    <summary>More</summary>
+  <summary>More</summary>
   
-    * [Downloads and Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#botway-associated-software-installation)
-        * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-1-java-8-install-instructions)
-        * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Mosquitto](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-2-mosquitto-broker-install-instructions))
-        * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-3-mqtt-explorer-install-instructions)
-    * [BotWay Initial Configuration](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#botway-initial-setup)
-        * [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-1-setting-access-level-passwords)
-        * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-2-changing-properties-and-settings)
-        * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-3-changing-map-images)
-        * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-4-confirming-networkserver-communication)
+  * [Downloads and Install](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#botway-associated-software-installation)
+     * [Java 8 JRE](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-1-java-8-install-instructions)
+     * [Mosquitto Broker](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-Downloads-and-Install#Mosquitto](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-2-mosquitto-broker-install-instructions))
+     * [MQTT Explorer](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-3-mqtt-explorer-install-instructions)
+  * [BotWay Initial Configuration](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#botway-initial-setup)
+     * [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-1-setting-access-level-passwords)
+     * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-2-changing-properties-and-settings)
+     * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-3-changing-map-images)
+     * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-4-confirming-networkserver-communication)
 
 </details> 
 
