@@ -38,10 +38,10 @@ After logging in as an admin, click the "Edit Routes" Button to display an edita
 
 This example is for a single route where each tag has one command.
 
-1. Log in as an admin and enter edit mode. Then click the "Routes" button in the map display toolbar.
-2. Add a number of rows equal to the number of tags that the route is made up of. 
-3. Fill out each row with the route number, tag number, Robot type, time delay, target route for a jump, and command message. The jump column can be left blank if no route switching occurs, but every other cell must be filled in with something, including the time delay column.
-4. Click the "Save" button in the route editor dialogue window, then click the "Save" save button in the map display toolbar to finalize any route changes. Both buttons must be clicked to save the route data changes. Examples of a command can be found below. Commands must be properly formed JSON if they are enclosed by curly braces. 
+1. Log in as an Admin and enter edit mode. Then click the "Routes" button in the map display toolbar.
+2. Add a number of rows equal to the number of tags that the route is made up of by using the "Insert Above" or "Insert Below" buttons. Instructions can be found earlier in this page.
+3. Fill out each row with the route number, tag number, Robot type, time delay, target route for a jump, and command message. The jump column can be left blank if no route switching occurs, but every other cell must be filled in with something, including the time delay column. The command can either be a JSON Object surrounded by curly braces or it can be text embedded in a JSON object surrounded by double quotes. BotWay does not need to know what the command is; it just sends what is supplied. This is maximize interoperability with other robot types.
+4. Click the "Save" button in the route editor dialogue window, then click the "Save" save button in the map display toolbar to finalize any route changes. Both buttons must be clicked to save the route data changes. Examples of a command can be found below.
 
 ## Manually Adding (XML)
 Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 tags A2, A4, A6, A8 and A10.
