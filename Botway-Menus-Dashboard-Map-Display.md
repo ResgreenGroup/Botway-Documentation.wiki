@@ -15,7 +15,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
         * Cancel
             * The "Cancel" button removes any changes made while in Edit Mode and exits out of edit mode. 
         * Show Dock
-            * The Show Dock checkbox shows or hides the [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) dock. The Dock is located on the left side of the Map and holds any Tags not placed on the Map. The image below shows the "show dock" toggle in the selected state. This reveals the list shown on the left side of the map display. Whenever a new tag is created, it will appear in this dock first rather than appearing directly on the map display. In order to move a tag from the dock to the map display, left-click on the tag or tags to be displayed, then click the "undock" button. Any tags that are being moved to the map display for the first time will appear in the upper left corner of the map display. Any tag that has been on the display before, returned to the dock, and is being undocked for a second time will return to its previous position; however, this will only work until a new tag is added. Tags can be returned to the dock instead of being deleted as well. While the dock is displayed, left-click on the tag or tags to be returned to the dock, then left click the "Dock" button.
+            * The Show Dock checkbox shows or hides the [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) dock. The Dock is located on the left side of the Map and holds any Tags not placed on the Map. The image below shows the "show dock" toggle in the selected state. This reveals the list shown on the left side of the map display. 
 
 
             Image: Tag Dock revealed
