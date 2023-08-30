@@ -40,8 +40,7 @@
 ***
 
 ### [Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)
-<details>
-  <summary>More</summary>
+
 
   * [Archiving](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Archiving)
   * [Customization](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customization)
@@ -52,8 +51,6 @@
   * [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
   * [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
   * [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)
-
-</details>
 
 ***
 
