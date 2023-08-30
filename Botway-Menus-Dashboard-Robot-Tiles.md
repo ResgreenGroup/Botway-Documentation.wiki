@@ -27,8 +27,14 @@ If the user is logged in as an admin, they may Right click to open a menu for th
 
 ![RobotTilePopout](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/8fe75cdb-55b1-4932-9357-7130a32adb48)
 
+The "Show Logs" button will open a window that contains information about the robot. It includes 2 tabs; one that displays general information, time metrics and cycle data, and another tab that displays the status log. Both tabs are shown below.
+
+Image: Infor page in robot logs
+
+![Cycle Info](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/8e556c6b-0477-4774-a880-c62e655c5377)
+
 The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log) shows the history of the selected robot in the form of status messages. These messages are sent on every tag read, error notification, power-on, and status change. The status log is opened from the robot tiles when logged in as an admin. The number of lines to show in the Status Log can be changed in the [Settings Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings).
-Image: Status Log
+Image: Status Log tab in robot logs.
 
 ![RobotLogs](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/66df5b67-1da6-4e8a-9654-d138f337d73c)
 
