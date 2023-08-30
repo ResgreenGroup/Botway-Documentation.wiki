@@ -27,8 +27,7 @@
   <summary>More</summary>
 
   * [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
-      * [Login](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Login)
-      * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
+  * [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
   * [Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)
       * [Robot Tiles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Robot-Tiles)
       * [Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
