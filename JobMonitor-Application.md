@@ -1,4 +1,4 @@
-Current Location: 
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[JobMonitor Application](https://github.com/ResgreenGroup/Botway-Documentation/wiki/JobMonitor-Application)
 
 ## Summary
 The JobMonitor Application is an accessory for BotWay that is to be used to manage staging areas. Many stations can be placed close together to create an area that facilitates staged job completion. The Job Monitor contains an array of buttons that each change job status at a particular station. Each button on the job monitor must be paired with a button command of the type "Job Status" in BotWay's "[Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)" dialogue window. The JobMonitor also includes a condensed display of the job queue and allows users to manually redirect jobs to particular robots in the staging area instead of having the first robot that reaches a station taking the job. The JobMonitor is used to expedite tasks that rely on coordination between humans and robots where the robot needs to wait for input from humans to start or complete a job.
