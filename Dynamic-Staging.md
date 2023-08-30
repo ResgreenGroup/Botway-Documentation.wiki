@@ -1,4 +1,6 @@
-# BotWay Dynamic Routing
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)->[Dynamic Staging](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Staging)
+
+# BotWay Dynamic Staging
 **Dynamic Routing:** A method of changing routes on-the-fly based on conditions in a BotWay Staging Area.  
 **Staging Area:** A grouping of tags that are used to track the status of carts (LHF).  The staging area is controlled by the stagingData.xml file in the data folder.  
 
