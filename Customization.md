@@ -36,7 +36,10 @@ BotWay can be customized and managed through a series of .xml files. A descripti
     Image: routeData.xml example.
 ![routeData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/582bd5ec-4552-4817-b0b4-5355f4433892)
 
-    * stagingData.xml <to be added>
+    * stagingData.xml: This file contains information for customizing staging areas in BotWay. Staging areas are collections of tags that are given special status as places where loading and unloading of LHFs takes place. BotWay can query the tags in a staging area and then direct an incoming robot to the first instance of a tag with the staging state that matched its query.
+
+![stagedata](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/48e4ea26-366f-4405-91c3-b9376652d9b4)
+
     * tagData.xml: This file contains information about every tag currently created in BotWay, whether they are displayed or docked. Shown below is an example of tagData.xml. Every tag is scaled a distance from the top left corner of the map image at x=0.0, y=0.0. Orientation describes where the text labeling the tag is in relation to the dot that represents the tag. Tag 10 is currently being displayed, while tag 11 was previously displayed and has now been docked. Its last location is saved so that when it is taken out of the dock, it returns to the same position. 
 
     Image: tagData.xml example.
