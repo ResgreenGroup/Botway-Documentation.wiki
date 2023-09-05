@@ -7,90 +7,110 @@ BotWay can be customized and managed through a series of .xml files. A descripti
 ***
 
 * Data: This folder contains locations where BotWay persists information in several .xml files that regarding specific aspects of BotWay. The admin can specify which folder in Data is to be the current data path for BotWay in BotWay Properties. SubFolders can be made here but that will require the user to change the working folder in BotWay.Properties. Most .properties files can be changed from the settings menuas well, but not as extensively as editing them here.
+
     * ButtonData.xml: This stores all of the created button commands from BotWay. When an operator creates anything new from the "buttons" tab in edit mode in BotWay, the data for it can be found here. Shown below is an example created button and its associated data in buttonData.xml. Each field in the button creation menu (top image) has an associated customizable line in the .xml file (bottom image). 
 
     Image: The button creation menu in BotWay Editor.
-![Button Creator Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/3013e297-11ab-444e-a2c6-741a1e48e9b5)
+
+    ![Button Creator Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/3013e297-11ab-444e-a2c6-741a1e48e9b5)
 
     Image: Associated data in buttonData.xml.
-![ButtonData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/bc43bc85-e043-4519-8632-37b1fdc601fe)
+
+    ![ButtonData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/bc43bc85-e043-4519-8632-37b1fdc601fe)
 
     * clientData.xml: This file stores information on every client that has ever connected to this instance of BotWay including their uuid, vehicle name, manufacturer, client model, client serial number, timestamp of last connection, last route, and last tag read. Shown below is an example of clientData.xml.
 
     Image: clientData.xml example
-![clientData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f60fa5cd-6d77-4bb1-b183-42138d1ea321)
+
+    ![clientData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f60fa5cd-6d77-4bb1-b183-42138d1ea321)
 
     * clientTypes.xml: This file stores all acceptable clients that may subscribe to and interact with BotWay. If a particular robot or device is not in this list, it will be ignored by BotWay. Shown below is an example of clientTypes.xml. This example details a list of acceptable robots that may interact with the instance of BotWay run by ResGreenGroup.
 
     Image: clientTypes.xml example
-![clientTypes Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/fbac37b3-4b22-43e0-bed8-fec20c4571fc)
+
+    ![clientTypes Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/fbac37b3-4b22-43e0-bed8-fec20c4571fc)
 
     * jobData.xml: This file contains information that initializes each job queue in the Job list in BotWay as well as information on every job currently in each queue. Shown below is an example of jobData.xml. In this example, there is one queue initialized with one station in the queue that can dispense jobs. Furthermore, there are two completed jobs in the queue. To add additional queues and stations, creating them manually in jobData.xml is required; there is no way to do this in BotWay currently. DO NOT modify individual jobs in the .xml file; that is handled by BotWay
 
     Image: jobData.xml example.
-![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/72bda914-b85e-4621-927f-a234c5b8843e)
+
+    ![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/72bda914-b85e-4621-927f-a234c5b8843e)
 
     * monitor.Log: This is a text document where the BotWay writes all logged information to.
     * routeData.xml: This file contains the route information that robots can travel along. Routes can be made from within BotWay or made directly in routeData.xml. Wherever a route is created, the other location is updated whenever route data is saved. Shown below is an example of routeData.xml. Be mindful of whether your robots accept short form or long form commands; this example has long from.
 
     Image: routeData.xml example.
-![routeData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/582bd5ec-4552-4817-b0b4-5355f4433892)
+
+    ![routeData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/582bd5ec-4552-4817-b0b4-5355f4433892)
 
     * stagingData.xml: This file contains information for customizing staging areas in BotWay. Staging areas are collections of tags that are given special status as places where loading and unloading of LHFs takes place. BotWay can query the tags in a staging area and then direct an incoming robot to the first instance of a tag with the staging state that matched its query. Each staging area needs its own block of code in here and each area can have multiple stations. Follow the format of the image shown below to create stations in a staging area. Each station has a position in the dynamic staging status screen on the BotWay dashboard; the position information is supplied in the cell information line, shown in lines 4, 11, and 18 below. The dynamic staging status area is broken up into a grid with the position in the top left possessing the coordinates row = 0, column = 0. The cell's position moves to the right if column value is increased and moves down if the row value is increased. The cell ID is what BotWay pings when the station is queried and needs to be a unique string. The tag assigned to the station is given in the "tag" line. When a robot is trying to enter a staging area, BotWay must be given either a "stagePut" command or a "stageGet" command. Each command can send the robot on a different route and that is specified in the "putRouteID" and "getRouteID;" "putRouteID" specifies which route to switch the robot to when BotWay performs a "stagePut" command and this station is the location that the robot is assigned and "getRouteID" specifies which route top switch to if BotWay performs a "stageGet" command and this station is where the robot is assigned. Finally, the "status" line specifies what the occupancy state of the station is. This can be changed here, by BotWay performing a "stageSet" command, or by control clicking a cell in the dynamic staging area in the BotWay dashboard.
 
-image: stagingData.xml example.
-![stagedata](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/48e4ea26-366f-4405-91c3-b9376652d9b4)
+    Image: stagingData.xml example.
+
+    ![stagedata](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/48e4ea26-366f-4405-91c3-b9376652d9b4)
+
+    ![stagingdata xml paired example](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/42c1b04f-668d-4de7-b2bb-8313bb2fb9ee)
 
     * tagData.xml: This file contains information about every tag currently created in BotWay, whether they are displayed or docked. Shown below is an example of tagData.xml. Every tag is scaled a distance from the top left corner of the map image at x=0.0, y=0.0. Orientation describes where the text labeling the tag is in relation to the dot that represents the tag. Tag 10 is currently being displayed, while tag 11 was previously displayed and has now been docked. Its last location is saved so that when it is taken out of the dock, it returns to the same position. 
 
     Image: tagData.xml example.
-![tagData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/e04aa411-cb48-450d-a40e-98d363d6ec66)
+
+    ![tagData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/e04aa411-cb48-450d-a40e-98d363d6ec66)
 
     * triggerData.xml: This file contains information on any triggers created by an operator in BotWay Editor. Shown below is an example of triggerData.xml. Each trigger in this file has a Boolean condition, device or robot target name, and 4 spots for data modification. These data elements are identical in the .xml file across devices, despite the fact that devices that may be connected to BotWay may be very different. This leads to data elements doing different things depending on the device. For example, if the device is a wireless stacklight, data 1 data 2 and data 3 adjust RGB values and data 4 modifies the pattern that the light flashes. However, if the device is a Lora Gateway switch, data 1 controls on/off status and the other data elements do nothing.
 
     Image: triggerData.xml example.
-![TriggerData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f3b704ac-4d95-46f1-b4e3-992a5740354e)
+
+    ![TriggerData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f3b704ac-4d95-46f1-b4e3-992a5740354e)
 
     * vehicleData.xml: This file contains information about every vehicle that has connected to this version of BotWay since it was opened, but not every client ever like in clientData.xml. Shown below is an example of vehicleData.xml. Several pieces of information about the vehicle are shown here, including its uuid, route, tag, current battery voltage, minimum safe battery voltage, vehicle type, status, traffic status, error status, first communication, and last communication. Furthermore, cycle information is available for the vehicle.
 
     Image: vehicleData.xml example.
-![vehicleData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/afb2a1b4-a009-4269-a510-44a02e72a63c)
+
+    ![vehicleData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/afb2a1b4-a009-4269-a510-44a02e72a63c)
 
 * BotWay Properties: This file allows the operator to adjust several main properties about BotWay.
     * Many of the customizable features included in the BotWay Properties file can be accessed from the settings tab within BotWay
     * Allows the Admin to choose what file is used as the data path for BotWay. Each folder in Data can store its own triggers, button data, route data, job data, and more. Switching Data paths can allow for efficient housekeeping, preventing BotWay from being cluttered with too much information.
     * One item of note in botWayProperties.xml is autoruns. BotWayProperties.xml can open other apps or programs on startup. Shown below are example autoruns. These open NodeJS, Notepad++, and Microsoft word.
 
-Image: example of autoruns
-![autoruns screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/c10b69d0-2eb2-4bcd-9e02-0af450aedf91)
+    Image: example of autoruns
+
+    ![autoruns screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/c10b69d0-2eb2-4bcd-9e02-0af450aedf91)
 
 * jobMonitor Properties: Humans can interact with the robots that are run by BotWay. The interface controlled by this file is one such way. This file works on a computer or a tablet and allows operators to dispense jobs and summon robots without having a full instance of BotWay on their machines. Shown below is an example of jobMonitor.xml. It specifies the mqtt port to connect to, sets up colors for each different status a job can be, and sets up buttons corresponding to commands that can be issued to robots or devices. Each button has an ID, location, route, tag, and title.
 
-Image: jobMonitor.xml example
-![jobMonitor  screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/b91ad396-18cc-4ca1-9a77-41281c6dd770)
+    Image: jobMonitor.xml example
+
+    ![jobMonitor  screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/b91ad396-18cc-4ca1-9a77-41281c6dd770)
 
 * LoraGateway Properties: In order to use peripherals in an environment without Wi-Fi, LoRa signals may be used with a LoRa gateway. This .xml file specifies how many lines deep into the monitor to read, which mqtt host to connect to, which physical port to use, and the speed in bits per second between the software side and hardware side of a LoRa gateway. Shown below is an example of loraGateway.xml.
 
-Image: loraGateway.xml example
-![LoraGateway screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/fe7c8afc-870f-447f-99f7-06829acfff93)
+    Image: loraGateway.xml example
+
+    ![LoraGateway screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/fe7c8afc-870f-447f-99f7-06829acfff93)
 
 * Monitor Properties: This adjusts parameters of the monitor window. Shown below is an example of monitor.xml. This file specifies zoom, which host to connect to, and which port to use.
 
-Image: monitor.xml example.
-![MOnitor properties screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/44e0a048-3b3e-4d40-9708-b48194362d07)
+    Image: monitor.xml example.
+
+    ![MOnitor properties screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/44e0a048-3b3e-4d40-9708-b48194362d07)
 
 * VirtualAGV Properties: virtualAGV.jar is a virtual robot used for testing. It has properties specified in virtualAGV.xml. Shown below is an example of virtualAGV.xml. It must follow the correct data path and connect to the proper IP host in order to work
 
-Image: virtualAGV.xml example
-![virtualAGV screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/60e9b952-0b70-42db-938c-4d9e23458e88)
+    Image: virtualAGV.xml example
+
+    ![virtualAGV screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/60e9b952-0b70-42db-938c-4d9e23458e88)
 
 * VirtualDevice Properties: virtualDevice.jar is a virtual pushbutton used for testing. It has 4 buttons that can be used to create button commands in BotWay. virtualDevice.xml specifies which mqtt port to connect to. Shown below is an example of virtualDevice.xml.
 
-Image: virtualDevice.xml example
-![virtualDevice SCreenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/31f99b21-cc6d-4c5d-96e0-7f6ac70e3d59)
+    Image: virtualDevice.xml example
+    
+    ![virtualDevice SCreenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/31f99b21-cc6d-4c5d-96e0-7f6ac70e3d59)
 
 * Virtual StackLight Properties: virtualStacklight.jar is a virtual device that is used for testing. It has 3 sections that light up diferent colors based on triggers created in BotWay. virtualStacklight.xml specifies the mqtt port to connect to. Shown below is an example of virtualStacklight.xml.
 
-Image virtualStacklight.xml example.
-![virtualStacklight screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/8f93a720-13d8-4747-8573-9f21aa4555c6)
+    Image virtualStacklight.xml example.
+
+    ![virtualStacklight screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/8f93a720-13d8-4747-8573-9f21aa4555c6)
 
