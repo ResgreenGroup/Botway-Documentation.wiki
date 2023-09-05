@@ -84,6 +84,8 @@ For example: tag 100 is placed before a staging area that contains tags 200, 300
 
 Image: Dynamic Staging management panel
 
+![dyanmic staging status display](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/c8f05331-7448-44e6-9ce0-d139601afa31)
+
 ***
 
 ### <a name="TrafficStatus" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status">Traffic Status</a>
