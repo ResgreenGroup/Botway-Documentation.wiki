@@ -47,7 +47,7 @@ BotWay can be customized and managed through a series of .xml files. A descripti
 
     Image: stagingData.xml example.
 
-    ![stagedata](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/48e4ea26-366f-4405-91c3-b9376652d9b4)
+    ![StagingData2_5_10](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/e0bd8487-47b3-4833-b019-6b15f45857d4)
 
     ![stagingdata xml paired example](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/42c1b04f-668d-4de7-b2bb-8313bb2fb9ee)
 
