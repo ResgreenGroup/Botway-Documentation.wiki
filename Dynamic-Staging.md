@@ -15,35 +15,103 @@ Dynamic staging can be run in open-loop and closed-lop formats. Open-loop requir
 This file defines the staging areas used by BotWay and specifies the associated properties. 
 It has the following format:
 ```xml
-<stagingAreas rev="38">
-   <area id="L">
-      <cell id="1" row="0" col="0">
-         <tag>LA</tag>
-         <getRouteId>LAG</getRouteId> 
-         <putRouteId>LAP</putRouteId>
-         <completorId>JobMon01.1</completorId>
+<stagingArea rev="116">
+   <use>true</use>
+   <useClosedLoop>false</useClosedLoop>
+   <fillFromStart>false</fillFromStart>
+   <inColor>-3342388</inColor>
+   <outColor>-3355393</outColor>
+   <msgUnknown>Status Unknown</msgUnknown>
+   <msgOk>OK</msgOk>
+   <colorOk/>
+   <msgEmpty>Item Not Located</msgEmpty>
+   <colorEmpty>-256</colorEmpty>
+   <msgFull>All Cells Filled</msgFull>
+   <colorFull>-65536</colorFull>
+   <toggleList>NONE,EMPTY,LHF,LHF_FULL</toggleList>
+   <defaultGetType>EMPTY</defaultGetType>
+   <pauseOnFull>false</pauseOnFull>
+   <cells>
+      <cell col="0" id="C3" row="0">
+         <tag>S3B</tag>
+         <putRouteId>S3P</putRouteId>
+         <getRouteId>S3G</getRouteId>
+         <completorId/>
          <status>EMPTY</status>
       </cell>
-   </area>
-</stagingAreas>
+      <cell col="0" id="C2" row="1">
+         <tag>S2B</tag>
+         <putRouteId>S2P</putRouteId>
+         <getRouteId>S2G</getRouteId>
+         <completorId/>
+         <status>EMPTY</status>
+      </cell>
+      <cell col="0" id="C1" row="2">
+         <tag>S1B</tag>
+         <putRouteId>S1P</putRouteId>
+         <getRouteId>S1G</getRouteId>
+         <completorId/>
+         <status>EMPTY</status>
+      </cell>
+   </cells>
+</stagingArea>
 ```
-```<stagingAreas rev="1"\>```
-Delineates a list of one or more staging areas.  The rev is used to track changes.
+```<stagingAreas rev="116"\>```
+Delineates a staging area.  The rev is used to track changes.
 
-```<area id="L"\>```
-Defines an Area. The id field is the name of the area and will be used in references to this area. Within an Area is a list of one or more cells
+```<use>true</use>```
+Enables or disables dynamic staging altogether. When disabled, the dynamic staging status window will be absent from the BotWay dashboard.
+
+```<useClosedLoop>false<useClosedLoop/>```
+Switches between open-loop mode when set to "false" and closed-loop mode when set to "true".
+
+```<fillFromStart>false</fillFromStart>```
+Specifies fill order. When set to true, begins filling the staging area by starting at row 0, column 0 in the top left; then, BotWay fills the cells left to right, top down. When set to "false," the staging area is filled from the bottom right, right to left, bottom up.
+
+```<inColor>-3342388</inColor>```
+Specifies color of the cell that is next in line to place a full LHF. Can be selected from within the "settings" window using a color selector instead.
+
+```<outColor>-3355393</outColor>```
+Specifies color of the cell that is next in line to have its LHF taken. Can be selected from within the "settings" window using a color selector instead.
+
+```<msgUnknown>Status Unknown</msgUnknown>```
+Specifies a message to display in the Dynamic staging window status banner when the status of the staging area is unknown. This example will display "Status Unknown."
+
+```<msgOk>OK</msgOk>```
+Specifies a message to display in the dynamic staging window status banner when there are no errors and the staging area is not full. This example will display "OK"
+
+```<colorOk/>```
+Specifies which color the status banner will appear when there are no errors and the staging area is not full. Can be selected from a color selector within the "settings" window.
+
+```<msgEmpty>Item Not Located</msgEmpty>```
+Specifies a message to display in the status banner when a robot attempts to perform a stageGet command when the staging area has no cells with the requested status. This example will display "Item Not Located."
+
+```<colorEmpty>-256</colorEmpty>```
+Specifies which color the status banner will appear when a robot attempts to perform a stageGet command when the staging area has no cells with the requested status. The color may be selected from within the "settings" window using a color selector instead.
+
+```<msgFull>All Cells Filled</msgFull>```
+Specifies a message to display in the status banner when none of the cells in the staging area are "empty." This example will display "All Cells Filled."
+
+```<colorFull>-65536</colorFull>```
+Specifies which color the status banner will appear when none of the cells in the staging area are "empty." The color may be selected from within the "settings" window with a color selector instead.
+
+```<toggleList>NONE,EMPTY,LHF,LHF_FULL</toggleList>```
+Lists all possible cell conditions. This is what will be displayed in the cells in the Dynamic Staging window in the BotWay Dashboard. These cells can be control clicked to cycle through the conditions in this list. There are only five acceptable entries in this section, four of which are enumerated here. The fifth option is LHF_PALLET. The user can remove any status that does not exist in their working environment, but they cannot add any new conditions past these five.
+
+```<pauseOnFull>false</pauseOnFull>```
+Pauses the job queue once the staging area is full when sat to "true," does not do so when set to "false."
 
 ```<cell id="1" row="0" col="0"\>```
 Defines a single cell in a table used to display and control the status of the cart.
 
-```<tag>LA</tag\>```
-   Specifies the routing tag associated with this cell
+```<tag>S3B</tag\>```
+   Specifies the tag associated with this cell
 
-```<getRouteId>LAG</getRouteId\>```
-   Specifies the route use to “get” a cart from this cell. 
+```<getRouteId>S3G</getRouteId\>```
+   Specifies the route used to “get” a cart from this cell. 
 
-```<putRouteId>LAP</putRouteId\>```
-   Specifies the route use to “put” a cart in this cell.
+```<putRouteId>S3P</putRouteId\>```
+   Specifies the route used to “put” a cart into this cell.
 
 ```<completorId>JobMon01.1</completorId\>```
    Specifies the button that is used to complete the job associated with the cell. 
@@ -51,7 +119,7 @@ Defines a single cell in a table used to display and control the status of the c
 ```<status>EMPTY</status\>```
    Holds the current status of the cell. This is used for persistence between BotWay executions.
 
-Below is a sample of a complete stagingData.xml file
+<!-- Below is a sample of a complete stagingData.xml file
 ```xml
 <stagingAreas rev="1">
 	<area id="L">
@@ -85,7 +153,7 @@ Below is a sample of a complete stagingData.xml file
 		</cell>
 	</area>
 </stagingAreas>
-```
+``` -->
 ## BotWay Staging Action Commands
 Dynamic Routing adds several BotWay commands that can be used in defining routes. They are all variations of the BotWay Action Command
 ```XML
@@ -128,7 +196,7 @@ BotWay displays a table containing cells as defined in the stagingData.xml file.
 
 Note: these images may be edited to suit the needs of the user. 
 
-## ASAR settings in the BotWay.properties file
+<!-- ## ASAR settings in the BotWay.properties file
 Some features of Dynamic Routing can be adjusted via the ASAR section of the Settings Dialog within BotWay.  Additionally, these settings can be directly accessed in the BotWay.properties file.  Below are the ASAR (Dynamic Routing) settings not accessible from the Settings Dialog:
 ```XML
 <toggleList>NONE,EMPTY,LHF,LHF_FULL</toggleList>
@@ -143,4 +211,4 @@ If the user desires a subset or different order, they may list them in toggleLis
 The defaultGetType sets the default status BotWay will use for selecting the next Get cell in the ASAR table.
 
 ```<pauseOnFull>false</pauseOnFull>```
-The ASAR table maintains a status for the entire Staging Area.  The status include: OK, EMPTY, FULL.  A status of EMPTY means that the table does not contain a cell meeting the required Get Status.  A status of FULL means that the table does not contain a cell meeting the required Put status.  If desired, BotWay can pause the Job Queue if the Staging Area becomes full.  
+The ASAR table maintains a status for the entire Staging Area.  The status include: OK, EMPTY, FULL.  A status of EMPTY means that the table does not contain a cell meeting the required Get Status.  A status of FULL means that the table does not contain a cell meeting the required Put status.  If desired, BotWay can pause the Job Queue if the Staging Area becomes full.  -->
