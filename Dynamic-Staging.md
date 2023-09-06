@@ -2,7 +2,14 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 # BotWay Dynamic Staging
 **Dynamic Routing:** A method of changing routes on-the-fly based on conditions in a BotWay Staging Area.  
-**Staging Area:** A grouping of tags that are used to track the status of carts (LHF).  The staging area is controlled by the stagingData.xml file in the data folder.  
+**Staging Area:** A grouping of tags that are used to track the status of carts (LHF).  The staging area is controlled by the stagingData.xml file in the data folder. 
+
+## Summary 
+BotWay's Dynamic Staging is a system that BotWay uses to help stage jobs. A job is staged when the robot's workflow depends on human intervention to advance, usually in the form of moving product to its final destination via a fork truck. As the robot completes its route, it may end up dropping off full carts at a designated staging area where the carts wait for a fork truck to move them, a human to inventory them, or any other reason that the robot cannot continue the workflow. As the robot drops off its cart, it can also look for empty carts to take back with it. BotWay uses Dynamic staging  to determine what to do at this staging area by instructing the robot to drop off carts, determining where to drop them off, and determining which empty carts to take back with it.
+
+Dynamic staging can be enabled or disabled by switching the "use" line in stagingData.xml between "true" and "false." When enabled, a new section will show up beneath the job queue showing an array of spaces that contain symbols. Each space can display a status for "empty," "contains empty cart," "contains full cart," and "unusable." The user can change the status of these spaces by control-clicking them to cycle through the available status icons. BotWay will highlight the next spot to drop off a full cart and the next spot to take an empty cart in different colors which can be changed in the settings section. When there are no empty spaces displayed, BotWay will display an error and the job queue will be paused until space is freed up in the staging area.
+
+Dynamic staging can be run in open-loop and closed-lop formats. Open-loop requires a human to indicate a change in status of a space in the staging area, while BotWay will automatically change which space it will drop a cart off in or take a cart from. Closed-loop relies on a vision system to determine the status of each cell automatically. Switching between "true" and "false" in the "useClosedLoop" line in stagingData.xml toggles between open-loop and closed-loop.
 
 ## stagingData.xml file
 This file defines the staging areas used by BotWay and specifies the associated properties. 
