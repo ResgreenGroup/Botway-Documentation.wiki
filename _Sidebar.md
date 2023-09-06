@@ -45,7 +45,7 @@
   * [Archiving](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Archiving)
   * [Customization](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customization)
   * [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
-  * [Dynamic Staging](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Routing)
+  * [Dynamic Staging](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Staging)
   * [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
   * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
   * [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
