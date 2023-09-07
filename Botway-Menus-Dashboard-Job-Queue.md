@@ -25,17 +25,17 @@ Image: jobData.xml example.
 ![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/66e0cd21-e7a4-44f2-89a6-e353d4972b9e)
 
 
-* Elements of the Job Queue Display?
+* Elements of the Job Queue Display
     * Toolbar
         * Add button: opens a menu that allows for addition of jobs to the queue. Operator may choose job type, start route and tag, end route and tag, start status, and end status.
         * Remove Button: Deletes jobs from the queue. The user must select a job or jobs and then press this button to do so.
         * Status: when a job in the queue is selected, allows the operator to change the job status to QUEUED, ACTIVE, STAGED, or COMPLETE.
         * Set Priority Button: when a job in the queue is selected, moves job to the top of the queue, meaning it will be the next one taken.
-        * Pause/Paused: halts disbursement of jobs from the queue when pressed and changes to "Paused." When pressed again, Resumes distribution of jobs and changes to "Pause."
+        * Pause/Paused: halts disbursement of jobs from the queue when pressed and changes to "Paused." When pressed again, BotWay resumes distribution of jobs and changes the button text back to "Pause."
     * Job List: displays up to nine columns based on how wide the queue is made
         * ID: the identification number assigned to the job.
         * Status: the current condition of the job. 
-        * Type: How inclusive the job is. Can be concurrent, consecutive, or exclusive. Concurrent jobs are taken as soon as any robot reaches a station in the queue, consecutive jobs are only taken when the job above them is complete. Exclusive jobs are jobs where only one job that sends a robot on a particular route is allowed to be active at any time.
+        * Type: How inclusive the job is. Can be Concurrent, Consecutive, or Exclusive.
         * Start route: what the route of the robot accepting the job is changed to.
         * Start tag: the tag where the job is taken.
         * End route: the route the robot is taking when it reaches the end tag.
