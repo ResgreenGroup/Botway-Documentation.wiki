@@ -91,6 +91,7 @@ Using the same example Route 1A, one of its tags is displayed below for more pre
 
 * Route ID represents the Route name. Route names can be unique alphanumeric strings.
 * Tag ID represents the Tag name. Tag names match the name of the Tags scanned by an AGV or by the waypoint names for an AMR. 
-* Cmd is used to store the commands you want to send to a robot when that Route and Tag combination are sent to Botway via the robots [TagRead](#) topic.
+* Cmd is used to store the commands that are sent to a robot when that Route and Tag combination are sent to Botway via the robots [TagRead](#) topic.
 * The Pullbuddy identifier is used to set the specific elements of the command that will be sent to any Pullbuddy that scans RFID Tag A2 while on Route 1A. There can be additional commands for this tag under different robot names. A tag can have unique instructions for each robot type that reads it
-* You can have any robot's type included in cmd. You can also stack commands to run in Sequential order with [Stacked Commands](#) and [Delayed Commands]
+* A command can be limited to a single client type from among the clients in clientData.xml; they client type is specified in the "recipient type" column in the route editor. 
+* Commands can be stacked and made to run in Sequential order with [Stacked Commands](#) and [Delayed Commands]
