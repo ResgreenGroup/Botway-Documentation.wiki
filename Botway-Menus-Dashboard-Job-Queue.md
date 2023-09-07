@@ -25,7 +25,7 @@ Image: jobData.xml example.
 ![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/66e0cd21-e7a4-44f2-89a6-e353d4972b9e)
 
 
-* What's in a Job Queue?
+* Elements of the Job Queue Display?
     * Toolbar
         * Add button: opens a menu that allows for addition of jobs to the queue. Operator may choose job type, start route and tag, end route and tag, start status, and end status.
         * Remove Button: Deletes jobs from the queue. The user must select a job or jobs and then press this button to do so.
