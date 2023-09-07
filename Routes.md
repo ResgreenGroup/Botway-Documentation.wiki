@@ -2,17 +2,18 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 ## Summary
 Routes represent a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). Each Tag physically placed in the robot's path will trigger BotWay to send that robot a command when the Tag is read. An example command can be found at the bottom of this page. Tags can have multiple commands associated with them, and they can have different sets of commands in different routes. When an AGV or AMR arrives at a Tag location the current Route number is used to know which commands to run for that Tag. Commands vary by [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) as well and are set in the "routeData.xml" file in the BotWay "data" folder or from the route editor in BotWay itself. Each Tag within a route must contain a robot type that matches any robot that can run that route and tag combination.
+
 ## Editing Through BotWay
 
 ![Routes2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/956e9388-37d3-4545-9c81-2710ee497de6)
 
-After logging in as an admin, click the "Edit Routes" Button to display an editable table. Each row displays the following:
+After logging in as an admin, click the "Edit Routes" Button to display a grid of cells. Each row displays the following:
 
-* Route
+* Route name
 
-* [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
+* [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) ID
 
-* Appropriate robot
+* Robot type
 
 * Delay for command implementation in ms
 
@@ -22,13 +23,17 @@ After logging in as an admin, click the "Edit Routes" Button to display an edita
 
 ![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
 
-* Cells can be edited by single or double clicking the cell. Single clicking the cell will delete everything currently in the cell and then write what the user types. Double clicking will bring up the cursor and allows for precise editing of existing text. Once a cell has been edited and the user selects another cell, the changed cell will turn yellow to let the user know it has been changed.
+* Cells can be edited by single or double clicking the cell. Editing with a single click will overwrite what was previously written in a cell. Double clicking will bring up the cursor and allows for precise editing of existing text. Once a cell has been edited and the user selects another cell, the changed cell will turn yellow to let the user know it has been changed.
 
-* The "Insert Above" and "Insert Below" buttons are used to create new rows. When these are pressed after a cell is selected, a new empty row will appear above or below the row containing the cell. These buttons can also be used to add multiple rows. When the user selects a group of cells, then presses one of these buttons, BotWay will insert a number of new rows equal to the number of rows that the user highlighted; If the user were to highlight a column of 17 cells then press the "Insert Below" button, then 17 blank rows will be inserted below the bottom-most entry in the highlighted column.
+* The "Insert Above" and "Insert Below" buttons are used to create new rows. When these are pressed after a cell is selected, a new empty row will appear above or below the row containing the cell. These buttons can also be used to add multiple rows. When the user selects a column of cells, then presses one of these buttons, BotWay will insert a number of new rows equal to the number of rows that the user highlighted; If the user were to highlight a column of 17 cells then press the "Insert Below" button, then 17 blank rows will be inserted below the bottom-most entry in the highlighted column.
 
-* The "Remove Row" Button is used to delete selected rows. Highlight cells in one or more rows then press this button to put them into a "To Be Deleted" state; the row will be grayed out and its row number will be highlighted in red. The row will not actually be deleted until the user hits the "Save" button in the route editor. Only the save button on the route editor must be selected to finalize a row deletion; the "cancel" button on the map display toolbar will not undo row deletion.
+* The "Remove Row" Button is used to delete selected rows. Highlight cells in one or more rows then press this button to put them into a "To Be Deleted" state; the row will be grayed out and its row number will be highlighted in red. The row will not actually be deleted until the user hits the "Save" button in the route editor. Only the save button on the route editor must be selected to finalize a row deletion; the "cancel" button on the map display toolbar will undo row deletion.
 
-* Errors are shown when the user types something into a cell in an unacceptable format; for example, the "delay" column only accepts integers between 0 and 10000 and any character other than a number will trigger an error. Errors are denoted by the cell turning light pink. The user will be unable to save the route editor while an error is present within it. Error information is also displayed on the bottom of the route editor dialogue window. Specific information about the error may be displayed by hovering over the light pink colored cell to display a message detailing the error. BotWay does not perform any checks on the tag column, route column, or the inside of a command. This is because the route editor is actively referencing routeData.xml and tagData.xml. BotWay performs no checks on the contents of commands to ensure maximum interoperability with other robots and systems.
+* The "undo" button or "ctrl z" will revert one change the user has made in the route editor per press. This will not revert a cell that the user is currently editing. Cells are only changed once the user clicks away from a cell. To exit a cell without making changes, click the "Escape" key. When adding multiple routes at once, the undo button will only remove one route line at a time. The undo button will undo a line deletion, but the cell color in that line will not update immediately.
+
+* The "redo" button or "ctrl y" will restores an edit that was previously undone.
+
+* Errors are shown when the user types something into a cell in an unacceptable format; for example, the "delay" column only accepts integers between 0 and 10000 and any character other than a number will trigger an error. Errors are denoted by the cell turning light pink. The user will be unable to save the route editor while an error is present within it. Error information is also displayed on the bottom of the route editor dialogue window. Specific information about the error may be displayed by hovering over the cell to display a message detailing the error. BotWay does not perform any checks on the tag column, route column, or the inside of a command. This is because the route editor is actively referencing routeData.xml and tagData.xml. BotWay performs no checks on the contents of commands to ensure maximum interoperability with other robots and systems.
 
 * The Jump column is included for cases when the robot will pass over one tag multiple times when completing a task and needs different commands to be sent each time it passes over the tag. Say a robot wants to pull into a station, drop off a cart, reverse out and return to its charging station. However, when it reverses, it sees a tag for a second time during the task. If the route is unchanged, then the robot would stop reversing and proceed back under the cart. If the route was changed when the robot dropped off the cart, then the robot may pass over the tag with a new command.
 
@@ -83,15 +88,17 @@ Using the same example Route 1A, one of its tags is displayed below for more pre
 	<cmd>
 	    <PullBuddy jump="R1">{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"} 
             </PullBuddy>
+            <BigBuddy jump="R3">{route:"1A",tag:"A2",tapeSide:"L",fScan:"9",rScan:"0",speed:"500",direction:"F",pin:"U",action:"N",value:"0"} 
+            </BigBuddy>
 	</cmd>
     </tag>
 </route>
 
 ```
 
-* Route ID represents the Route name. Route names can be unique alphanumeric strings.
+* Route ID represents the Route name. Route names can be unique alphanumeric strings. Each route in routeData.xml needs a route ID declaration.
 * Tag ID represents the Tag name. Tag names match the name of the Tags scanned by an AGV or by the waypoint names for an AMR. 
 * Cmd is used to store the commands that are sent to a robot when that Route and Tag combination are sent to Botway via the robots [TagRead](#) topic.
-* The Pullbuddy identifier is used to set the specific elements of the command that will be sent to any Pullbuddy that scans RFID Tag A2 while on Route 1A. There can be additional commands for this tag under different robot names. A tag can have unique instructions for each robot type that reads it
+* The Pullbuddy identifier is used to set the specific elements of the command that will be sent to any Pullbuddy that scans RFID Tag A2 while on Route 1A. There can be additional commands for this tag under different robot names. an example for BigBuddy is inserted here. Both PullBuddy and BigBuddy robots can read this tag, but they will be sent different commands.
 * A command can be limited to a single client type from among the clients in clientData.xml; they client type is specified in the "recipient type" column in the route editor. 
 * Commands can be stacked and made to run in Sequential order with [Stacked Commands](#) and [Delayed Commands]
