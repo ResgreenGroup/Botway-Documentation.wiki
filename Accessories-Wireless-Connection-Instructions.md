@@ -7,7 +7,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 4. Connect to the network and enter the default password of "password".
 5. Visit the sign-in page via the automatic pop-up on your computer/smartphone or visit 192.168.4.1 via a web browser.
 6. Click on the Setup button to configure BotWay and MQTT Settings.
-7. Set your device information and hit save at the bottom of the screen.
+7. Set the device information and hit save at the bottom of the screen.
 8. Return to the home page or 192.168.4.1 again and click WiFi Setup
 9. Click on the SSID that matches your BotWay network.
 10. Enter the network password and connect.
