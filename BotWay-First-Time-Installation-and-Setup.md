@@ -115,7 +115,8 @@ In order to change the default password, edit tags, triggers, etc you need to lo
 ### Step 2. Changing Properties and <a name="PropsSettings">Settings</a>
 
 #### Changing Settings
-BotWay has a graphical settings menu that can safely edit many of the properties stored in "botway.properties". If you prefer to change the file manually skip this section. However we recommend using the settings menu.
+BotWay has a graphical settings menu that can safely edit most of the properties stored in "botway.properties". 
+Note: A few properties, reserved for advanced settings, can only be change manually in the file. Only a qualified technician should edit the file directly.
 #### 1. Make sure you are logged in as Admin. The Login menu is located under File/Login.
 ![BotwayLoginAdminSuccess Shadow](https://user-images.githubusercontent.com/90463213/160250809-5b8b791f-5efa-45fb-89f5-dbb115bca84e.png)
 #### 2. Click Settings under File/Settings
