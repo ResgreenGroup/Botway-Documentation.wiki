@@ -11,7 +11,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
 
 
         * Edit
-            * The Edit button enables Edit Mode. When in edit mode, the Admin will be unable to send robots a "go" or a "set route" command from the menu accessed by right-clicking a robot tile. When you are in Edit Mode the button will change to "Save".
+            * The Edit button enables Edit Mode. When in edit mode, the Admin will be unable to send robots a "go" or a "set route" command from the menu accessed by right-clicking a robot tile. While in Edit Mode the "Edit" button will change to "Save".
         * Cancel
             * The "Cancel" button removes any changes made while in Edit Mode and exits out of edit mode. 
         * Show Dock
@@ -60,7 +60,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
                 * Opens a table that allows the user to declare or delete cycles. Cycles are used for data collection regarding time to complete a task, uptime percentage, and more. Cycles begin with a start tag and start route, and they end with an end tag and end route. This means that multiple routes and jobs can make up one cycle. The cycle metrics are tracked by robot and are accessed from the robot's status page. Visit the [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles) page for more specific information on creating and using cycles.
 * Map Display Area
     * The Map Display Area shows the map, tags and currently active robots. The Map is a background image that tags are displayed over. Images of the form .jpg, .bitmap, and .png can be uploaded to BotWay. Tags are separate from the map image; the user does not need to label tags on their map image before they upload it. The Map image can be changed in the [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu while logged in as Admin.
-        Image: Example Map Image. NOTE: This example has a white background. You can use a transparent background for your map.
+        Image: Example Map Image. NOTE: This example has a white background. A transparent background can be used instead.
         
         ![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
     * Tags in the map display
@@ -75,12 +75,12 @@ Image: Map Display Area (Several Vehicles)
 ![BW Map View Full Shadow](https://user-images.githubusercontent.com/90463213/160256077-1de513ab-224c-43cc-9f55-ad8572f8feba.png)
 <!--        * Docked Tags
             * When a new tag is created it automatically is placed in the dock.
-            * To show the Dock you must be in Edit Mode and must toggle the "Show Dock" checkbox.
+            * To show the Dock toggle the "Show Dock" checkbox wile in edit mode.
             * Tags are shrunk to save space in the Dock, but will grow to full size when placed on the map.
         * Active Tags
             * When a tag is placed on the map it becomes Active.
             * Active Tags can be placed anywhere on the Map by clicking and dragging them to the proper position.
-            * You can change the location of the Tag text by right clicking on a Tag on the Map while in Edit Mode.
+            * Change the location of the Tag text by right clicking on a Tag on the Map while in Edit Mode.
                 * It will snap between the Top, Right, Bottom, Left sides with each right click.
                 * The color of the Tag number text can be changed by Admin users in the [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings).
             * Traffic Tags are tags that have been turned into traffic stops and they have a different appearance than normal tags: they look like a large grey octagon rather than a small black dot.
