@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
 ## Summary
-Botway's [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar) is located at the very TOP of the screen at all times. The Toolbar lets you select from [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) and [Help](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Help).
+Botway's [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar) is located at the very TOP of the screen at all times. The Toolbar lets contains the [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) menu and the [Help](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Help) menu.
 
 Image: BotWay Toolbar
 
@@ -9,7 +9,7 @@ Image: BotWay Toolbar
 ***
 
 ### <a name="Files">Files</a>
-Files contains access to the Login Menu/Logout Button and the Settings Menu. When logging in, there are 3 different access levels: monitor, operator, and admin. Each access level has its own password. The Login menu will change to Logout when you are logged in.
+Files contains access to the Login Menu/Logout Button and the Settings Menu. When logging in, there are 3 different access levels: monitor, operator, and admin. Each access level has its own password. The Login menu will change to Logout while the user is logged in.
 
 Image: Password Input Window
 
@@ -27,7 +27,7 @@ Image: While Logged Out
 View our tutorial here: [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#AccessLevels)
 
 ### [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
-The Settings menu is accessed under the "Files" menu in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). You can only access Settings while logged in as an Admin. The Settings menu lets you edit the following:
+The Settings menu is accessed under the "Files" menu in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). The settings menu can only be accessed while logged in as an Admin and it allows the following items to be edited.
 - [Logo Image](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Logo-Image)
 - [Map Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Map-Image)
 - [Job Queue Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Job-Queue-Settings)
@@ -47,7 +47,7 @@ Image: Settings menu
 
 ![Help Menu New](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/6761b845-a90e-4350-b326-d46c1cba301e)
 
-Help contains access to the About Page, a link to the Wiki, and the monitor window. The "About BotWay" option opens a window that contains the BotWay version number and a link to RGGI's website. The "BotWay Wiki" option takes you to this wiki's homepage. The monitor option opens a separate window that contains the monitor. The Monitor is a debugging tool and shows all currently connected devices and robots. It contains the following:
+Help contains access to the About Page, a link to the Wiki, and the monitor window. The "About BotWay" option opens a window that contains the BotWay version number and a link to RGGI's website. The "BotWay Wiki" option takes the user to this wiki's homepage. The monitor option opens a separate window that contains the monitor. The Monitor is a debugging tool and shows all currently connected devices and robots. It contains the following:
 - Robot and Device Info
 - Message Board
 
