@@ -23,11 +23,22 @@ After logging in as an admin, click the "Edit Routes" Button to display a grid o
 
 ![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
 
-* Cells can be edited by single or double clicking the cell. Editing with a single click will overwrite what was previously written in a cell. Double clicking will bring up the cursor and allows for precise editing of existing text. Once a cell has been edited and the user selects another cell, the changed cell will turn yellow to let the user know it has been changed.
+* Cells can be edited by single or double clicking the cell. Editing with a single click will overwrite what was previously written in a cell. Double clicking will bring up the cursor and allows for precise editing of existing text. Once a cell has been edited and the user selects another cell, the changed cell will turn yellow to let the user know it has been changed. 
 
 * The "Insert Above" and "Insert Below" buttons are used to create new rows. When these are pressed after a cell is selected, a new empty row will appear above or below the row containing the cell. These buttons can also be used to add multiple rows. When the user selects a column of cells, then presses one of these buttons, BotWay will insert a number of new rows equal to the number of rows that the user highlighted; If the user were to highlight a column of 17 cells then press the "Insert Below" button, then 17 blank rows will be inserted below the bottom-most entry in the highlighted column.
 
 * The "Remove Row" Button is used to delete selected rows. Highlight cells in one or more rows then press this button to put them into a "To Be Deleted" state; the row will be grayed out and its row number will be highlighted in red. The row will not actually be deleted until the user hits the "Save" button in the route editor. Only the save button on the route editor must be selected to finalize a row deletion; the "cancel" button on the map display toolbar will undo row deletion.
+
+* The user can use the key combination of "ctrl" and the quotation marks key to copy information from existing cells. When a cell is selected and this command is used, the information in the cell above the selected cell is copied and pasted into the selected cell. This can be used to fill multiple cells at once as well. If the user highlights a column of cells and performs this action, then every highlighted cell will be filled with the information from cell above the topmost entry in the highlighted column of cells. This also applies to multiple selected columns at once. If the user highlights multiple columns of cells and uses "ctrl '," then each column will be filled with information from the cell immediately above each column. An example is shown in the images below.
+
+Image: An array of empty cells highlighted in preparation for using "ctrl" and the quote key to copy above information.
+
+![ctrlquotedemo1](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/3505a607-523e-4a23-89ad-7d9bee4ca206)
+
+Image: Same array of cells filled with copies of the information above the highlighted columns.
+
+![ctrlquotedemo2](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/fd4a8e29-3845-47fd-828d-f5510cb69b96)
+
 
 * The "undo" button or "ctrl z" will revert one change the user has made in the route editor per press. This will not revert a cell that the user is currently editing. Cells are only changed once the user clicks away from a cell. To exit a cell without making changes, click the "Escape" key. When adding multiple routes at once, the undo button will only remove one route line at a time. The undo button will undo a line deletion, but the cell color in that line will not update immediately.
 
@@ -36,6 +47,8 @@ After logging in as an admin, click the "Edit Routes" Button to display a grid o
 * Errors are shown when the user types something into a cell in an unacceptable format; for example, the "delay" column only accepts integers between 0 and 10000 and any character other than a number will trigger an error. Errors are denoted by the cell turning light pink. The user will be unable to save the route editor while an error is present within it. Error information is also displayed on the bottom of the route editor dialogue window. Specific information about the error may be displayed by hovering over the cell to display a message detailing the error. BotWay does not perform any checks on the tag column, route column, or the inside of a command. This is because the route editor is actively referencing routeData.xml and tagData.xml. BotWay performs no checks on the contents of commands to ensure maximum interoperability with other robots and systems.
 
 * The Jump column is included for cases when the robot will pass over one tag multiple times when completing a task and needs different commands to be sent each time it passes over the tag. Say a robot wants to pull into a station, drop off a cart, reverse out and return to its charging station. However, when it reverses, it sees a tag for a second time during the task. If the route is unchanged, then the robot would stop reversing and proceed back under the cart. If the route was changed when the robot dropped off the cart, then the robot may pass over the tag with a new command.
+
+* When saving the route editor, both the save button in the route editor dialogue window and the save button in the map display toolbar must be clicked to save the new route data. Otherwise, the route data will not be updated. Furthermore, if the user adds new lines to the route editor, saves, and closes it, then the new route lines will be sorted by route name.
 
 ***
 
