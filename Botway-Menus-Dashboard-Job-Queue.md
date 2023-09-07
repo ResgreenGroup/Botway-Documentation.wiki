@@ -6,7 +6,7 @@ When the robot receives a job it does one of two things: it will either start th
 
 There are 3 different Job Types: Concurrent, Consecutive or Exclusive. Concurrent jobs may be run simultaneously. Consecutive jobs will wait for the previous job to complete before starting a new Consecutive job. Exclusive jobs allow only one Exclusive job, per Route, to be queued at a time. 
 
-Each job is configured, an end tag and end route must be provided. When the robot reaches the end tag while on the end route, it signals the end of the job. A job's status at end can be configured to be Completed or Staged.  If Status at End = "Completed", the job will complete when the Robot reaches the end tag/route.  If the Status at End = "Staged" the job status will change to "Staged" when the Robot reaches the end tag/route. In this case, the job is not completed until a completor button is pressed. This is used in cases where an secondary process (such as a fork truck pickup/drop-off) is needed before the job can be finished.
+Each job is configured with an end tag and end route. When the robot reaches the end tag while on the end route, it signals the end of the job. A job's status at end can be configured to be Completed or Staged.  If Status at End = "Completed", the job will complete when the Robot reaches the end tag/route.  If the Status at End = "Staged" the job status will change to "Staged" when the Robot reaches the end tag/route. In this case, the job is not completed until a completor button is pressed. This is used in cases where an secondary process (such as a fork truck pickup/drop-off) is needed before the job can be finished.
 
 Image: Job Queue
 
