@@ -26,16 +26,16 @@ BotWay can be customized and managed through a series of .xml files. A descripti
 
     ![clientTypes Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/fbac37b3-4b22-43e0-bed8-fec20c4571fc)
 
-    * jobData.xml: This file contains information that initializes each job queue in the Job queue display part of the BotWay dashboard and it contains information on every job currently in each queue. Shown below is an example of jobData.xml. In this example, there is one queue initialized with one station in the queue that can dispense jobs. Furthermore, there are two completed jobs in the queue. To add additional queues and stations, creating them manually in jobData.xml is required; there is no way to do this in BotWay currently. DO NOT modify individual jobs in the .xml file; that is handled by BotWay
+    * jobData.xml: This file contains information that initializes each job queue in the Job queue display part of the BotWay dashboard and it contains information on every job currently in each queue. Shown below is an example of jobData.xml. The only parts of jobData.xml that the user should modify are the initialization of queues and stations. DO NOT touch the individual jobs in a queue. Job queues are initialized with a queue name. Stations in the job queue are formed from a return route and a tag ID. The tag ID specifies the tag that is to be turned into a station and the return route specifies the route that a robot will take after it completes a job that was assigned at that station.
 
-    Image: jobData.xml example.
+    Image: jobData.xml example. Job Queue "A" is initialized on line 4, then tag 18 is turned into a station on line 5. Whenever a robot is assigned a job from queue "A" at tag 18 and completes the job, then the robot will be instructed to begin traveling on route 10. Lines 6 and 21 contain information about individual jobs in the queue.
 
     ![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/72bda914-b85e-4621-927f-a234c5b8843e)
 
     * monitor.Log: This is a text document where the BotWay writes all logged information to.
     * routeData.xml: This file contains the route information that robots can travel along. Routes can be made from within BotWay or made directly in routeData.xml. Wherever a route is created, the other location is updated whenever route data is saved. Shown below is an example of routeData.xml. Be mindful of whether the robots accept short form or long form commands; this example has long form commands.
 
-    Image: routeData.xml example.
+    Image: routeData.xml example. To manually create route data in routeData.xml, initialize a route like on line 3 and give it a name. Then, initialize a tag and give it a name like on line 4 or line 9. Initialize a command at each tag for each robot type that will travel the route. This example contains commands for PullBuddy robots only. The command must be surrounded by double quotes or curly braces. Commands in curly braces must be properly formed JSON. BotWay does not check or modify anything inside a command; it just sends the command to the robot and relies on the robot being able to decipher it. This is to maximize interoperability with environments that use BotWay but do not have RGGI Robots.
 
     ![routeData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/582bd5ec-4552-4817-b0b4-5355f4433892)
 
