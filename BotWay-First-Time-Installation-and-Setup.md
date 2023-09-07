@@ -64,8 +64,10 @@ Image: Screenshot of Services in Windows to confirm Mosquitto Broker is running
 
 ### Step 1. Setting Access Level <a name="AccessLevels">Passwords</a>
 
-#### What are the Access Levels and Privilege's?
-Access Levels are used in Botway to limit the access to settings or features to specific users. When you first install a fresh copy of Botway you will find the edit and settings menus are locked (greyed) out. This is because there are 3 levels of access for users. By default Botway starts in Monitor Mode. The table below shows the various features of each access level.
+#### What are the Access Levels and Privileges?
+BotWay supports 3 access levels: Admin, Operator, and Monitor. Access Levels are used to limit access to settings and features based on login status. By default Botway starts with Monitor access. 
+
+The table below shows the privileges for each access level.
 
 | Privilege | Admin  | Operator | Monitor <br />(logged out)|
 | ------------- | :-------------: | :-------------: | :-------------: |
@@ -116,7 +118,7 @@ In order to change the default password, edit tags, triggers, etc you need to lo
 
 #### Changing Settings
 #### BotWay has a graphical settings menu that can safely edit most of the properties stored in "botway.properties".
-Note: A few properties, reserved for advanced settings, can only be change manually in the file. Only a qualified technician should edit the file directly._
+Note: A few properties, reserved for advanced settings, can only be change manually in the file. Only a qualified technician should edit the file directly.
 #### 1. Make sure you are logged in as Admin. The Login menu is located under File/Login.
 ![BotwayLoginAdminSuccess Shadow](https://user-images.githubusercontent.com/90463213/160250809-5b8b791f-5efa-45fb-89f5-dbb115bca84e.png)
 #### 2. Click Settings under File/Settings
@@ -145,8 +147,8 @@ Below is an explanation for each of the settings you can control from the settin
 
 
 #### Changing the "botway.properties" File
-1. "botway.properties" is an XML file used to control the configuration of Botway. Most items are controllable via the File/Settings menu in Botway. Direct editing of this file should only be done by qualified technicians.
-    - NOTE: If you intend manually edit the file, make sure BotWay is closed before edits are made.
+1. "botway.properties" is an XML file used to control the configuration of Botway. Most items are controllable via the File/Settings menu in Botway. <br>**Direct editing of this file should only be done by qualified technicians.**
+    - If manually editing this file, make sure BotWay is closed before edits are made.
     - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\botway.properties
     - Default file: 
     - ```
@@ -222,7 +224,7 @@ Below is an explanation for each of the settings you can control from the settin
 ### Step 3. Changing Map <a name="MapImages">Images</a>
 
 1. Create an image of your Tape/Map Layout in .png format.
-    - Recommended Resolution for Maps should be 1250px x 700px, However Botway will leave your image aspect ratio as is so it will display, but may not fully fill in the screen space otherwise.
+    - Recommended resolution for map images should be 1250px x 700px, Botway will resize the image, while preserving its aspect ratio, to best fill the map space.
     - Example Map Below:
     -![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
 2. Add the image to the images folder in your Botway<Version Num> folder.
@@ -231,7 +233,7 @@ Below is an explanation for each of the settings you can control from the settin
 3. Change the map image under File/Settings in Botway to match your new map file name. 
     - ![MapSettings Shadow](https://user-images.githubusercontent.com/90463213/160251791-a8be4d87-e8dd-4780-b91f-c9cbee77b5af.png)
 4. Click OK to load your new map file as the background image in Botway.
-    - NOTE: You must re-adjust your Tag locations on screen after changing your background image.
+    - NOTE: You may need to re-adjust your Tag locations on screen after changing your background image.
 ***
 
 ### Step 4. Confirming Network/Server <a name="ConfirmNetwork">Communication</a>
@@ -239,7 +241,7 @@ Below is an explanation for each of the settings you can control from the settin
 1. Access the "botway.properties" file in your Botway folder
     - More Information Here: [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-2-changing-properties-and-settings)
     - Confirm or edit the IP address and Port listed under the <mqtt> tag
-    - NOTE: If your Broker and Botway are located on the same computer the default address of 127.0.0.1 (localhost) will work. Otherwise you must change the "host" tag to your Broker computer's IP address.
+    - NOTE: If your Broker and Botway are located on the same computer the default address of 127.0.0.1 (localhost) may be used. Otherwise, you must change the "host" tag to your Broker computer's IP address.
     - ```
       <mqtt>
         <host>127.0.0.1</host>
