@@ -1,17 +1,18 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)->[Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
 ### <a name="MapDisplay" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display">Map Display</a>
-The Map Display shows the current map, all undocked [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) and allows access to most of the windows an operator will ever need. The Map Display is broken up into the following areas of interest:
+The Map Display shows the path map, [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags), Robot labels, status, and is broken up into the following areas of interest:
 * <a name="MapDisplayToolbar">Map Display Toolbar</a>
     * The Map Display Toolbar contains controls for creating, editing and deleting [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). It also contains access to the edit menus for [Buttons](), [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers), [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) and [Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles). Items on the toolbar are restricted to Admins only. In order to enable editing, click the "Edit" Button. While in edit mode, the toolbar will change as shown below:
     * Image: Run Mode
 ![BotWayMapMenuScreen](https://user-images.githubusercontent.com/90463213/203343822-37dfb276-ba31-498e-bdf9-05efb5948920.png)
 
-    * Image: Edit Mode active
+    * Image: Edit Mode
 ![BotWayMapMenuEditScreen](https://user-images.githubusercontent.com/90463213/203344493-488390a8-2bcb-4e46-ad1e-fc2ff157aa95.png)
 
 
         * Edit
-            * The Edit button enables Edit Mode. When in edit mode, the Admin will be unable to send robots a "go" or a "set route" command from the menu accessed by right-clicking a robot tile. While in Edit Mode the "Edit" button will change to "Save".
+            * The Edit button enables Edit Mode. While in edit mode all other toolbar buttons are enabled and the "Edit" button will change to "Save".
+<br> _Note: While in Edit Mode the user will **be unable to send robots a "go" or a "set route"** command from the menu accessed by right-clicking a robot tile._
         * Cancel
             * The "Cancel" button removes any changes made while in Edit Mode and exits out of edit mode. 
         * Show Dock
@@ -33,7 +34,7 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
         ![Zoom Slider](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/47969915-9599-4ede-9055-a4dcaf08d27d)
 
         * Tags
-            * The "Tags" button opens a dialog box to enter new tag numbers. Tags can be listed individually, comma separated or using multiple lines. This dialog box allows tags to be added or removed after the numbers have been entered.  example below:
+            * The "Tags" button opens a dialog box to enter a list of tag numbers to be Added or Removed. Tags can be listed individually on a single line with white-space (space, tab... etc) or a comma separating them or on multiple lines. This dialog box allows tags to be added or removed after the numbers have been entered.  example below:
 
             * Image: Window to add or remove tags
 
@@ -41,10 +42,10 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
             ![Tags Window](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/6a44cfc4-d461-4c34-9bef-b122a3ed68e5)
 
 
-        * Special Menus
+        * Edit Buttons
             * There are 4 Edit buttons on the Map Display Toolbar. Each one opens a configuration dialog that allows for advanced modifications to workflow and metrics. For more information, visit the individual pages.
 
-             Image: Special Menu Buttons
+             Image: Edit Buttons
 
              ![BotWayMapMenuEditButtonsScreen](https://user-images.githubusercontent.com/90463213/203345585-cf873826-dbe5-4781-9710-bb25a6550986.png)
             
@@ -52,19 +53,22 @@ The Map Display shows the current map, all undocked [Tags](https://github.com/Re
                 * Opens a table, similar in nature to a spreadsheet, that allows the user to change the composition of routes. The user can add or remove tags to a route or change the command sent from BotWay to a robot at a specific tag. Visit the [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) page for more specific information regarding route creation and usage.
 
             * Edit Buttons
-                * Opens a table that allows the user to add or remove commands tied to specific physical or virtual buttons. These allow users to interact with BotWay without needing to be at the computer that runs it. Visit the [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu) page for more specific information on creating and using button commands.
+                * Opens a table that allows the user to add or remove commands tied to specific physical or virtual buttons. Buttons allow users to interact with BotWay from remote locations along the route. Among other actions, Buttons can be used for requesting and releasing a Robot and for adding jobs to the Job Queue. Visit the [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Edit-Buttons-Menu) page for more specific information on creating and using button commands.
 
             * Edit Triggers
-                * Opens a table that allows the user to initialize or delete supplemental actions. Triggers are usually how devices interact with BotWay. This table allows the user to create a Boolean condition based on physical properties of a robot or the track it travels on; some properties that may be used include any robots arriving at a tag, robot traffic status, specific robot conditions, and more. The language used to create the conditions is Java. Every trigger ever created is stored and BotWay checks all of them when it evaluates triggers. When a condition is tripped, BotWay sends a command to a target vehicle or device. This command can be customized as well. Visit the [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) Page for more specific information on creating and using triggers.
+                * Opens a table that allows the user to initialize or delete supplemental actions. Triggers are usually how devices interact with BotWay. This table allows the user to create a Boolean expression based on conditions and properties BotWay tracks. Some conditions that may be used include: a robot arriving at a tag, a robot's traffic status, specific robot conditions, and more. Once configured, all triggers are evaluated every time BotWay checks triggers conditions. When a condition is TRUE, BotWay sends the Action Commands to the target Client (Robot or Device). Visit the [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers) Page for more specific information on creating and using triggers.
             * Edit Cycle Definitions
                 * Opens a table that allows the user to declare or delete cycles. Cycles are used for data collection regarding time to complete a task, uptime percentage, and more. Cycles begin with a start tag and start route, and they end with an end tag and end route. This means that multiple routes and jobs can make up one cycle. The cycle metrics are tracked by robot and are accessed from the robot's status page. Visit the [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles) page for more specific information on creating and using cycles.
 * Map Display Area
     * The Map Display Area shows the map, tags and currently active robots. The Map is a background image that tags are displayed over. Images of the form .jpg, .bitmap, and .png can be uploaded to BotWay. Tags are separate from the map image; the user does not need to label tags on their map image before they upload it. The Map image can be changed in the [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings) menu while logged in as Admin.
-        Image: Example Map Image. NOTE: This example has a white background. A transparent background can be used instead.
+
+Image: Example Map Image. NOTE: This example image has a white background; A transparent background may also be used.
         
-        ![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
-    * Tags in the map display
-        Tags may be created from the "Tags" button in edit mode. Once the tags are on the map image, they may be manipulated in several ways. Left-click and drag to move the tag around. Right-click a tag to change the location of its label text; the text cycles clockwise around the dot with each right-click. The color of the tag labels may be changed in the settings menu while logged in as an admin. A tag may be turned into a traffic stop by double clicking it, then double clicking any tags the user wishes to have right of way over it. Tags that have been turned into a traffic stop look like a grey octagon instead of a black dot. Tags may have a button associated with them. If this is the case, then the tag will show a white ring inside inscribed of it. Robots will show up as red, green, or yellow  when at a tag depending on their status. The map updates every 5 seconds or whenever a change occurs.
+![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
+    
+* Tags in the map display
+
+Tags may be created from the "Tags" button in edit mode. Once the tags are on the map image, they may be manipulated in several ways. Left-click and drag to move the tag around. When the mouse is over a tag, the tag will display its bounding box. The tag can then be moved using the arrow keys. Right-click a tag to change the location of its label text; the text cycles clockwise around the dot with each right-click. The color of the tag labels may be changed in the settings dialog. A tag may be turned into a traffic stop by double clicking it, then double clicking any tags the user wishes to have right of way over it. Tags that have been turned into a traffic stop look like a grey octagon instead of a black dot. Tags may have a button associated with them. If this is the case, then the tag will show a white ring inscribed in it. Tags will show up as red, green, or yellow depending the status of the Robot at that tag.
 
 Image: Map Display Area (No Active Vehicles)
 
