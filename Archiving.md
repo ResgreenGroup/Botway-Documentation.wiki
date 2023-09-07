@@ -46,7 +46,7 @@ This controls how often, in days, the archive is to be run. For example, if set 
 The date of the next archive run. This will be in the form(YYYYMMDD-HHMMSS).  This date only needs to be set once and then is maintained by the archiver.
 
 ```<src\>```
-Src will hold the path and pattern. These will point to and specify which files you would like to archive.
+Src will hold the path and pattern. These will point to and specify which files to archive.
 
 ```<path\>```
 Specifies the folder location of the files to be archived. _Note: using %dataPath% will set the path to the same as the "dataPath" entry set at the top of this properties file. Additionally using . or .. refers to the BotWay working folder or the parent of the BotWay working folder, respectively._ 
