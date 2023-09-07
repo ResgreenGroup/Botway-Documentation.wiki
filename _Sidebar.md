@@ -22,7 +22,7 @@
 
 ***
 
-### [Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
+### [Botway Menus and Toolbars](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
 <details>
   <summary>More</summary>
 
