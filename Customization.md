@@ -8,7 +8,7 @@ BotWay can be customized and managed through a series of .xml files. A descripti
 
 * Data: This folder contains locations where BotWay persists information in several .xml files regarding specific aspects of BotWay. The admin can specify which folder in Data is to be the current data path for BotWay in BotWay Properties. SubFolders can be made here but that will require the user to change the working folder in BotWay. Properties. Most .properties files can be changed from the settings menus well, but not as extensively as editing them here.
 
-    * ButtonData.xml: This stores all of the created button commands from BotWay. When an operator creates anything new from the "buttons" window in edit mode in BotWay, the data for it can be found here. Every line of a button in buttonData.xml can be modified with the button editor window in edit mode; there is no need to manually change the button data in this file. For a full description of each  button and what it does, see the [Buttons Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons).
+    * ButtonData.xml: This stores all of the created button commands from BotWay. When an admin creates anything new from the "buttons" window in edit mode in BotWay, the data for it can be found here. Every line of a button in buttonData.xml can be modified with the button editor window in edit mode; there is no need to manually change the button data in this file. For a full description of each  button and what it does, see the [Buttons Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons).
 
     Image: ButtonData.xml example. Contains one example of each button type.
 
@@ -20,13 +20,13 @@ BotWay can be customized and managed through a series of .xml files. A descripti
 
     ![clientData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f60fa5cd-6d77-4bb1-b183-42138d1ea321)
 
-    * clientTypes.xml: This file stores all acceptable clients that may subscribe to and interact with BotWay. If a particular robot or device is not in this list, it will be ignored by BotWay. Shown below is an example of clientTypes.xml. This example details a list of acceptable robots that may interact with the instance of BotWay run by ResGreenGroup.
+    * clientTypes.xml: This file stores all acceptable clients that may subscribe to and interact with BotWay. If a particular robot or device is not in this list, it will be ignored by BotWay. Shown below is an example of clientTypes.xml. This example details a list of acceptable robots that may interact with the instance of BotWay run by ResGreenGroup. Robots report their client type in their IdentityReport topic.
 
     Image: clientTypes.xml example
 
     ![clientTypes Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/fbac37b3-4b22-43e0-bed8-fec20c4571fc)
 
-    * jobData.xml: This file contains information that initializes each job queue in the Job list in BotWay as well as information on every job currently in each queue. Shown below is an example of jobData.xml. In this example, there is one queue initialized with one station in the queue that can dispense jobs. Furthermore, there are two completed jobs in the queue. To add additional queues and stations, creating them manually in jobData.xml is required; there is no way to do this in BotWay currently. DO NOT modify individual jobs in the .xml file; that is handled by BotWay
+    * jobData.xml: This file contains information that initializes each job queue in the Job queue display part of the BotWay dashboard and it contains information on every job currently in each queue. Shown below is an example of jobData.xml. In this example, there is one queue initialized with one station in the queue that can dispense jobs. Furthermore, there are two completed jobs in the queue. To add additional queues and stations, creating them manually in jobData.xml is required; there is no way to do this in BotWay currently. DO NOT modify individual jobs in the .xml file; that is handled by BotWay
 
     Image: jobData.xml example.
 
