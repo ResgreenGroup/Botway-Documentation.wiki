@@ -19,7 +19,7 @@ After logging in as an admin, click the "Edit Routes" Button to display a grid o
 
 * Jump Route: what route the robot will change to once the tag specified on this line is read
 
-* Command sent to the robot. [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#command-json-definition) for a description of all supported actions. Commands may be enclosed by quotes or curly braces. Quoted commands are sent to the Robot as-is. Command inclosed inside curly braces are sent as a JSON object and must be properly formed JSON. 
+* Command sent to the robot. Commands are sent to the Robot in the "data1" element of the Action Topic.  [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#command-json-definition) for a description of all supported actions. Commands may be enclosed by quotes or curly braces. Quoted commands are sent in "data1" as simple text. Commands enclosed in curly braces are sent in "data1" as a JSON object and must be properly formed JSON. 
 
 ![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
 
