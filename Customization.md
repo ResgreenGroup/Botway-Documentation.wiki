@@ -6,17 +6,13 @@ BotWay can be customized and managed through a series of .xml files. A descripti
 
 ***
 
-* Data: This folder contains locations where BotWay persists information in several .xml files that regarding specific aspects of BotWay. The admin can specify which folder in Data is to be the current data path for BotWay in BotWay Properties. SubFolders can be made here but that will require the user to change the working folder in BotWay.Properties. Most .properties files can be changed from the settings menuas well, but not as extensively as editing them here.
+* Data: This folder contains locations where BotWay persists information in several .xml files regarding specific aspects of BotWay. The admin can specify which folder in Data is to be the current data path for BotWay in BotWay Properties. SubFolders can be made here but that will require the user to change the working folder in BotWay. Properties. Most .properties files can be changed from the settings menus well, but not as extensively as editing them here.
 
-    * ButtonData.xml: This stores all of the created button commands from BotWay. When an operator creates anything new from the "buttons" tab in edit mode in BotWay, the data for it can be found here. Shown below is an example created button and its associated data in buttonData.xml. Each field in the button creation menu (top image) has an associated customizable line in the .xml file (bottom image). 
+    * ButtonData.xml: This stores all of the created button commands from BotWay. When an operator creates anything new from the "buttons" window in edit mode in BotWay, the data for it can be found here. Every line of a button in buttonData.xml can be modified with the button editor window in edit mode; there is no need to manually change the button data in this file. For a full description of each  button and what it does, see the [Buttons Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons).
 
-    Image: The button creation menu in BotWay Editor.
+    Image: ButtonData.xml example. Contains one example of each button type.
 
-    ![Button Creator Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/3013e297-11ab-444e-a2c6-741a1e48e9b5)
-
-    Image: Associated data in buttonData.xml.
-
-    ![ButtonData Screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/bc43bc85-e043-4519-8632-37b1fdc601fe)
+    ![buttonData 2_5_10](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/503a5926-a87e-4131-86bc-4a5c21979ed6)
 
     * clientData.xml: This file stores information on every client that has ever connected to this instance of BotWay including their uuid, vehicle name, manufacturer, client model, client serial number, timestamp of last connection, last route, and last tag read. Shown below is an example of clientData.xml.
 
@@ -37,13 +33,13 @@ BotWay can be customized and managed through a series of .xml files. A descripti
     ![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/72bda914-b85e-4621-927f-a234c5b8843e)
 
     * monitor.Log: This is a text document where the BotWay writes all logged information to.
-    * routeData.xml: This file contains the route information that robots can travel along. Routes can be made from within BotWay or made directly in routeData.xml. Wherever a route is created, the other location is updated whenever route data is saved. Shown below is an example of routeData.xml. Be mindful of whether your robots accept short form or long form commands; this example has long from.
+    * routeData.xml: This file contains the route information that robots can travel along. Routes can be made from within BotWay or made directly in routeData.xml. Wherever a route is created, the other location is updated whenever route data is saved. Shown below is an example of routeData.xml. Be mindful of whether the robots accept short form or long form commands; this example has long form commands.
 
     Image: routeData.xml example.
 
     ![routeData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/582bd5ec-4552-4817-b0b4-5355f4433892)
 
-    * stagingData.xml: This file contains information for customizing staging areas in BotWay. Staging areas are collections of tags that are given special status as places where loading and unloading of LHFs takes place. BotWay can query the tags in a staging area and then direct an incoming robot to the first instance of a tag with the staging state that matched its query. Each staging area needs its own block of code in here and each area can have multiple stations. Follow the format of the image shown below to create stations in a staging area. Each station has a position in the dynamic staging status screen on the BotWay dashboard; the position information is supplied in the cell information line, shown in lines 4, 11, and 18 below. The dynamic staging status area is broken up into a grid with the position in the top left possessing the coordinates row = 0, column = 0. The cell's position moves to the right if column value is increased and moves down if the row value is increased. The cell ID is a unique string that BotWay pings when the station is queried. The tag assigned to the station is given in the "tag" line. When a robot is trying to enter a staging area, BotWay must be given either a "stagePut" command or a "stageGet" command. "StagePut" commands are for when the robot will be dropping of an LHF and "stageGet" commands are for when the robot will be retrieving an LHF from the staging area. "PutRouteID" specifies which route to switch the robot to when BotWay performs a "stagePut" command and this station is the location that the robot is assigned. "GetRouteID" specifies which route top switch to if BotWay performs a "stageGet" command and this station is where the robot is assigned. Finally, the "status" line specifies what the occupancy state of the station is. This can be changed here, by BotWay performing a "stageSet" command, or by control clicking a cell in the dynamic staging area in the BotWay dashboard.
+    * stagingData.xml: This file contains information for customizing staging areas in BotWay. Staging areas are collections of tags that are given special status as places where loading and unloading of LHFs takes place. BotWay can query the tags in a staging area and then direct an incoming robot to the first instance of a tag with the staging state that matched its query. For a full description of each line in stagingData.xml, visit the [Dynamic Staging Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Staging). Each station has a position in the dynamic staging status screen on the BotWay dashboard. The dynamic staging status area is broken up into a grid with the position in the top left possessing the coordinates row = 0, column = 0. The cell's position moves to the right if column value is increased and moves down if the row value is increased. The cell ID is a unique string that BotWay pings when the station is queried. The tag assigned to the station is given in the "tag" line. When a robot is trying to enter a staging area, BotWay must be given either a "stagePut" command or a "stageGet" command. "StagePut" commands are for when the robot will be dropping of an LHF and "stageGet" commands are for when the robot will be retrieving an LHF from the staging area. "PutRouteID" specifies which route to switch the robot to when BotWay performs a "stagePut" command and this station is the location that the robot is assigned. "GetRouteID" specifies which route top switch to if BotWay performs a "stageGet" command and this station is where the robot is assigned. Finally, the "status" line specifies what the occupancy state of the station is. This can be changed here, by BotWay performing a "stageSet" command, or by control clicking a cell in the dynamic staging area in the BotWay dashboard.
 
     Image: stagingData.xml example.
 
@@ -69,10 +65,73 @@ BotWay can be customized and managed through a series of .xml files. A descripti
 
     ![vehicleData screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/afb2a1b4-a009-4269-a510-44a02e72a63c)
 
-* BotWay Properties: This file allows the operator to adjust several main properties about BotWay.
-    * Many of the customizable features included in the BotWay Properties file can be accessed from the settings tab within BotWay
-    * Allows the Admin to choose what file is used as the data path for BotWay. Each folder in Data can store its own triggers, button data, route data, job data, and more. Switching Data paths can allow for efficient housekeeping, preventing BotWay from being cluttered with too much information.
-    * One item of note in botWayProperties.xml is autoruns. BotWayProperties.xml can open other apps or programs on startup. Shown below are example autoruns. These open NodeJS, Notepad++, and Microsoft word.
+* BotWay Properties: This file allows the operator to adjust several main properties about BotWay. 
+
+    Image: botway.Properties example
+
+    ![botWay properties part 1](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/c076be48-ed00-41d3-9ba5-da42c4f2f707)
+
+``` <confirmExit>Yes</confirmExit>```
+enables or disables a confirmation window when closing BotWay.
+
+```<mainLoopRate>500</mainLoopRate>```
+Specifies how often in ms BotWay will wait before it analyzes its environment again.
+
+```<timeBeaconRate>5000</timeBeaconRate>```
+Specifies how frequently BotWay publishes the current time to the Time topic.
+
+```<heartBeatRate>30000</heartBeatRate>```
+BotWay sends a heartbeat at this rate if it does not receive any communications from the robot.
+
+```<triggerCheckRate>300</triggerCheckRate>```
+Specifies how frequently in ms to check if any trigger conditions have been fulfilled.
+
+```<monitor>true</monitor>```
+Enables or disables the monitor window when logged out.
+
+```<monitorLimit>1000</monitorLimit>```
+Sets a cap on how many lines are allowed to be saved in the monitor window, but not the monitor log. 
+
+```<outputToConsole>false</outputToConsole>```
+Enables or disables printing the monitor log to the computer terminal.
+
+```<logStdOutStdErr>false</logStdOutStdErr>```
+Enables BotWay to write any errors or messages that occur at the OS level to the Standard Out and Standard Error ports.
+
+```<saveStatusError>false</saveStatusError>```
+Enables or disables saving a robot's status log as a CSV in the data path working folder.
+
+```<statusLogDisplayLines>100</statusLogDisplayLines>```
+Sets a cap on how many lines are saved in a robot's status log.
+
+```<mainRightSplit>260</mainRightSplit>```
+Indicates the division between the map display and the windows on the right side of BotWay like the job queue and the traffic status display. Updates when BotWay is closed.
+
+```<mainLeftSplit>165</mainLeftSplit>```
+Indicates the division between the map display and robot tiles section of BotWay. Updates when BotWay is closed.
+
+
+```<logo>images/Logo.BotWay.png</logo>```
+Specifies the image to display in BotWay as the banner. Can be set in the "settings" window.
+
+```<zoomLevel>105</zoomLevel>```
+Specifies magnification level. Can be set from the map display toolbar.
+
+```<homePage>https://resgreengroup.com/</homePage>```
+Specifies the URL that is available in the "About BotWay" window.
+
+```<helpLink>https://github.com/ResgreenGroup/Botway-Documentation/wiki</helpLink>```
+Specifies the URL that the user is taken to when the "BotWay Wiki" button is selected.
+
+```<mapHeaderColor>-16776961</mapHeaderColor>```
+Specifies map header color. 
+
+```<mapFooterColor>-16777216</mapFooterColor>```
+Specifies map footer color.
+
+```<mqtt>```
+initializes the section that specifies the IP and port to connect to the mqtt broker. 
+
 
     Image: example of autoruns
 
