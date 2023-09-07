@@ -13,7 +13,7 @@ After logging in, click the "Edit" Button and then hit the "Buttons" button to d
 
 ![ButtonsMenu](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/af4cf5f3-b92b-455e-9656-c7a5ded6f076)
 
-Every button configured in the "Buttons" configurator must be given a button type, a device ID number, and a button number; RGGI pushbuttons and footpedals may contain multiple pedals or buttons on the actual device. This third number specifies which button or pedal on a device will trigger the specific action being created. These fields are visible at the top right of the button dialog and take the form of dropdown menus. A list of Buttons types you can currently configure is listed below.
+Every button configured in the "Buttons" configurator must be given a button type, a device ID number, and a button number; RGGI pushbuttons and footpedals may contain multiple pedals or buttons on the actual device. This third number specifies which button or pedal on a device will trigger the specific action being created. These fields are visible at the top right of the button dialog and take the form of dropdown menus. A list of Buttons types that can currently be configured is listed below.
 
 ## Job Add
 
