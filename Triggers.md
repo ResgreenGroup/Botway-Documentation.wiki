@@ -139,10 +139,10 @@ For more information on Regular Expressions see: https://en.wikipedia.org/wiki/R
 ***
 
 ### Trigger Examples and Use
-Note: for these examples: 
-Robot V01 is at Tag St128 on Route A200. 
-Robot V10 is at Tag H17 on Route A201. 
-Robot V11 is at Tag H22 on Route B100. 
+Note: for these examples:
+<br>Robot V01 is at Tag St128 on Route A200.
+<br>Robot V10 is at Tag H17 on Route A201.
+<br>Robot V11 is at Tag H22 on Route B100.
 
 | Trigger |  After Token Replacement | Evaluation | Notes |
 | ----------- | ------------ | ------------ | ------------ |
