@@ -6,7 +6,7 @@ Botway can create copies of important files and store them in zip files. This pr
 ![BotWaySettings Archiving](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/3a082202-6803-4b77-bd64-ad5210d30b0d)
 
 ### Archives Section
-The top section of the Archiving dialog allows the creation and editing of Archives. Each Archive has the following properties:
+The top section of the Archiving dialog allows the creation and modifying of Archives. Each Archive has the following properties:
 
 ```Enable```
 Enables/Disables the archive. If set to "false", the archiver will skip this archive.
