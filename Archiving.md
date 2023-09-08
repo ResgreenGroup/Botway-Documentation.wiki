@@ -5,6 +5,9 @@ Botway can create copies of important files and store them in zip files. This pr
 
 ![BotWaySettings Archiving](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/3a082202-6803-4b77-bd64-ad5210d30b0d)
 
+## Archives Section
+The top section of the Archiving dialog allows the creation and editing of Archives. Each Archive has the following properties:
+
 ```Enable```
 Enables/Disables the archive. If set to "false", the archiver will skip this archive.
 
@@ -23,6 +26,13 @@ This controls how often, in days, the archive is to be run. For example, if set 
 ```Date```
 The date of the next archive run. This will be in the form(YYYYMMDD-HHMMSS).  This date only needs to be set once and then is maintained by the archiver.
 
+```Mode```
+The Mode setting specifies whether the files being archived should be moved (MOVE) into the Archive, and thus, deleted from the source folder, or Copied (COPY) to the Archive while the original file stays in the source folder. Using MOVE will cause each file to be archived and then cleared. Using COPY will cause each file to be archived but not cleared.  In this way the size of each archive can be controlled.
+
+
+## Sources Section
+The lower section of the Archiving dialog allows the creation and editing of Archive Sources. Each Archive can have one or more Sources that contain files to be archived.  Each Source has the following properties:
+
 ```Source```
 Source will hold the path and pattern. These will point to and specify which files to archive.
 
@@ -33,51 +43,6 @@ Specifies the folder location of the files to be archived. _Note: using %dataPat
 Specifies the type of files to be archived by name and wildcards. The asterisk (*) and question mark (?) are used as wildcard characters, as they are in Windows and Linux. The asterisk matches any sequence of characters, whereas the question mark matches any single character. For example, a pattern of *.xml would archive all files having an xml extension.
 
 ## Sample Archives Section
-Below is a sample of a typical archive setup:
-```xml
-   <archives>
-      <archive>
-         <enabled>true</enabled>
-         <name>settings</name>
-         <dest>C:/Archive</dest>
-         <count>10</count>
-         <days>0</days>
-         <nextDate>20221031-152110</nextDate>
-         <src>
-            <path>%dataPath%</path>
-            <pattern>*.xml</pattern>
-         </src>
-         <src>
-            <path>.</path>
-            <pattern>*.properties</pattern>
-         </src>
-      </archive>
-      <archive>
-         <enabled>true</enabled>
-         <name>reports</name>
-         <dest>C:/Archive</dest>
-         <count>3</count>
-         <days>10</days>
-         <nextDate>20221212-090100</nextDate>
-         <src>
-            <path>%dataPath%</path>
-            <pattern>*.csv</pattern>
-         </src>
-      </archive>
-      <archive>
-         <enabled>true</enabled>
-         <name>logs</name>
-         <dest>C:/Archive</dest>
-         <count>8</count>
-         <days>1</days>
-         <nextDate>20221212-090200</nextDate>
-         <src>
-            <path>%dataPath%</path>
-            <pattern>monitor.log</pattern>
-         </src>
-      </archive>
-   </archives>
-```
 The above example has 3 distinct archives: "settings", "reports", "logs". Each archive is described below:
 
 **settings:** This archive has two different sources.  One is set to archive all files in the "data" folder that have an .xml extension. The other is set to archive all files in the BotWay folder that have a .properties extension.  Each source will be archived each time BotWay runs.  BotWay will maintain the most recent 10 copies of these files.
