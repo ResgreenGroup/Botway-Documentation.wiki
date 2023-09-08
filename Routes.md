@@ -7,7 +7,7 @@ Routes provide a way to control the actions of a Robot at each tag it encounters
 
 ![Routes2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/956e9388-37d3-4545-9c81-2710ee497de6)
 
-After logging in as an admin, click the "Edit Routes" Button to display a grid of cells. Each row displays the following:
+After logging in as Admin, click the "Edit Routes" Button to display a grid of cells. Each row displays the following:
 
 * **Route:** Name of route
 
@@ -35,7 +35,7 @@ Commands are sent to the Robot in the "data1" element of the Action Topic.  [Cli
 
 Image: An array of empty cells highlighted in preparation for using "ctrl + quote" to copy above information.
 
-![ctrlquotedemo1](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/3505a607-523e-4a23-89ad-7d9bee4ca206)
+![ctrlquotedemo1](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/55a795bb-e8fb-4fd1-b36b-a4da8ccec266)
 
 Image: Same array of cells filled with copies of the information above the highlighted columns.
 
@@ -48,7 +48,26 @@ Image: Same array of cells filled with copies of the information above the highl
 
 * Errors are shown when the user types something into a cell in an unacceptable format; for example, the "delay" column only accepts integers between 0 and 10000 and any character other than a number will trigger an error. Errors are denoted by the cell turning light pink. The user will be unable to save the route editor while an error is present within it. Error information is also displayed on the bottom of the route editor dialogue window. Specific information about the error may be displayed by hovering over the cell to display a message detailing the error. 
 
-* When saving the route editor, both the save button in the route editor dialogue window and the save button in the map display toolbar must be clicked to save the new route data. Otherwise, the route data will not be updated. Furthermore, if the user adds new lines to the route editor, saves, and closes it, then the new route lines will be sorted by route name.
+***
+
+## Saving Route Data 
+
+When the user enters edit mode and wishes to modify route data, they must save the changes in both the route editor dialogue window and in the map display toolbar. This format is implemented so that the user may make multiple rounds of edits to the route data in a single instance of edit mode. When the user opens the route editor and saves their changes in the route editor but not in the map display toolbar, then opens the route editor again, their changes will still be present, but BotWay will not distribute the changed route instructions until the changes are saved from the map display toolbar. The user may make changes to the route data, save and exit out of the route editor dialogue window, do other tasks in edit mode, then come back to the route editor and still see their changes made; if the user then cancels the changes by clicking the cancel button on the map display toolbar, their first round of changes to the route data will be deleted. 
+
+The user may add lines to the route data wherever they want, or edit an existing line in the route data to change the route name. When the user does this and then saves the route data dialogue window, the lines in the route editor will be sorted by route name.
+
+***
+
+## Multiple Commands on a single tag
+Ordinarily, one route in BotWay supports a single command for a single robot per tag in the route. Jumping routes has already been described for cases where the user would like to see different commands run at separate times when a robot passes a tag multiple times. However, BotWay is capable of supporting multiple commands at the same tag on a route. BotWay can have multiple commands at a single tag when the recipient types are different. It can also have multiple commands at a tag for a single recipient type. Commands will be sent from the top command down based on their order in the route editor. Shown below are examples of acceptable use of multiple commands at a single tag.
+
+Image: Valid uses of multiple commands at a single tag. 
+
+![MultipleCommandsExample](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/92faa655-c8e9-40bb-ade2-5b3a3cdcca2e)
+
+The first case is when each command has a different recipient type as shown in lines 1-5. When a robot reads a tag, it sends the tag number that was read, the route that it was on, and its client type to BotWay. BotWay finds the appropriate Tag-Route-client type combination in the route editor and sends the command to the robot. 
+
+The second case is when a single robot receives multiple commands at a tag, but each command is given an increasingly large delay. This example in lines 6-8 shows a PullBuddy arriving at tag 10. The first command gives it a "Hold" action for 6 seconds. The second command is carried out after a delay of 2 seconds, and the third command is carried out after a delay of 5 seconds. When a robot is to receive multiple delayed commands at a tag, the user is responsible for managing how long the delays are and matching it to how long the initial hold command is. Whenever the robot receives a Hold 0 in its command, it will not proceed until it gets a "Go" command, so the hold has to be finite if the robot is to keep going. The amount of time in each delay cell cannot exceed 10000. 
 
 ***
 
@@ -110,5 +129,3 @@ Using the same example Route 1A, one of its tags is displayed below for more pre
 * Tag ID represents the Tag name. Tag names match the name of the Tags scanned by an AGV or by the waypoint names for an AMR. 
 * Cmd is used to store the commands that are sent to a robot when that Route and Tag combination are sent to Botway via the robots [TagRead](#) topic.
 * The Pullbuddy identifier is used to set the specific elements of the command that will be sent to any Pullbuddy that scans RFID Tag A2 while on Route 1A. There can be additional commands for this tag under different robot names. an example for BigBuddy is inserted here. Both PullBuddy and BigBuddy robots can read this tag, but they will be sent different commands.
-* A command can be limited to a single client type from among the clients in clientData.xml; they client type is specified in the "recipient type" column in the route editor. 
-* Commands can be stacked and made to run in Sequential order with [Stacked Commands](#) and [Delayed Commands]
