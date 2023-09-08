@@ -142,10 +142,10 @@ Specifies map footer color.
 ```<mqtt>```
 initializes the section that specifies the IP and port to connect to the mqtt broker. 
 
+#### autoRun Section
+Image: example of autoruns
 
-    Image: example of autoruns
-
-    ![autoruns screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/c10b69d0-2eb2-4bcd-9e02-0af450aedf91)
+![autoruns screenshot](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/c10b69d0-2eb2-4bcd-9e02-0af450aedf91)
 
 ## jobMonitor.properties
 * Humans can interact with the robots that are run by BotWay. The interface controlled by this file is one such way. This file works on a computer or a tablet and allows operators to dispense jobs and summon robots without having a full instance of BotWay on their machines. Shown below is an example of jobMonitor.xml. It specifies the mqtt port to connect to, sets up colors for each different status a job can be, and sets up buttons corresponding to commands that can be issued to robots or devices. Each button has an ID, location, route, tag, and title.
