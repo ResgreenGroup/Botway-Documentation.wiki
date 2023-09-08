@@ -151,5 +151,5 @@ Robot V11 is at Tag H22 on Route B100.
 | %T.H17.isOccupied%  | true | true |Evaluates to true whenever tag H17 has any robot |
 | %R.V01.Route% == 'A201' | 'A200' == 'A201' | false | Evaluates to whether or not robot V01 is on route A201 |
 | %T.St128.Route%.matches([A,B].00) | 'A200'.matches([A,B].00) | true | Evaluates to true if tag St128 has a robot that is on any route that begins with A or B, followed by a single character, and ends with 00 |
-| %Queue.Count% > 5 | 8 > 5 | true | Evaluates to true whenever the number or queued jobs is greater than 5 |
+| %Q.A.Count% > 5 | 8 > 5 | true | Evaluates to true whenever the number or queued jobs in queue 'A' is greater than 5 |
 ***
