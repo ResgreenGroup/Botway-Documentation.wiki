@@ -4,7 +4,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) in BotWay represent physical or virtual location markers that [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) can arrive at. Physical Tags are usually RFID tags placed along the magnetic tape track used by AGVs. RFID tags are typically limited to 16 ASCII characters for their label since the RFID tag stores its ID in memory. Virtual Tags are used by AMRs that know their physical location at all times. AMRs are given Goal Waypoints and report arriving at a Tag at each Waypoint in a Route. AGVs like PullBuddies do not use goal waypoints. Either way, Tags are the building blocks of a Route and let BotWay know the location of a Robot.
 
 ### How do I Add a Tag in BotWay?
-The user must be signed in as an admin to edit anything in BotWay.
+The user must be signed in as Admin to edit.
 1. In the Toolbar of the Map Display, click on the "Edit Tags" button.
 2. The user must supply labels for the tags to be added to the dialogue window that appears; they can be entered one at a time or the user can add multiple tags separated by new lines or commas. Next, click "Add." The new tags will appear in the top left corner of the map display and can immediately be moved to their destinations.
 3. Move the tags to the location on the map that corresponds with their physical location in the working environment. The location of a tag's label can be changed by right clicking it; this will cause the label to rotate clockwise about the tag. Holding "Shift" while doing this rotates the text counterclockwise instead.
