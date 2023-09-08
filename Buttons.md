@@ -17,35 +17,66 @@ Every button configured in the "Buttons" configurator must be given a button typ
 
 ## Job Add
 
-   A button with the type "Job Add" will add a job to a job queue in BotWay. The "Queue" dropdown specifies which job queue to add the job to when the button is pressed. It is limited to queues from the jobdata.xml file. "Type" specifies the inclusivity of a job between concurrent, consecutive, and exclusive. "Start Route" specifies what route to switch to when the job is accepted. <!--"Start Tag" is obsolete now that stations have been made a part of job queue creation; when a button adds a job to a queue, it will be distributed from any of the queue's stations, so specifying which one tag to start from is pointless. Will be changed now that start tag field is made obsolete by stations--> "End Route" and "End Tag" specify the combination of route and tag that will trigger a status change in the job from active to whatever the user sets in the "Status at End" field. "Start Status" allows the user to specify the state of a job when a robot accepts it. The robot will immediately begin jobs whose starting state have been set to "Active." When a robot accepts a job whose starting status has been set to "Staged," it will not immediately start the job; instead, the robot will wait to receive an external command that releases it. "Status at end" specifies what the job status will change to when the robot reaches the end tag while on the end route. The "Completor ID' and "Completor Number" fields are only used when a job has a status at end of "Staged" instead of "Completed." These fields specify the Device ID and button/pedal number on the device that will change the job status from "Staged" to "Completed." Stage time limit is used on Jobmonitor application to flag jobs that are in the "Staged" state for too long.
+   A button with the type "Job Add" will add a job to a job queue in BotWay. 
 
 ![JobAdd](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a5e19ee-cf8c-444c-95ec-39cfc1c7dcd8)
 
+```Queue```
+specifies which job queue to add the job to when the button is pressed. It is limited to queues from the jobdata.xml file. 
+
+```Type``` 
+specifies the inclusivity of a job between Concurrent, Consecutive, and Exclusive. 
+
+```Start Route```
+specifies what route to switch to when the job is accepted. 
+
+<!--"Start Tag" is obsolete now that stations have been made a part of job queue creation; when a button adds a job to a queue, it will be distributed from any of the queue's stations, so specifying which one tag to start from is pointless. Will be changed now that start tag field is made obsolete by stations--> 
+
+```End Route``` along with ```End Tag``` specify the combination that will trigger a status change in the job from active to whatever the user sets in the ```Status at End``` field. 
+
+```Start Status``` allows the user to specify the state of a job when a robot accepts it. The robot will immediately begin jobs whose starting state have been set to "Active." When a robot accepts a job whose starting status has been set to "Staged," it will not immediately start the job; instead, the robot will wait to receive an external command that releases it. 
+
+```Status at end``` specifies what the job status will change to when the robot reaches the end tag while on the end route. 
+
+```Completor ID``` and ```Completor Number``` fields are only used when a job has a status at end of "Staged" instead of "Completed." These fields specify the Device ID and button/pedal number on the device that will change the job status from "Staged" to "Completed." 
+
+```Stage time limit``` used on Jobmonitor application to flag jobs that are in the "Staged" state for too long.
+
 ## Job Complete
 
-   Buttons of this type are used to complete staged jobs. When a job is added, its status at the end may be set to "Staged" instead of "Completed." These staged jobs require input from a "Job Complete" button to change their status to "Completed." The Device ID and button/pedal number must match the Completor ID and Completor number of an existing job. When a robot reaches an end tag while on an end route of a job that has a completor button, the job will not be completed until the completor button is pressed.
+   Buttons of this type are used to complete staged jobs. 
 
 ![JobComplete](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/9dd81122-ee49-401d-ba1c-f53cac8a984e)
 
+When a job is added, its status at the end may be set to "Staged" instead of "Completed." These staged jobs require input from a "Job Complete" button to change their status to "Completed." The Device ID and button/pedal number must match the Completor ID and Completor number of an existing job. When a robot reaches an end tag while on an end route of a job that has a completor button, the job will not be completed until the Completor button is pressed.
+
+
 ## Robot Release
    
-   Buttons with this type have the simple function of releasing a robot from an indefinite hold by sending it a "Go" command when the button is pressed. The button will only apply to the tag specified in the "Station Tag" field and this field must be filled in to save the button configuration. The button will release a held robot to the route specified in the "Release Route" field. If "Release Route" is left blank, then the button will send the robot on whatever route it was on when it arrived at the button's assigned station tag.<!--are intended for use in situations that do not utilize job queues. These buttons act as one instead; when pressed, this button will direct a robot waiting at the specified tag onto the specified route. Also, these buttons may be used to release robots that take jobs from a queue where the start status is set to "Staged." Change this to reflect how stations and queues affect target. Shouldn't this button apply to a queue instead of a single tag? And why does it have the option to change the route at all? The route is specified in the job already.-->
+   Buttons with this type have the simple function of releasing a robot from an indefinite hold by sending it a "Go" command when the button is pressed.
 
 ![JobRelease](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/28c1c892-0755-4ce7-b212-caa6025b1310)
+
+```Station Tag``` specifies what tag this button will release from. 
+
+```Release Route``` specifies a new route to release the robot to. If left blank, the robot will continue on its current route.
 
 
 ## Job Queue Pause
 
-   When a button is assigned this type, it will pause a job queue. The queue to be paused is specified in the creation of the button. Paused queues will not distribute any more jobs until resumed, but jobs in progress will still be completed and new jobs may still be added to the queue.
+   When a button is assigned this type, it will pause a job queue. Paused queues will not distribute any more jobs until resumed, but jobs in progress will still be completed and new jobs may still be added to the queue.
 
 ![JobPause](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/889c3ebe-73be-4f1c-a163-35ed92466a8a)
 
+```Queue Name``` specifies which Queue to pause.
 
 ## Job Queue Resume
 
-   A button of this type will resume a paused job queue when pressed. When created, a single queue must be specified. This button will send resume commands only to that queue.
+   A button of this type will resume a paused job queue when pressed.
 
 ![JobResume](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/bb4e65c7-50e8-4ded-bac4-64aba21403c1)
+
+```Queue Name``` specifies which Queue to resume.
 
 ## Stop All Robots
 
