@@ -39,8 +39,7 @@ The Settings menu is accessed under the "Files" menu in the [Toolbar](https://gi
 
 Image: Settings menu
 
-![Settings](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/3b707107-451e-43a4-8c66-21e386af5b01)
-
+![Settings](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f319fa09-1406-46ff-b047-c6edf6e7301b)
 
 
 *** 
