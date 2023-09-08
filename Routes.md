@@ -9,27 +9,27 @@ Routes provide a way to control the actions of a Robot at each tag it encounters
 
 After logging in as an admin, click the "Edit Routes" Button to display a grid of cells. Each row displays the following:
 
-* Route name
+* **Route:** Name of route
 
-* [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) ID
+* **Tag:** Id of tag
 
-* Robot type
+* **Robot:** Robot type
 
-* Delay for command implementation in ms
+* **Delay:** A delay in milliseconds to wait before sending command
 
-* Jump Route: what route the robot will change to once the tag specified on this line is read
+* **Jump:**  What route the robot will change to when at this tag
 
-* Command sent to the robot.
+* **Command:** Command to be sent to the robot
 
 Commands are sent to the Robot in the "data1" element of the Action Topic.  [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#command-json-definition) for a detailed description of all BotWay communications. Commands may be enclosed by quotes or curly braces. Quoted commands are sent in "data1" as simple text. Commands enclosed in curly braces are sent in "data1" as a JSON object and must be properly formed JSON. 
 
 ![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
 
-* Cells can be edited by single or double clicking the cell. Editing with a single click will overwrite what was previously written in a cell. Double clicking will bring up the cursor and allows for precise editing of existing text. Once a cell has been edited and the user selects another cell, the changed cell will turn yellow to let the user know it has been changed. 
+* Cells can be edited by single or double clicking the cell. Editing with a single click will overwrite what was previously written in a cell. Double clicking will bring up the cursor and allows for precise editing of existing text. Once a cell has been edited and the user selects another cell, the changed cell will turn yellow to indicate it has been modified. 
 
-* The "Insert Above" and "Insert Below" buttons are used to create new rows. When these are pressed after a cell is selected, a new empty row will appear above or below the row containing that cell. These buttons can also be used to add multiple rows. When the user selects a column of cells, then presses one of these buttons, BotWay will insert a number of new rows equal to the number of rows that the user highlighted; If the user were to highlight a column of 17 cells then press the "Insert Below" button, then 17 blank rows will be inserted below the bottom-most entry in the highlighted column.
+* The "Insert Above" and "Insert Below" buttons are used to create new rows. When these are pressed after a cell is selected, a new empty row will appear above or below the current row. These buttons can also be used to add multiple rows. When the user selects multiple rows, then presses one of these buttons, BotWay will insert a number of new rows equal to the number of selected rows; If the user were to highlight 17 rows and press the "Insert Below" button, 17 blank rows will be inserted below the bottom-most row of selected rows.
 
-* The "Remove Row" Button is used to delete selected rows. Highlight one or more rows then press this button to put them into a "To Be Deleted" state; the row will be grayed out and its row number will be highlighted in red. The row will not actually be deleted until the user hits the "Save" button in the route editor and the "Save" button in the map display toolbar.
+* The "Remove Row" Button is used to delete selected rows. Highlight one or more rows then press this button to put them into a "To Be Deleted" state; the row will be grayed out and its row number will be highlighted in red. The row will not actually be deleted until the user hits the "Save" button.
 
 * The user can use the key combination of "ctrl + quote" to copy information from existing cells quickly. When a cell is selected and this command is used, the information in the cell above the selected cell is copied and pasted into the selected cell. This can be used to fill multiple cells at once as well. If the user highlights a column of cells and performs this action, then every highlighted cell will be filled with the information from cell above the topmost entry in the highlighted column of cells. This also applies to multiple selected columns at once. If the user highlights multiple columns of cells and uses "ctrl + quote," then each column will be filled with information from the cell immediately above each column. An example is shown in the images below.
 
@@ -42,13 +42,11 @@ Image: Same array of cells filled with copies of the information above the highl
 ![ctrlquotedemo2](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/fd4a8e29-3845-47fd-828d-f5510cb69b96)
 
 
-* The "undo" button or "ctrl z" will revert one change the user has made in the route editor per press. This will not revert a cell that the user is currently editing. Cells are only changed once the user clicks away from a cell. To exit a cell without making changes, click the "Escape" key. When adding multiple routes at once, the undo button will only remove one route line at a time. The undo button will undo a line deletion, but the cell color in that line will not update immediately.
+* The "undo" button or "ctrl z" will revert the most recent change made in the route editor. This will not revert a cell that the user is currently editing. Cells are only changed once the user clicks away from a cell. To exit a cell without making changes, click the "Escape" key. 
 
 * The "redo" button or "ctrl y" will restores an edit that was previously undone.
 
-* Errors are shown when the user types something into a cell in an unacceptable format; for example, the "delay" column only accepts integers between 0 and 10000 and any character other than a number will trigger an error. Errors are denoted by the cell turning light pink. The user will be unable to save the route editor while an error is present within it. Error information is also displayed on the bottom of the route editor dialogue window. Specific information about the error may be displayed by hovering over the cell to display a message detailing the error. BotWay does not perform any checks on the tag column, route column, or the inside of a command. This is because the route editor is actively referencing routeData.xml and tagData.xml. BotWay performs no checks on the contents of commands to ensure maximum interoperability with other robots and systems.
-
-* The Jump column is included for cases when the robot will pass over one tag multiple times when completing a task and needs different commands to be sent each time it passes over the tag. Say a robot wants to pull into a station, drop off a cart, reverse out and return to its charging station. However, when it reverses, it sees a tag for a second time during the task. If the route is unchanged, then the robot would stop reversing and proceed back under the cart. If the route was changed when the robot dropped off the cart, then the robot may pass over the tag with a new command.
+* Errors are shown when the user types something into a cell in an unacceptable format; for example, the "delay" column only accepts integers between 0 and 10000 and any character other than a number will trigger an error. Errors are denoted by the cell turning light pink. The user will be unable to save the route editor while an error is present within it. Error information is also displayed on the bottom of the route editor dialogue window. Specific information about the error may be displayed by hovering over the cell to display a message detailing the error. 
 
 * When saving the route editor, both the save button in the route editor dialogue window and the save button in the map display toolbar must be clicked to save the new route data. Otherwise, the route data will not be updated. Furthermore, if the user adds new lines to the route editor, saves, and closes it, then the new route lines will be sorted by route name.
 
@@ -60,7 +58,7 @@ This example is for a single route where each tag has one command.
 
 1. Log in as an Admin and enter edit mode. Then click the "Routes" button in the map display toolbar.
 2. Add a number of rows equal to the number of tags that the route is made up of by using the "Insert Above" or "Insert Below" buttons. Instructions can be found earlier in this page.
-3. Fill out each row with the route number, tag number, Robot type, time delay, target route for a jump, and command message. The jump column can be left blank if no route switching occurs, but every other cell must be filled in with something, including the time delay column. The command can either be a JSON Object surrounded by curly braces or it can be text embedded in a JSON object surrounded by double quotes. BotWay does not need to know what the command is; it just sends what is supplied. This is maximize interoperability with other robot types.
+3. Fill out each row with the route number, tag number, Robot type, time delay, target route for a jump, and command message. The jump column can be left blank if no route switching occurs, but every other cell must be filled in with something, including the time delay column. The command can either be a JSON Object (by surrounding it in curly braces) or raw text (by surrounding it in double quotes). BotWay does not need to know what the command is; it just sends what is supplied. In this way, interoperability with other robot types is provided since the manufacturer determines the message formad and BotWay sends what is written.
 4. Click the "Save" button in the route editor dialogue window, then click the "Save" save button in the map display toolbar to finalize any route changes. Both buttons must be clicked to save the route data changes. Examples of a command can be found below.
 
 ## Manually Adding (XML)
