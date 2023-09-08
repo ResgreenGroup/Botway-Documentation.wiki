@@ -33,7 +33,7 @@ Image: Info tab in robot logs
 
 ![RobotLog](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/dff77eb2-b6af-4a86-bcbe-7b5fdee79789)
 
-The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log) shows the history of the selected robot in the form of status messages. These messages are sent on every tag read, error notification, power-on, and status change. The status log is opened from the robot tiles when logged in as an admin. The number of lines to show in the Status Log can be changed in the [Settings Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings).
+The [Status Log](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Status-Log) shows the history of the selected robot in the form of status messages. These messages are sent on every tag read, error notification, power-on, and status change. The status log is opened from the robot tiles when logged in as Admin. The number of lines to show in the Status Log can be changed in the [Settings Menu](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings).
 
 Image: Status Log tab in robot logs.
 
