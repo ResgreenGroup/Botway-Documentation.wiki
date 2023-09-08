@@ -29,7 +29,7 @@ Image: While Logged Out
 View our tutorial here: [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tutorials-BotWay-Initial-Configuration#AccessLevels)
 
 ### [Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
-The Settings menu is accessed under the "Files" menu in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). The settings menu can only be accessed while logged in as an Admin and it allows the following items to be edited.
+The Settings menu is accessed under the "Files" menu in the [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar). The settings menu can only be accessed while logged in as Admin and it allows the following items to be edited.
 - [Logo Image](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Logo-Image)
 - [Map Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Map-Image)
 - [Job Queue Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings#Job-Queue-Settings)
@@ -57,16 +57,16 @@ Image: Monitor window
 
 ![Monitor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/1704978c-9e10-425a-a5fc-ee3454a824bf)
 
-The monitor window shows a staggering amount of information including, but not limited to:
+The monitor window shows information on BotWay and Client communications including, but not limited to:
 - any clients connected to BotWay.
-- Information in the botWayProperties.xml file like heartbeat rate, comms loss time and trigger check rate, usually in ms.
+- Information on BotWay startup parameters like heartbeat rate, comms loss time and trigger check rate... etc.
 - The host that BotWay connects to.
 - The topics that BotWay subscribes to.
-- Which archives information is being written to.
+- Which archive actions are being performed.
 - Which route data is published.
-- Any communications between BotWay and its clients including statusReports, Heartbeats, and more.
+- Any communications between BotWay and its clients including Status Reports, Heartbeats, and more.
 
-The monitor can be customized with the toggles on the top of its message board to show or hide messages of a given type, denoted by the two characters between the timestamp and the message as well as next to the toggles themselves. The Monitor can also filter out all communications between itself and all but a single client by selecting a client in the list of all connected clients, then clicking the "filter" toggle. The monitor also has a feature to halt all messages by clicking the "pause" toggle. Messages will resume when the pause toggle is selected again. Finally, it has a built in feature to wipe away all the text in the message board and a built in copy button.
+The monitor can be customized with the toggles on the top of its message board to show or hide messages of a given type, denoted by the two characters between the timestamp and the message as well as next to the toggles themselves. The Monitor can be filter based on a client by selecting a client in the list of all connected clients, then clicking the "filter" toggle. The monitor also has a feature to halt all messages by clicking the "pause" toggle. Messages will resume when the pause toggle is selected again. Finally, it has a "Clear" button to clear the monitor and a "Copy" button to copy the entire contents to the clipboard.
 
 ***
 
