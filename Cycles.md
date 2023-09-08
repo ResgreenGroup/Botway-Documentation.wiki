@@ -2,15 +2,11 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
 ## Summary
 Cycles are pairs of tags used to collect performance metrics for robots. A cycle is defined by the user as starting on a particular route and tag and ending on a particular route and tag. When the robot crosses the first tag in the cycle while on the appropriate route, it begins updating cycle information and continues to do so until it passes the end tag while on the end route. This counts as completing one cycle. BotWay will compute and display the following:
-* Number of cycles completed
-* Total time spent on completing cycles
-* Minimum cycle time
-* Maximum cycle time
-* Average time per cycle
-* total amount of time spent not working due to errors
-* Total amount of time spent not working due to being charged
-* Amount of time spent in transit
-* Amount of time spent halted
+* Cycles Completed
+* Cycle Time Total
+* Cycle Time Minimum
+* Cycle Time Maximum
+* Cycle Time Average
 
 Image: Cycle and Time information accessed from the Robot tiles popout menu
 
