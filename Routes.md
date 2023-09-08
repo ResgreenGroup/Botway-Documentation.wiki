@@ -67,8 +67,7 @@ Below is a single route for a Pullbuddy AGV. The Route Name is 1A and it has 5 t
 <route id="1A">
     <tag id="A2">
 	<cmd>
-	    <PullBuddy jump="R1">{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"} 
-            </PullBuddy>
+	    <PullBuddy jump="R1">{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
 	</cmd>
     </tag>
     <tag id="A4">
