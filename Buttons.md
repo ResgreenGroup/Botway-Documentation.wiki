@@ -104,8 +104,7 @@ When a job is added, its status at the end may be set to "Staged" instead of "Co
 
 
 
-## Manually Adding (XML)
-Bellow is a list of all the buttons types that can be located in the buttondata.xml file
+## buttondata.xml Example
 ```
 <buttonList rev="1">
    <button>
