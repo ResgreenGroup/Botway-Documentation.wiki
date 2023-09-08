@@ -14,7 +14,7 @@ BotWay can be modified by a set of .xml files within its data folder. [This page
 
 ## Editing BotWay with Edit mode.
 
-When signed in as an admin, the user may adjust several parameters of BotWay with built-in GUIs. These include:
+When signed in as Admin, the user may adjust several parameters of BotWay with built-in GUIs. These include:
 
 * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 * [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
