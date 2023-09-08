@@ -14,7 +14,7 @@ Cycles are pairs of tags used to collect performance metrics for robots. A cycle
 
 Image: Cycle and Time information accessed from the Robot tiles popout menu
 
-![RObot info and cycle information](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/6bbc9dc0-b767-4426-9e15-3d0d69df3c87)
+![RobotLog](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/48b2ae1c-dfe3-46b5-85f6-f00646fa769c)
 
 ## Creating a Cycle
 
