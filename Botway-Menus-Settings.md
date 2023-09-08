@@ -1,6 +1,10 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings)
 ## Summary
 
+Image: Settings menu
+
+![Settings](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/3b707107-451e-43a4-8c66-21e386af5b01)
+
 The settings menu allows the user to configure various aspects of BotWay. The settings menu can only be opened when the user is logged in as an administrator and allows for cosmetic changes to a wide variety of BotWay aspects as well as the ability to change passwords for administrators and operators.
 
 ### <a name="Logo Image" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings">Logo Image</a>
