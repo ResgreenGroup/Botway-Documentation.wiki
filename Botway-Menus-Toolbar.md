@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar)
 ## Summary
-Botway's [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar) is located at the very TOP of the screen at all times. The Toolbar lets contains the [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) menu and the [Help](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Help) menu.
+Botway's [Toolbar](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar) is located at the very TOP of the screen at all times. The Toolbar contains the [Files](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Files) menu and the [Help](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Toolbar#Help) menu.
 
 Image: BotWay Toolbar
 
@@ -9,7 +9,9 @@ Image: BotWay Toolbar
 ***
 
 ### <a name="Files">Files</a>
-Files contains access to the Login Menu/Logout Button and the Settings Menu. When logging in, there are 3 different access levels: monitor, operator, and admin. Each access level has its own password. The Login menu will change to Logout while the user is logged in.
+Files contains Login/Logout, Settings, and Exit. 
+
+When logging in, there are 2 different access levels: Operator and Admin. Each access level has its own password. The Login menu will change to Logout while the user is logged in. When logged out the access level is set to Monitor
 
 Image: Password Input Window
 
