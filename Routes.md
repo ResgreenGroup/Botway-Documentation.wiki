@@ -42,9 +42,9 @@ Image: Same array of cells filled with copies of the information above the highl
 ![ctrlquotedemo2](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/fd4a8e29-3845-47fd-828d-f5510cb69b96)
 
 
-* The "undo" button or "ctrl z" will revert the most recent change made in the route editor. This will not revert a cell that the user is currently editing. Cells are only changed once the user clicks away from a cell. To exit a cell without making changes, click the "Escape" key. 
+* The "undo" button or "ctrl + z" will revert the most recent change made in the route editor. This will not revert a cell that the user is currently editing. Cells are only changed once the user clicks away from a cell. To exit a cell without making changes, click the "Escape" key. 
 
-* The "redo" button or "ctrl y" will restores an edit that was previously undone.
+* The "redo" button or "ctrl + y" will restores an edit that was previously undone.
 
 * Errors are shown when the user types something into a cell in an unacceptable format; for example, the "delay" column only accepts integers between 0 and 10000 and any character other than a number will trigger an error. Errors are denoted by the cell turning light pink. The user will be unable to save the route editor while an error is present within it. Error information is also displayed on the bottom of the route editor dialogue window. Specific information about the error may be displayed by hovering over the cell to display a message detailing the error. 
 
@@ -52,7 +52,7 @@ Image: Same array of cells filled with copies of the information above the highl
 
 ## Saving Route Data 
 
-When the user enters edit mode and wishes to modify route data, they must save the changes in both the route editor dialogue window and in the map display toolbar. This format is implemented so that the user may make multiple rounds of edits to the route data in a single instance of edit mode. When the user opens the route editor and saves their changes in the route editor but not in the map display toolbar, then opens the route editor again, their changes will still be present, but BotWay will not distribute the changed route instructions until the changes are saved from the map display toolbar. The user may make changes to the route data, save and exit out of the route editor dialogue window, do other tasks in edit mode, then come back to the route editor and still see their changes made; if the user then cancels the changes by clicking the cancel button on the map display toolbar, their first round of changes to the route data will be deleted. 
+When the user enters edit mode and wishes to modify route data, they must save the changes in both the route editor dialogue window and in the map display toolbar. This format is implemented so that the user may make multiple rounds of edits to the route data in a single instance of edit mode. When the user opens the route editor and saves their changes in the route editor but not in the map display toolbar, then opens the route editor again, their changes will still be present, but BotWay will not distribute the changed route instructions until the changes are saved from the map display toolbar. The user may make changes to the route data, save and exit out of the route editor dialogue window, do other tasks in edit mode, then come back to the route editor and still see their changes made.
 
 The user may add lines to the route data wherever they want, or edit an existing line in the route data to change the route name. When the user does this and then saves the route data dialogue window, the lines in the route editor will be sorted by route name.
 
@@ -63,11 +63,11 @@ Ordinarily, one route in BotWay supports a single command for a single robot per
 
 Image: Valid uses of multiple commands at a single tag. 
 
-![MultipleCommandsExample](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/92faa655-c8e9-40bb-ade2-5b3a3cdcca2e)
+![MultipleCommandsExample](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/ab9c592c-3415-4f86-b0e5-e6a76707d86f)
 
 The first case is when each command has a different recipient type as shown in lines 1-5. When a robot reads a tag, it sends the tag number that was read, the route that it was on, and its client type to BotWay. BotWay finds the appropriate Tag-Route-client type combination in the route editor and sends the command to the robot. 
 
-The second case is when a single robot receives multiple commands at a tag, but each command is given an increasingly large delay. This example in lines 6-8 shows a PullBuddy arriving at tag 10. The first command gives it a "Hold" action for 6 seconds. The second command is carried out after a delay of 2 seconds, and the third command is carried out after a delay of 5 seconds. When a robot is to receive multiple delayed commands at a tag, the user is responsible for managing how long the delays are and matching it to how long the initial hold command is. Whenever the robot receives a Hold 0 in its command, it will not proceed until it gets a "Go" command, so the hold has to be finite if the robot is to keep going. The amount of time in each delay cell cannot exceed 10000. 
+The second case is when a single robot receives multiple commands at a tag, but each command is given an increasingly large delay. This example in lines 6-8 shows a PullBuddy arriving at tag 10. The first command gives it a "Hold" action for 15 seconds. The second command is carried out after a delay of 2 seconds relative to the first command, and the third command is carried out after a delay of 10 seconds relative to the second command or 12 seconds after the first command. When a robot is to receive multiple delayed commands at a tag, the user is responsible for managing how long the delays are and matching it to how long the initial hold command is. Whenever the robot receives a Hold 0 in its command, it will not proceed until it gets a "Go" command, so the hold has to be finite if the robot is to keep going. The amount of time in each delay cell cannot exceed 10000. 
 
 ***
 
