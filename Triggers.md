@@ -92,8 +92,8 @@ When writing the conditions for a trigger, placeholders, called tokens, can be u
 | ----------- | ------------ | ------------ | ------------ |
 | %Sys.Time% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : seconds  | 18:15:22 |
 | %Sys.Version% | VX.X.X | Outputs BotWay Version. | V2.5.10 |
-| %queue.Paused% | True, False | Outputs true if the job queue is paused and false otherwise | true |
-| %queue.Count% | Number | Outputs the number of queued jobs. | 21 |
+| %Q.queue.Paused% | True, False | Outputs true if the job queue is paused and false otherwise | true |
+| %Q.queue.Count% | Number | Outputs the number of queued jobs. | 21 |
 | %Stage.Status% | UNKNOWN, OK, EMPTY, FULL | Outputs state of entire staging area for [Dynamic Staging](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Staging). | EMPTY |
 | %Stage.**Cell**.Status% | NONE, EMPTY, LHF, LHF_PALLET, LHF_FULL | Outputs state of storage spot **Cell** for staging of material in Dynamic Staging. | LHF_FULL |
 
@@ -146,7 +146,7 @@ Robot V11 is at Tag H22 on Route B100.
 
 | Trigger |  After Token Replacement | Evaluation | Notes |
 | ----------- | ------------ | ------------ | ------------ |
-| %TIME%.charAt(7) > '5' | '15:29:38'.charAt(7) > '5' | true | Evaluates to true whenever the last digit of the time is greater than 5 |
+| %Sys.Time%.charAt(7) > '5' | '15:29:38'.charAt(7) > '5' | true | Evaluates to true whenever the last digit of the time is greater than 5 |
 | %T.H17.Vehicle%  == 'V11' | 'V10' == 'V11' | false | Evaluates to true whenever tag H17 has robot V11|
 | %T.H17.isOccupied%  | true | true |Evaluates to true whenever tag H17 has any robot |
 | %R.V01.Route% == 'A201' | 'A200' == 'A201' | false | Evaluates to whether or not robot V01 is on route A201 |
