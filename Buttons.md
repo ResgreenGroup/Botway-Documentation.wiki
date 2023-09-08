@@ -92,9 +92,16 @@ When a job is added, its status at the end may be set to "Staged" instead of "Co
 
 ## Job Status
 
-   Exclusively used with the JobMonitor tablet extension of BotWay. See the [JobMonitor]() page for more details. <!--This application has a grid of buttons used to manage the state of a staging area. One of these needs to be created in BotWay for every tile in the JobMonitor and for every status change the user would like to be able to perform in that tile. RGGI only creates buttons that turn jobs from "staged" to "active" so they have one job status button per tile in their job monitor app. If the user would like to be able to change jobs to completed, queued or staged, then more buttons will need to be made per tile.-->
+   Exclusively used with the JobMonitor tablet extension of BotWay. See the [JobMonitor]() page for more details. 
 
 ![JobStatus](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/22ffc2b6-e316-4de0-94a8-e43744396b13)
+
+```Job Status Change``` specifies new status for associated job
+
+```Give Go``` specifies if the Robot running the associated job should be given a Go command after job status is changed
+
+<!--This application has a grid of buttons used to manage the state of a staging area. One of these needs to be created in BotWay for every tile in the JobMonitor and for every status change the user would like to be able to perform in that tile. RGGI only creates buttons that turn jobs from "staged" to "active" so they have one job status button per tile in their job monitor app. If the user would like to be able to change jobs to completed, queued or staged, then more buttons will need to be made per tile.-->
+
 
 
 ## Manually Adding (XML)
