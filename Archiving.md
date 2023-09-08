@@ -5,7 +5,7 @@ Botway can create copies of important files and store them in zip files. This pr
 
 ![BotWaySettings Archiving](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/3a082202-6803-4b77-bd64-ad5210d30b0d)
 
-## Archives Section
+### Archives Section
 The top section of the Archiving dialog allows the creation and editing of Archives. Each Archive has the following properties:
 
 ```Enable```
@@ -30,7 +30,7 @@ The date of the next archive run. This will be in the form(YYYYMMDD-HHMMSS).  Th
 The Mode setting specifies whether the files being archived should be moved (MOVE) into the Archive, and thus, deleted from the source folder, or Copied (COPY) to the Archive while the original file stays in the source folder. Using MOVE will cause each file to be archived and then cleared. Using COPY will cause each file to be archived but not cleared.  In this way the size of each archive can be controlled.
 
 
-## Sources Section
+### Sources Section
 The lower section of the Archiving dialog allows the creation and editing of Archive Sources. Each Archive can have one or more Sources that contain files to be archived.  Each Source has the following properties:
 
 ```Source```
