@@ -6,7 +6,7 @@ BotWay can be customized and managed through a series of .xml files. A descripti
 
 ***
 
-* Data: This folder contains locations where BotWay persists information in several .xml files regarding specific aspects of BotWay. The admin can specify which folder in Data is to be the current data path for BotWay in BotWay Properties. SubFolders can be made here but that will require the user to change the working folder in BotWay. Properties. Most .properties files can be changed from the settings menus well, but not as extensively as editing them here.
+* Data: This folder contains locations where BotWay persists information in several .xml files regarding specific aspects of BotWay. The admin can specify which folder in Data is to be the current data path for BotWay in the BotWay.properties file. SubFolders can be made here but that will require the user to change the working folder in the BotWay.properties file. Most .properties files can be changed from the settings menus well, but not as extensively as editing them here.
 
     * ButtonData.xml: This stores all of the created button commands from BotWay. When an admin creates anything new from the "buttons" window in edit mode in BotWay, the data for it can be found here. Every line of a button in buttonData.xml can be modified with the button editor window in edit mode; there is no need to manually change the button data in this file. For a full description of each  button and what it does, see the [Buttons Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons).
 
