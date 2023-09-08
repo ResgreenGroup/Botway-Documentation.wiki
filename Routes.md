@@ -98,10 +98,8 @@ Using the same example Route 1A, one of its tags is displayed below for more pre
 <route id="1A">
     <tag id="A2">
 	<cmd>
-	    <PullBuddy jump="R1">{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"} 
-            </PullBuddy>
-            <BigBuddy jump="R3">{route:"1A",tag:"A2",tapeSide:"L",fScan:"9",rScan:"0",speed:"500",direction:"F",pin:"U",action:"N",value:"0"} 
-            </BigBuddy>
+	    <PullBuddy jump="R1">{route:"1A",tag:"A2",tapeSide:"R",fScan:"0",rScan:"0",speed:"300",direction:"F",pin:"D",action:"N",value:"0"}</PullBuddy>
+            <BigBuddy jump="R3">{route:"1A",tag:"A2",tapeSide:"L",fScan:"9",rScan:"0",speed:"500",direction:"F",pin:"U",action:"N",value:"0"}</BigBuddy>
 	</cmd>
     </tag>
 </route>
