@@ -18,7 +18,7 @@ Image: Cycle and Time information accessed from the Robot tiles popout menu
 
 ## Creating a Cycle
 
-1. Log in as an Admin and click the "Edit" button in the Toolbar of the map display. Then, click the "Cycles" button.
+1. Log in as Admin and click the "Edit" button in the Toolbar of the map display. Then, click the "Cycles" button.
 2. In the dialogue window that appears, click the "Add" button in the top left of the window.
 3. Fill out the fields in the right half of the window. The cycle ID must be a positive integer and the route and tag information is filled in from dropdown menus.
 4. Click the "Save" button in the top of the dialogue window, then click the "Done" button on the bottom right of the window, then click the "Save" button in the map display toolbar. BotWay will now update cycle information for each robot individually whenever they pass the cycle's start tag on the start route and whenever they pass the end tag on the end route.
