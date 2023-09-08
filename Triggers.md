@@ -90,7 +90,7 @@ When writing the conditions for a trigger, placeholders, called tokens, can be u
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
-| %Sys.TIME% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : seconds  | 18:15:22 |
+| %Sys.Time% | HH:mm:ss | Outputs timestamp in 24 hour clock with format Hours : Minutes : seconds  | 18:15:22 |
 | %Sys.Version% | VX.X.X | Outputs BotWay Version. | V2.4.34 |
 | %queue.Paused% | True, False | Outputs true if the job queue is paused and false otherwise | true |
 | %queue.Count% | Number | Outputs the number of queued jobs. | 21 |
