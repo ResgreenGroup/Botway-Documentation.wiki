@@ -6,7 +6,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ### How do I Add a Tag in BotWay?
 The user must be signed in as Admin to edit.
 1. In the Toolbar of the Map Display, click on the "Edit Tags" button.
-2. The user must supply labels for the tags to be added to the dialogue window that appears; they can be entered one at a time or the user can add multiple tags separated by new lines or commas. Next, click "Add." The new tags will appear in the top left corner of the map display and can immediately be moved to their destinations.
+2. The user must supply labels for the tags to be added to the dialogue window that appears; they can be entered one at a time or the user can add multiple tags separated by spaces, new lines, or commas. Next, click "Add." The new tags will appear in the top left corner of the map display and can immediately be moved to their destinations.
 3. Move the tags to the location on the map that corresponds with their physical location in the working environment. The location of a tag's label can be changed by right clicking it; this will cause the label to rotate clockwise about the tag. Holding "Shift" while doing this rotates the text counterclockwise instead.
 4. Click the "Save" button in the map display toolbar to finalize any changes.
 5. Tags that the user has created can be placed in the tag dock. The tag dock is a holding area for tags that the user wants to keep but does not want visible on the map display. Open the tag dock by clicking the "Show Dock" box in the map display toolbar. Then, left click on the tag or tags to dock, then click the "Dock" button at the top of the tag dock. 
