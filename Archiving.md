@@ -27,7 +27,7 @@ This controls how often, in days, the archive is to be run. For example, if set 
 The date of the next archive run. This will be in the form(YYYYMMDD-HHMMSS).  This date only needs to be set once and then is maintained by the archiver.
 
 ```Mode```
-The Mode setting specifies whether the files being archived should be moved (MOVE) into the Archive, and thus, deleted from the source folder, or Copied (COPY) to the Archive while the original file stays in the source folder. Using MOVE will cause each file to be archived and then cleared. Using COPY will cause each file to be archived but not cleared.  In this way the size of each archive can be controlled.
+The Mode setting specifies whether the Archiver will MOVE the files into the Archive, and thus, delete them from the source folder, or COPY the files to the Archive while keeping the original files in the source folder. Using MOVE will cause each file to be archived and then cleared. Using COPY will cause each file to be archived but not cleared.  In this way the size of each archive can be controlled.
 
 
 ### Sources Section
