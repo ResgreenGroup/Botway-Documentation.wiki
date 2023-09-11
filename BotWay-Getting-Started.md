@@ -4,7 +4,7 @@ Current Location
 ## Summary 
 
 
-This page is a guide to setting up BotWay and getting RGGI robots running.
+This page is a guide to setting up BotWay for the first time. It describes the process of logging in, uploading a map image, making tags, and making routes.
 
 ***
 ## Setting up BotWay
