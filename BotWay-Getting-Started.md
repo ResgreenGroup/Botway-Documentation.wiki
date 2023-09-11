@@ -4,7 +4,7 @@ Current Location [Home](https://github.com/ResgreenGroup/Botway-Documentation/wi
 ## Summary 
 
 
-This page is a guide to setting up BotWay for the first time. It describes the process of logging in, uploading a map image, making tags, and making routes.
+This page is a guide to configuring BotWay for the first time. It describes the process of logging in, uploading a map image, making tags, and making routes.
 
 ***
 ## Setting up BotWay
@@ -21,7 +21,7 @@ Image: Completely new instance of BotWay
 
 ### 2. Login to BotWay as Admin.
 
-Open the "files" dropdown menu from the main toolbar and click the "Login" option. The default password for Admin class users is **RGGI!!**. The login process is shown in the following images.
+Open the "files" dropdown menu from the main toolbar and click the "Login" option. The default password for Admin class users is **RGGI!!** The login process is shown in the following images.
 
 Image: Opening the "files" menu.
 
@@ -37,7 +37,7 @@ Image: Logged into BotWay.
 
 ### 3. Upload a map image
 
-Open the "Files" menu and select the "Settings" option. In the window that appears, click the folder icon in the "map" section to open a file browser. Acceptable Image formats are .png, .bitmap, and .jpg. The map image cannot be map in BotWay; the user must create the image themselves. A full description of everything in the settings window can be found on the [Settings Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings). The following images show the settings dialogue window and the map file browser.
+Open the "Files" menu and select the "Settings" option. In the window that appears, click the folder icon in the "map" section to open a file browser. Acceptable Image formats are .png, .bitmap, and .jpg. A full description of everything in the settings window can be found on the [Settings Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings). The following images show the settings dialogue window and the map file browser.
 
 Image: Settings window.
 
@@ -63,7 +63,7 @@ Image: Putting BotWay into Edit Mode.
 
 Image: Tag dialogue window.
 
-![Tag Creation And Deletion window](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/9d4e89ce-c990-469f-9b85-13ca4a0c621c)
+![Tag Creation And Deletion window](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/9794c760-2f87-432c-a55a-2b4ca1351659)
 
 Image: Tags placed on BotWay Map.
 
@@ -73,7 +73,9 @@ Image: Tags placed on BotWay Map.
 
 ### 5 Add Routes
 
-A route in BotWay is a list of tags and associated robot types and associated commands. When a robot is assigned a route, it will report the route it is on whenever it reads a tag. BotWay looks through all the route data and picks the appropriate tag-route-robot combination, then sends that command or series of commands to the robot to carry out. Enter edit mode by clicking the "Edit" button in the map display toolbar, just like the first step for making tags, then click the "routes button" to open the route editor dialogue window. The following images show and describe the route creation process.
+A route in BotWay is a list of tags and associated robot types and associated commands. When a robot is assigned a route, it will report the route it is on whenever it reads a tag. BotWay looks through all the route data and picks the appropriate tag-route-robot combination, then sends that command or series of commands to the robot to carry out. 
+
+Enter edit mode by clicking the "Edit" button in the map display toolbar, just like the first step for making tags, then click the "routes button" to open the route editor dialogue window. The following images show and describe the route creation process.
 
 Image: Route editor window. Add new rows by highlighting row 1 and selecting the "Insert Above" or "Insert Below" buttons in the dialogue window toolbar. There needs to be at least 1 line per tag on the route the robot will travel. For cases with loading and unloading, The robot may need to switch routes, in which case more lines will be needed.
 
