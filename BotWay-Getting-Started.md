@@ -1,4 +1,4 @@
-Current Location
+Current Location [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/) -> [Getting Started](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Getting-Started)
 
 ***
 ## Summary 
