@@ -20,6 +20,7 @@ Visit resgreengroup.com or contact us directly at [info@resgreengroup.com](mailt
 - [BotWay Interface](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
 - [First Time Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup)
 - [Getting Started](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Getting-Started)
+- [Getting Started Level 2](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Getting-Started-Level-2:-Virtual-AGVs,-Job-Queues-and-Buttons.)
 - [Communications](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards)
 - [Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)
 - [RGGI Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
