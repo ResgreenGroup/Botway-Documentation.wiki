@@ -19,7 +19,7 @@ Image: Completely new instance of BotWay
 
 Image: Opening the "files" menu.
 
-
+![File Logged out](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/1e66e829-15aa-46cb-8544-4c29077fa9a9)
 
 Image: Login window.
 
