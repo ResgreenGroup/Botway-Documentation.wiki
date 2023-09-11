@@ -28,6 +28,16 @@ Image: Virtual AGV tile in BotWay.
 
 ***
 
+### 2. Traffic Stops
+
+Traffic stops are tags that are given special status. These are created to manage areas where multiple robots travel over the same stretch of tape. First, sign in as Admin and enter edit mode. Tags that are turned into traffic stops are essentially turned into stop signs. Robots that arrive at traffic stops will be halted by BotWay to allow other robots with higher priority to proceed first. First double click on the tag to be made into a traffic stop; the tag label will be highlighted in red. Then, double click on any tags that will have right-of-way over the traffic stop; these tag labels will be highlighted in blue. Any tag highlighted in blue will not have their robots stopped. When a robot reaches the traffic stop highlighted in red, it will be stopped until there are no robots at any of the tags highlighted in blue. Once all applicable tags are given right of way and highlighted in blue, double click on the red traffic stop to exit traffic mode, then click the "Save" button in the map display toolbar. The following images show the process of creating a traffic stop. Visit the [Traffic Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic) for more detailed descriptions of traffic stops, their creation, and their use.
+
+Image: Entering Traffic mode by initializing a traffic stop. The traffic stop has its tag ID highlighted in red.
+
+
+
+***
+
 ### 3. Adding job queue
 
 Job queues are important methods of distributing tasks to robots automatically. To set up a job queue, open the jobData.xml file in a text editor like Notepad++. The job Data.xml file will look like the following image. 
