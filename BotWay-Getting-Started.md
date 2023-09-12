@@ -73,7 +73,7 @@ Image: Tags placed on BotWay Map.
 
 ### 5 Add Routes
 
-A route in BotWay is a list of tags and associated robot types and associated commands. When a robot is assigned a route, it will report the route it is on whenever it reads a tag. BotWay looks through all the route data and picks the appropriate tag-route-robot combination, then sends that command or series of commands to the robot to carry out. 
+Routes provide a way to control the actions of a Robot at each tag it encounters. Commands such as: Wait, Speed Up, Pin Up, Follow Left... etc. are used to control how and where the Robot travels. Each Route is a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). When a robot is assigned a route, it will report the route it is on whenever it reads a tag. BotWay looks through all the route data and picks the appropriate tag-route-robot combination, then sends that command or series of commands to the robot to carry out. 
 
 Enter edit mode by clicking the "Edit" button in the map display toolbar, just like the first step for making tags, then click the "routes button" to open the route editor dialogue window. The following images show and describe the route creation process.
 
