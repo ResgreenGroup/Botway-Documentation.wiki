@@ -49,7 +49,7 @@ Image: Map file browser.
 
 Image: BotWay with a map uploaded.
 
-![BotWay With Map](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/1f98800c-8724-4ff4-93bc-a817ee5c2662)
+![Screenshot 2023-09-12 111649](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/05b36bf2-f23c-4879-ab09-63f369876538)
 
 ***
 
@@ -59,7 +59,7 @@ The user must be logged in as Admin to make changes. Click the "edit" button in 
 
 Image: Putting BotWay into Edit Mode.
 
-![BotWay Edit Mode Before Tags](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/85793036-579f-450c-be0f-375dc42bbdcb)
+![Screenshot 2023-09-12 111715](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/fdd63caf-77dc-48be-9972-dc7111a581eb)
 
 Image: Tag dialogue window.
 
@@ -67,7 +67,7 @@ Image: Tag dialogue window.
 
 Image: Tags placed on BotWay Map.
 
-![BotWay Tags Newly Added](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/6dec5dbe-b5bb-43c1-bf09-777648d437df)
+![Screenshot 2023-09-12 111737](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/4fe58745-7b54-4e94-82af-4b4c57f8d7d4)
 
 ***
 
