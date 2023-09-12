@@ -21,7 +21,7 @@ Image: Completely new instance of BotWay
 
 ### 2. Login to BotWay as Admin.
 
-Open the "files" dropdown menu from the main toolbar and click the "Login" option. The default password for Admin class users is **RGGI!!** The login process is shown in the following images.
+Open the "files" dropdown menu from the main toolbar and click the "Login" option. The default password for Admin is **RGGI!!** The login process is shown in the following images.
 
 Image: Opening the "files" menu.
 
