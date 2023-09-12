@@ -89,3 +89,6 @@ Image: Route Editor filled in. For a full description of acceptable commands, vi
 
 ![Route Editor Filled](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/2ee97123-c932-4e0a-ac6a-c107760cbd43)
 
+***
+
+The next set of introductory instructions for configuring BotWay can be found on the [Level 2 Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Getting-Started-Level-2:-Virtual-AGVs,-Job-Queues-and-Buttons.).
