@@ -34,7 +34,15 @@ Traffic stops are tags that are given special status. These are created to manag
 
 Image: Entering Traffic mode by initializing a traffic stop. The traffic stop has its tag ID highlighted in red.
 
+![Entering Traffic Mode](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/807e83bd-b953-4d87-b367-173c96f9a026)
 
+Image: Designating tags. Any tags highlighted in blue will be given right of way over the traffic stop. Robots at the red traffic stop will be halted until there are no robots at any of the blue tags.
+
+![Designating Right Of Way](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/df028ba7-f529-4571-b26e-23c7d1937f3c)
+
+Image: Exiting traffic mode. When the user exits out of traffic stop creation and saves the changes in edit mode, the traffic status display on the bottom right of the BotWay display will update with the newly created traffic stop and all of its dependent tags.
+
+![Exiting Traffic Mode](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/3bfd3fb3-7bf1-46ae-8713-22505065f108)
 
 ***
 
@@ -64,6 +72,8 @@ Image: Job Queue created and initialized.
 
 ### 4. Adding a Button
 
-Buttons are accessories to BotWay. They can be [Purchased from ResGreenGroup Here](https://resgreengroup.com/wireless-automation-devices/). Buttons can be configured to interact with BotWay and activate specific functions. Visit the [Accessories Wireless connection instructions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Wireless-Connection-Instructions) page for instructions on connecting buttons to BotWay.
+Buttons are accessories to BotWay. They can be [Purchased from ResGreenGroup Here](https://resgreengroup.com/wireless-automation-devices/). Buttons can be configured to interact with BotWay and activate specific functions. Visit the [Accessories Wireless connection instructions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Wireless-Connection-Instructions) page for instructions on connecting buttons to BotWay. 
 
-Log in as Admin and click the "Edit" button in the map display toolbar, then click the "Buttons" option. This opens the button dialogue window. The buttons in the button dialogue window can be configured to have 
+BotWay also has a virtual button that can be connected and run just like a virtual robot. Open the VirtualDevice.properties file in a text editor like Notepad++. Input the correct IP address of the machine running BotWay. 127.0.0.1 can be used if the virtual device is on the same machine as BotWay, or the IP address of the computer running BotWay otherwise. The port should be left to 1883 as the MQTT default port. If the user has changed the MQTT port, then the port should be whatever it was changed to. Save the file and open virtualDevice.jar. Set the name of the device in the "Serial #" box, the click the "connect" button. 
+
+Log in as Admin and click the "Edit" button in the map display toolbar, then click the "Buttons" option. This opens the button dialogue window. The buttons in the button dialogue window can be configured to have one of many different types. The most common types will be the "Job Add" and "Job Release" buttons. For a full description of different button types, visit the [Buttons Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons). A button must be connected to BotWay to be visible in the button creation dialogue window. click the "Add" button on the top of the dialogue window to create a new button in BotWay. The button creation process will highlight the next field to complete in yellow. First, select the type of button to create, the device ID, and the button number to assign the new button command to. The next step of the button creation process depends on the button type chosen. Some just require a tag or a route. The Job Add button command requires many parameters to create a job. Visit the buttons page for specific instructions. Once all the fields are filled, click the "Save" button in the toolbar of the dialogue window, then click the "Done" button in the bottom right of the dialogue window. Finally, save changes by clicking the "Save" button in the map display toolbar to exit edit mode. 
