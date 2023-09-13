@@ -24,7 +24,7 @@ Now, click the "Connect" button on the bottom of the window. This will connect t
 
 Image: Virtual AGV tile in BotWay. 
 
-![Screenshot 2023-09-12 113107](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b24fe4dd-43a8-4469-ada0-52d505898aee)
+![Screenshot 2023-09-13 101722](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/822db58c-0f7c-4dcc-85a7-aa8356afb0ef)
 
 ***
 
@@ -34,15 +34,15 @@ Traffic stops are tags that are given special status. These are created to manag
 
 Image: Entering Traffic mode by initializing a traffic stop. The traffic stop has its tag ID highlighted in red.
 
-![Screenshot 2023-09-12 113115](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/28b89620-60c4-4fba-9001-aa300248eb85)
+![Screenshot 2023-09-13 101739](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/00d1b039-a1c8-4d9a-999c-0976411d1e2c)
 
 Image: Designating tags. Any tags highlighted in blue will be given right of way over the traffic stop. Robots at the red traffic stop will be halted until there are no robots at any of the blue tags.
 
-![Screenshot 2023-09-12 113122](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/02e8cc43-5133-4e1a-bd21-f1f5382a5cc1)
+![Screenshot 2023-09-13 101748](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/ded6e617-c79b-47f5-a92e-04bb10cd6e91)
 
 Image: Exiting traffic mode. When the user exits out of traffic stop creation and saves the changes in edit mode, the traffic status display on the bottom right of the BotWay display will update with the newly created traffic stop and all of its dependent tags.
 
-![Screenshot 2023-09-12 113216](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/799c6553-2eaa-4889-a737-f343b4c32d4f)
+![Screenshot 2023-09-13 101756](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/37af7bf1-7fe3-403c-b522-700a37f64a6e)
 
 ***
 
@@ -66,7 +66,7 @@ Save jobData.xml and close BotWay if it is open. When BotWay is reopened, it sho
 
 Image: Job Queue created and initialized. 
 
-![Screenshot 2023-09-12 115025](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/c7a2cc52-bf0d-4ca3-83bb-c12b3ef82638)
+![Screenshot 2023-09-13 102032](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/d1a991d3-a194-4b31-a5f2-2414e3fc7f81)
 
 ***
 
