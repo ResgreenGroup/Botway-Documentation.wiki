@@ -15,25 +15,19 @@ _For information on installing BotWay and supporting software see [BotWay Instal
 
 Double click on the BotWay.jar file. BotWay should be completely unconfigured and look like the following image.
 
-Image: Completely new instance of BotWay 
-
 ![CleanBotWay](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/4d6287b9-bd81-455e-a41a-47b7cad3a48b)
-
+##### Image: Completely new instance of BotWay
 ***
 
 ### 2. Login to BotWay as Admin.
 
 Open the "files" dropdown menu from the main toolbar and click the "Login" option. The default password for Admin is **RGGI!!** The login process is shown in the following images.
 
-Image: Opening the "files" menu.
-
 ![File Logged out](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/1e66e829-15aa-46cb-8544-4c29077fa9a9)
+##### Image: Opening the "files" menu.
 
-Image: Login window.
-
-![Login Window](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/e3275d06-3fb4-47f1-99d5-3d965c949941)
-
-Image: Logged into BotWay.
+<br/>![Login Window](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/e3275d06-3fb4-47f1-99d5-3d965c949941)
+##### Image: Logged into BotWay.
 
 ***
 
@@ -41,17 +35,14 @@ Image: Logged into BotWay.
 
 Open the "Files" menu and select the "Settings" option. In the window that appears, click the folder icon in the "map" section to open a file browser. Acceptable Image formats are .png, .bitmap, .gif, and .jpg. A full description of everything in the settings window can be found on the [Settings Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings). The following images show the settings dialogue window and the map file browser.
 
+![Settings](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/9607962d-20d0-4135-912c-1c6dfb4c9be8)
 Image: Settings window.
 
-![Settings](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/9607962d-20d0-4135-912c-1c6dfb4c9be8)
-
+![Map Image Explorer](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/27693522-ef2e-4aa6-a6a1-b1db023c612d)
 Image: Map file browser.
 
-![Map Image Explorer](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/27693522-ef2e-4aa6-a6a1-b1db023c612d)
-
-Image: BotWay with a map uploaded.
-
 ![Screenshot 2023-09-12 111649](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/05b36bf2-f23c-4879-ab09-63f369876538)
+Image: BotWay with a map uploaded.
 
 ***
 
