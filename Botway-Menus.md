@@ -18,10 +18,8 @@ The Dashboard is the main window in Botway. The [Dashboard](https://github.com/R
 - [Traffic Status](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
 - [Information Banner]()
 
-Image: BotWay Main window containing the Toolbar and the Dashboard.
-
 ![BotWay Dashboard 2 5 8](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/60e9f7f2-562d-4652-971f-6a1871b08274)
-
+##### Image: BotWay Main window containing the Toolbar and the Dashboard.
 
 
 
