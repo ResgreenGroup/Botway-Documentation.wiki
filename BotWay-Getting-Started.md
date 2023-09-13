@@ -6,6 +6,8 @@ Current Location [Home](https://github.com/ResgreenGroup/Botway-Documentation/wi
 
 This page is a guide to configuring BotWay for the first time. It describes the process of logging in, uploading a map image, making tags, and making routes.
 
+_For information on installing BotWay and supporting software see [BotWay Installation and Setup Guide](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup)_
+
 ***
 ## Setting up BotWay
 
