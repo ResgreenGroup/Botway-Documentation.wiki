@@ -15,7 +15,7 @@ _For information on installing BotWay and supporting software see [BotWay Instal
 
 Double click on the BotWay.jar file. BotWay should be completely unconfigured and look like the following image.
 
-![CleanBotWay](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/4d6287b9-bd81-455e-a41a-47b7cad3a48b)
+![Screenshot 2023-09-13 100838](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/8ceff8dd-7711-43ce-8539-39cdcfee362e)
 ##### Image: Completely new instance of BotWay
 ***
 
@@ -41,7 +41,7 @@ Image: Settings window.
 ![Map Image Explorer](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/27693522-ef2e-4aa6-a6a1-b1db023c612d)
 Image: Map file browser.
 
-![Screenshot 2023-09-12 111649](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/05b36bf2-f23c-4879-ab09-63f369876538)
+![Screenshot 2023-09-13 095534](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a3c556b4-b33e-47d1-b0d2-d77fa5111c70)
 Image: BotWay with a map uploaded.
 
 ***
@@ -52,7 +52,7 @@ The user must be logged in as Admin to make changes. Click the "edit" button in 
 
 Image: Putting BotWay into Edit Mode.
 
-![Screenshot 2023-09-12 111715](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/fdd63caf-77dc-48be-9972-dc7111a581eb)
+![Screenshot 2023-09-13 095539](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b477b6ca-b9e4-4bd4-a981-364de12a5865)
 
 Image: Tag dialogue window.
 
@@ -60,7 +60,7 @@ Image: Tag dialogue window.
 
 Image: Tags placed on BotWay Map.
 
-![Screenshot 2023-09-12 111737](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/4fe58745-7b54-4e94-82af-4b4c57f8d7d4)
+![Screenshot 2023-09-13 095556](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/f6f5ae2e-11eb-4d35-8af8-482a1199f644)
 
 ***
 
