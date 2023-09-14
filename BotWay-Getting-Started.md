@@ -21,8 +21,8 @@ Double click on the BotWay.jar file. BotWay should be completely unconfigured an
    </figure>
 <br/>
 <br/>
-***
 
+***
 ### 2. Login to BotWay as Admin.
 
 Open the "files" dropdown menu from the main toolbar and click the "Login" option. The default password for Admin is **RGGI!!** The login process is shown in the following images.
@@ -40,8 +40,8 @@ Open the "files" dropdown menu from the main toolbar and click the "Login" optio
    </figure>
 <br/>
 <br/>
-***
 
+***
 ### 3. Upload a map image
 
 Open the "Files" menu and select the "Settings" option. In the window that appears, click the folder icon in the "map" section to open a file browser. Acceptable Image formats are .png, .bitmap, .gif, and .jpg. A full description of everything in the settings window can be found on the [Settings Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Settings). The following images show the settings dialogue window and the map file browser.
@@ -68,7 +68,6 @@ Open the "Files" menu and select the "Settings" option. In the window that appea
 <br/> 
 
 ***
-
 ### 4. Add Tags
 
 The user must be logged in as Admin to make changes. Click the "edit" button in the top left corner of the map display in the green map display toolbar. This reveals several options for customizing BotWay. Click on the "Tags" button to open the tag creation and deletion dialogue window. The user must supply one or more tag labels and click the "Add" button in the Tag dialogue window. Tags may be supplied individually, comma separated, or separated on a new line. The tags will be placed on the map and the user may move them around to correspond to their physical location in the working environment. A full description of tags and their function in BotWay can be found on the [Tags Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). The following images show the process of tag creation.
@@ -95,7 +94,6 @@ The user must be logged in as Admin to make changes. Click the "edit" button in 
 <br/> 
 
 ***
-
 ### 5 Add Routes
 
 Routes provide a way to control the actions of a Robot at each tag it encounters. Commands such as: Wait, Speed Up, Pin Up, Follow Left... etc. are used to control how and where the Robot travels. Each Route is a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). When a robot is assigned a route, it will report the route it is on whenever it reads a tag. BotWay looks through all the route data and picks the appropriate tag-route-robot combination, then sends that command or series of commands to the robot to carry out. 
