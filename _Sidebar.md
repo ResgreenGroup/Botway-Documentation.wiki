@@ -17,7 +17,8 @@
      * [Changing Properties and Settings](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-2-changing-properties-and-settings)
      * [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-3-changing-map-images)
      * [Confirming Network/Server Communication](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-4-confirming-networkserver-communication)
-
+   *[Getting Started level 1](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Getting-Started)
+   *[Getting Started level 2](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Getting-Started-Level-2:-Virtual-AGVs,-Job-Queues-and-Buttons.)
 </details> 
 
 ***
