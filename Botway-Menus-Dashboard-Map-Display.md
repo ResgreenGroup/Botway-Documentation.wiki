@@ -9,7 +9,7 @@ The Map Display Toolbar contains controls for creating, editing and deleting [Ta
 
    <figure>
       <img src="https://user-images.githubusercontent.com/90463213/203343822-37dfb276-ba31-498e-bdf9-05efb5948920.png">
-      <br/><figcaption>Image: Run Mode</figcaption>
+      <br/><figcaption>Image: Run Mode.</figcaption>
    </figure>
 <br/>
 <br/>
