@@ -7,11 +7,19 @@ The "Edit Buttons" button on the toolbar allows for Buttons to be configured to 
 
 ## Editing Through BotWay
 
-![Buttons](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7c89c9f4-c3f0-4c0b-a348-314c86948216)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7c89c9f4-c3f0-4c0b-a348-314c86948216">
+   </figure>
+<br/>
+<br/>
 
 After logging in, click the "Edit" Button and then hit the "Buttons" button to display the edit dialog for buttons.
 
-![ButtonsMenu](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/af4cf5f3-b92b-455e-9656-c7a5ded6f076)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/af4cf5f3-b92b-455e-9656-c7a5ded6f076">
+   </figure>
+<br/>
+<br/>
 
 Every button configured in the "Buttons" configurator must be given a button type, a device ID number, and a button number; RGGI pushbuttons and footpedals may contain multiple pedals or buttons on the actual device. This third number specifies which button or pedal on a device will trigger the specific action being created. These fields are visible at the top right of the button dialog and take the form of dropdown menus. A list of Buttons types that can currently be configured is listed below.
 
@@ -19,7 +27,11 @@ Every button configured in the "Buttons" configurator must be given a button typ
 
    A button with the type "Job Add" will add a job to a job queue in BotWay. 
 
-![JobAdd](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a5e19ee-cf8c-444c-95ec-39cfc1c7dcd8)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a5e19ee-cf8c-444c-95ec-39cfc1c7dcd8">
+   </figure>
+<br/>
+<br/>
 
 ```Queue```
 specifies which job queue to add the job to when the button is pressed. It is limited to queues from the jobdata.xml file. 
@@ -47,7 +59,11 @@ specifies what route to switch to when the job is accepted.
 
    Buttons of this type are used to complete staged jobs. 
 
-![JobComplete](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/9dd81122-ee49-401d-ba1c-f53cac8a984e)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/9dd81122-ee49-401d-ba1c-f53cac8a984e">
+   </figure>
+<br/>
+<br/>
 
 When a job is added, its status at the end may be set to "Staged" instead of "Completed." These staged jobs require input from a "Job Complete" button to change their status to "Completed." The Device ID and button/pedal number must match the Completor ID and Completor number of an existing job. When a robot reaches an end tag while on an end route of a job that has a completor button, the job will not be completed until the Completor button is pressed.
 
@@ -56,7 +72,11 @@ When a job is added, its status at the end may be set to "Staged" instead of "Co
    
    Buttons with this type have the simple function of releasing a robot from an indefinite hold by sending it a "Go" command when the button is pressed.
 
-![JobRelease](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/28c1c892-0755-4ce7-b212-caa6025b1310)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/28c1c892-0755-4ce7-b212-caa6025b1310">
+   </figure>
+<br/>
+<br/>
 
 ```Station Tag``` specifies what tag this button will release from. 
 
@@ -67,7 +87,11 @@ When a job is added, its status at the end may be set to "Staged" instead of "Co
 
    When a button is assigned this type, it will pause a job queue. Paused queues will not distribute any more jobs until resumed, but jobs in progress will still be completed and new jobs may still be added to the queue.
 
-![JobPause](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/889c3ebe-73be-4f1c-a163-35ed92466a8a)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/889c3ebe-73be-4f1c-a163-35ed92466a8a">
+   </figure>
+<br/>
+<br/>
 
 ```Queue Name``` specifies which Queue to pause.
 
@@ -75,7 +99,11 @@ When a job is added, its status at the end may be set to "Staged" instead of "Co
 
    A button of this type will resume a paused job queue when pressed.
 
-![JobResume](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/bb4e65c7-50e8-4ded-bac4-64aba21403c1)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/bb4e65c7-50e8-4ded-bac4-64aba21403c1">
+   </figure>
+<br/>
+<br/>
 
 ```Queue Name``` specifies which Queue to resume.
 
@@ -83,25 +111,37 @@ When a job is added, its status at the end may be set to "Staged" instead of "Co
 
    Buttons with this type will immediately send a "stop" command to every robot connected to BotWay. 
 
-![JobStopAll](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/0c66cd36-c45c-4b68-afa2-ed23d720d566)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/0c66cd36-c45c-4b68-afa2-ed23d720d566">
+   </figure>
+<br/>
+<br/>
 
 ## Job Trigger
 
    When buttons are assigned this type, they become activation components for triggers. A trigger may have the state of a button as a token in its conditional statement.<!--WHy do we even have job trigger as a button type? cant botway get the pressed status of a button even when it is not this type? Give unpressed status to all button types?-->
 
-![JobTrigger](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/941f2527-227e-4661-87ad-56e359a384d5)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/941f2527-227e-4661-87ad-56e359a384d5">
+   </figure>
+<br/>
+<br/>
 
 ## Job Status
 
-   Exclusively used with the JobMonitor tablet extension of BotWay. See the [JobMonitor]() page for more details. 
+   Exclusively used with the JobMonitor tablet extension of BotWay. See the [JobMonitor](https://github.com/ResgreenGroup/Botway-Documentation/wiki/JobMonitor-Application) page for more details. 
 
-![JobStatus](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/22ffc2b6-e316-4de0-94a8-e43744396b13)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/22ffc2b6-e316-4de0-94a8-e43744396b13">
+   </figure>
+<br/>
+<br/>
 
 ```Job Status Change``` specifies new status for associated job
 
 ```Give Go``` specifies if the Robot running the associated job should be given a Go command after job status is changed
 
-<!--This application has a grid of buttons used to manage the state of a staging area. One of these needs to be created in BotWay for every tile in the JobMonitor and for every status change the user would like to be able to perform in that tile. RGGI only creates buttons that turn jobs from "staged" to "active" so they have one job status button per tile in their job monitor app. If the user would like to be able to change jobs to completed, queued or staged, then more buttons will need to be made per tile.-->
+
 
 
 
