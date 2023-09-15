@@ -7,20 +7,27 @@ When the robot receives a job it does one of two things: it will either start th
 There are 3 different Job Types: Concurrent, Consecutive or Exclusive. Concurrent jobs may be run simultaneously. Consecutive jobs will wait for the previous job to complete before starting a new Consecutive job. Exclusive jobs allow only one Exclusive job, per Route, to be queued at a time. 
 
 Each job is configured with an end tag and end route. When the robot reaches the end tag while on the end route, it signals the end of the job. A job's status at end can be configured to be Completed or Staged.  If Status at End = "Completed", the job will complete when the Robot reaches the end tag/route.  If the Status at End = "Staged" the job status will change to "Staged" when the Robot reaches the end tag/route. In this case, the job is not completed until a completor button is pressed. This is used in cases where an secondary process (such as a fork truck pickup/drop-off) is needed before the job can be finished.
-
-![JobQueue2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/5865a5db-3880-4159-b07b-26446eec1b51)
-##### Image: Job Queues
+ 
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/5865a5db-3880-4159-b07b-26446eec1b51">
+      <br/><figcaption>Image: Job Queues</figcaption>
+   </figure>
+<br/>
+<br/>
 
 ***
-
 ### <a name="The Job Queue" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">The Job Queue</a>
 * BotWay uses a Job queue to automatically assign Jobs to available [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) without manual input from an operator. A group of tags are set up as stations within a queue. Any robot that arrives at a station may take the next job if it is free to do so. Jobs can be added to a queue by using the "add" button in the queue's toolbar or by using a BotWay Button device that can be configured to add a job to a specific queue when pressed. Buttons and can be configured to add jobs to a queue in the "Edit Buttons" window: [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons) to visit the Buttons page for more information on how to configure a button to add a job.
 
 * Initializing a Job Queue
     * Job queues are created in jobData.xml. Using a text editor like Notepad++, create a queue and any desired stations following the format shown below. This example has jobs that have already been inserted into the queue. DO NOT modify individual jobs after they have been created in jobData.xml. First, initialize a queue like on line 4; Then set the "name" attribute. This text will be displayed in the title are of the Job Queue Table in BotWay. The queue is completed on line 36. Next, inside the queue section, create one or more "station" sections that designate which tags a Robot must be at to be assigned a job from the specified queue. Multiple queues may be created by adding additional "queue" sections to the file. When a queue is initialized and jobs are placed in it, any robot that arrives at any of the queue's stations may be assigned the next job.
 
-![jobData screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/66e0cd21-e7a4-44f2-89a6-e353d4972b9e)
-##### Image: jobData.xml example.
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/66e0cd21-e7a4-44f2-89a6-e353d4972b9e">
+      <br/><figcaption>Image: jobData.xml example.</figcaption>
+   </figure>
+<br/>
+<br/>
 
 * Elements of the Job Queue Display
     * Toolbar
