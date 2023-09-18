@@ -23,7 +23,12 @@ After logging in as Admin, click the "Edit Routes" Button to display a grid of c
 
 Commands are sent to the Robot in the "data1" element of the Action Topic.  [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#command-json-definition) for a detailed description of all BotWay communications. Commands may be enclosed by quotes or curly braces. Quoted commands are sent in "data1" as simple text. Commands enclosed in curly braces are sent in "data1" as a JSON object and must be properly formed JSON. 
 
-![RouteEditor](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec">
+      <br/><figcaption>Image: Route Editor dialog window.</figcaption>
+   </figure>
+<br/>
+<br/>
 
 * Cells can be edited by single or double clicking the cell. Editing with a single click will overwrite what was previously written in a cell. Double clicking will bring up the cursor and allows for precise editing of existing text. Once a cell has been edited and the user selects another cell, the changed cell will turn yellow to indicate it has been modified. 
 
@@ -33,13 +38,19 @@ Commands are sent to the Robot in the "data1" element of the Action Topic.  [Cli
 
 * The user can use the key combination of "ctrl + quote" to copy information from existing cells quickly. When a cell is selected and this command is used, the information in the cell above the selected cell is copied and pasted into the selected cell. This can be used to fill multiple cells at once as well. If the user highlights a column of cells and performs this action, then every highlighted cell will be filled with the information from cell above the topmost entry in the highlighted column of cells. This also applies to multiple selected columns at once. If the user highlights multiple columns of cells and uses "ctrl + quote," then each column will be filled with information from the cell immediately above each column. An example is shown in the images below.
 
-Image: An array of empty cells highlighted in preparation for using "ctrl + quote" to copy above information.
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/55a795bb-e8fb-4fd1-b36b-a4da8ccec266">
+      <br/><figcaption>Image: An array of empty cells highlighted in preparation for using "ctrl + quote" to copy above information.</figcaption>
+   </figure>
+<br/>
+<br/>
 
-![ctrlquotedemo1](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/55a795bb-e8fb-4fd1-b36b-a4da8ccec266)
-
-Image: Same array of cells filled with copies of the information above the highlighted columns.
-
-![ctrlquotedemo2](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/fd4a8e29-3845-47fd-828d-f5510cb69b96)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/fd4a8e29-3845-47fd-828d-f5510cb69b96">
+      <br/><figcaption>Image: Same array of cells filled with copies of the information above the highlighted columns.</figcaption>
+   </figure>
+<br/>
+<br/>
 
 
 * The "undo" button or "ctrl + z" will revert the most recent change made in the route editor. This will not revert a cell that the user is currently editing. Cells are only changed once the user clicks away from a cell. To exit a cell without making changes, click the "Escape" key. 
@@ -61,9 +72,12 @@ The user may add lines to the route data wherever they want, or edit an existing
 ## Multiple Commands on a single tag
 Ordinarily, one route in BotWay supports a single command for a single robot per tag in the route. Jumping routes has already been described for cases where the user would like to see different commands run at separate times when a robot passes a tag multiple times. However, BotWay is capable of supporting multiple commands at the same tag on a route. BotWay can have multiple commands at a single tag when the recipient types are different. It can also have multiple commands at a tag for a single recipient type. Commands will be sent from the top command down based on their order in the route editor. Shown below are examples of acceptable use of multiple commands at a single tag.
 
-Image: Valid uses of multiple commands at a single tag. 
-
-![MultipleCommandsExample](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/ab9c592c-3415-4f86-b0e5-e6a76707d86f)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/ab9c592c-3415-4f86-b0e5-e6a76707d86f">
+      <br/><figcaption>Image: Valid uses of multiple commands at a single tag.</figcaption>
+   </figure>
+<br/>
+<br/>
 
 The first case is when each command has a different recipient type as shown in lines 1-5. When a robot reads a tag, it sends the tag number that was read, the route that it was on, and its client type to BotWay. BotWay finds the appropriate Tag-Route-client type combination in the route editor and sends the command to the robot. 
 
