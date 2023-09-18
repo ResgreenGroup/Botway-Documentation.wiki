@@ -8,7 +8,10 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 1. User must be logged in as Admin before they can edit triggers. In the Toolbar of the Map Display, click the "Edit Triggers" button. This will open a dialogue window called "Edit Triggers" that will display all created triggers and allow the user to create new triggers and delete or edit existing ones. In order to create a new trigger, click the "Add" button in the top-left of the window. Once the "Add" button is clicked, the "Edit" button turns into the "Save" button.
 
-![Triggers](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/bc51cd96-f7f7-48ff-8399-4ae6d709e4b5)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/bc51cd96-f7f7-48ff-8399-4ae6d709e4b5">
+      <br/><figcaption>Image: Trigger creation.</figcaption>
+   </figure>
 
 2. Each trigger has a Condition and one or more Actions. First, the condition needs to be established; after clicking "add" the cursor will move to the input line next to the upper Test button. In this line, the user will need to input conditions for the new trigger to activate using standard JAVA logic. Triggers always evaluate the condition to "True" or "False." When the condition evaluates to "True" the trigger is set off and the actions associated with it are performed. Many aspects of BotWay are tokenized for use in creating trigger conditions. Usable Conditional operators and tokens are shown in the tables below.
 
