@@ -4,28 +4,33 @@ Any BotWay [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags
 
 ### <a name="Creating a New Traffic Stop" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic">Creating a new Traffic Stop</a>
 1. Sign in as Admin, then enter edit mode and double click a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) on the map to designate it as a traffic stop. The Tag number will be highlighted Red.           
-    Image: Entering Traffic Mode for a Tag
-    
-    ![Trafic STop CReation step 1](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/da45f26c-a3f3-4752-a316-02486c6a1a00)
+
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/da45f26c-a3f3-4752-a316-02486c6a1a00">
+      <br/><figcaption>Image: Entering Traffic Mode for a Tag.</figcaption>
+   </figure>
 
 2. Double-click on any Tags that are to be included in the Locklist for the highlighted Red Tag. Any tag in the locklist will have right of way over the traffic stop; if a robot is at the traffic stop and another robot is at one of the tags in the locklist, BotWay will stop the robot at the traffic stop and let the robot at the locklist tag continue unimpeded. These tags will show their Tag ID highlighted in Blue.
-                
-    Image: Add a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) to the Locklist
-   
-    ![Traffic STop CReation Step 2](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a1901bc2-76a6-4e5a-bb2f-d1e5deecb71d)
+
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a1901bc2-76a6-4e5a-bb2f-d1e5deecb71d">
+      <br/><figcaption>Image: Add a Tag to the Locklist.</figcaption>
+   </figure>
            
 3. Double-click on the highlighted Red Tag again to complete the assignment. This will exit Traffic Mode and remove the highlights.
 
-    Image: Exit Traffic Mode and see the New Traffic Stop
-    
-    ![Traffic Stop Creation Step 3](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/71c2fc72-e90a-4275-a599-27118f8f628b)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/71c2fc72-e90a-4275-a599-27118f8f628b">
+      <br/><figcaption>Image: Exit Traffic Mode and see the New Traffic Stop.</figcaption>
+   </figure>
  
 4. Click the "Save" button in the map display toolbar to finalize any changes.
 
-    Image: Traffic Status showing a new Traffic Stop
-
-    ![BW Traffic Status New Example Shadow](https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png)
-
+   <figure>
+      <img src="https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png">
+      <br/><figcaption>Image: Traffic Status showing a new Traffic Stop.</figcaption>
+   </figure>
+ 
 ***
 Below is an example of the Traffic process with 2 AGVs:
 
