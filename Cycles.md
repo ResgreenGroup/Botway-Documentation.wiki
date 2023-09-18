@@ -8,9 +8,10 @@ Cycles are pairs of tags used to collect performance metrics for robots. A cycle
 * Cycle Time Maximum
 * Cycle Time Average
 
-Image: Cycle and Time information accessed from the Robot tiles popout menu
-
-![RobotLog](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/48b2ae1c-dfe3-46b5-85f6-f00646fa769c)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/48b2ae1c-dfe3-46b5-85f6-f00646fa769c">
+      <br/><figcaption>Image: Cycle and Time information accessed from the Robot tiles popout menu.</figcaption>
+   </figure>
 
 ## Creating a Cycle
 
@@ -21,9 +22,10 @@ Image: Cycle and Time information accessed from the Robot tiles popout menu
 5. Cycles can be edited by selecting an existing cycle from the menu on the left side of the cycle definitions dialogue window, then clicking the "Edit" button on the top of the window. The Edit button changes to the "Save" button when a cycle is being created or changed.
 6. Cycles can be deleted by selecting an existing cycle in the left half of the cycle definitions dialogue window, then clicking the "Remove" button and then "Yes" on the confirmation window that appears. The cycle is now deleted and it is not necessary to click the "Done" or "Save" buttons to finalize a deletion.
 
-Image: Cycle Definition dialogue window.
-
-![Cycles creation menu](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/f238a52b-b0bf-43c5-8a2b-0c8c5395548b)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/f238a52b-b0bf-43c5-8a2b-0c8c5395548b">
+      <br/><figcaption>Image: Cycle Definition dialogue window.</figcaption>
+   </figure>
 
 ## Using Cycles
 
