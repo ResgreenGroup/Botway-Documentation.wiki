@@ -13,28 +13,29 @@ The user must be signed in as Admin to edit.
 6. Tags can be returned to the map from the tag dock by selecting the tag or tags in the dock to return, then clicking the "Undock" button.
 7. Tags can be removed by clicking the "Edit Tags" button, supplying the IDs of the tags to be deleted, then clicking "Remove." This works on docked and undocked tags.
 
-Image: Edit tag window with sample Tag IDs supplied
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b39ee58b-a279-448e-853c-97a8ccf32a81">
+      <br/><figcaption>Image: Edit tag window with sample Tag IDs supplied.</figcaption>
+   </figure>
+<br/>
+<br/>
 
-![Tags Window](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b39ee58b-a279-448e-853c-97a8ccf32a81)
-
-Image: Tag Dock Revealed (Show Dock toggle is selected and dock is on the left side of the display.)
-
-![Tag Dock RevealedV2](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/227c7590-0ec0-488e-a2f7-f422f24754f8)
-
-<!-- In the Toolbar of the Map Display, click on the "Add Tags" button. This will open a window that requires text input.
-In the newly opened window, the user needs to create labels for each tag that they would like. Multiple tag IDs can be entered at the same time in this window as long as the labels are separated by a space, a tab, a new line or a comma. The easiest way to enter new tag IDs is to use a spreadsheet software to generate labels and then copy and paste the labels over. Finally, click the "add" button on the bottom of the window.
-Once the labels are created, they will appear in the "Dock". To see them, click on the "Show Dock" toggle box to the left of the "Add Tags" button in the toolbar. This will open a panel on the left side of the map called the dock with each newly created tag that has yet to be placed on the map.
-Select the desired tags and click the "undock" button at the top of the new panel. This will move the tags out of the dock and onto the map.
-Move these newly born tags to the location on the route that corresponds to their physical location. Tags can be returned to the dock by selecting them on the map and clicking the "Dock" button at the top of the dock menu.
-Once a Tag has been placed on the map, the location of the tag's name in relation to the point denoting its location can be changed by right-clicking while hovering over the tag's interaction box. This will rotate the label clockwise to one of eight possible locations. Holding "Shift" while doing this reverses the direction of rotation.
-Tags can be removed by clicking the "Remove Tags" button. This will open a window that requires text input. After the tag IDs are entered, click the "Remove" button on the bottom of the window. This works on docked and undocked tags. -->
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/227c7590-0ec0-488e-a2f7-f422f24754f8">
+      <br/><figcaption>Image: Tag Dock Revealed (Show Dock toggle is selected and dock is on the left side of the display.)</figcaption>
+   </figure>
+<br/>
+<br/>
 
 ### How are Tags and Routes related?
 [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) are created in BotWay's route editor or the routeData.xml file in BotWay's "Data" folder. Routes are made up of a sequence of tags. Each tag added to a route is assigned one or more commands. When a robot reaches a tag, it reports the tag number and its route number to BotWay. BotWay looks through all created routes, then sends the appropriate command to the robot. Tags can be set to have multiple commands assigned to them on a single route, but they will all be run together in a group. The user can add a time delay to the command in the "Delay" column of the route editor; this will make BotWay wait a certain amount of time before sending its new instructions and is usually used when coupling to or decoupling from an LHF. 
 
-Image: BotWay Built -in Route Editor. 
-
-![route editor ](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/133ecd42-40ee-4690-8bc7-7eab9c692868)
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/133ecd42-40ee-4690-8bc7-7eab9c692868">
+      <br/><figcaption>Image: BotWay Built -in Route Editor.</figcaption>
+   </figure>
+<br/>
+<br/>
 
 BotWay sends the same command every time for each route and tag combination. If the user wishes to issue a different command at a tag, then that command needs to be on a different route. For example, if the user wanted a PullBuddy to turn left into a staging area after reading tag 100, pick up a full cart at tag 200, and then exit back the way it came over tag 100, then the user would need multiple routes to make that happen. In the case where the user only used one route, the robot would read tag 100 the first time, proceed into the staging area, come back to read tag 100 again, then get redirected into the staging area again because the command sent to the robot is still the same one that sent it into the staging area. The user would need to use the "Jump" column in the route editor to tell the robot to jump to a new route at tag 200. The new route would be able to send a different command the second time the robot passed over tag 100. 
 
@@ -43,22 +44,16 @@ Furthermore, there is a "Robot" column in the route editor. This allows the user
 ### How does Traffic affect Tags?
 In the Map Display, the user can use edit mode to turn tags into traffic stops. Traffic stops are implemented to facilitate operations by reducing the frequency of bumper stops and collisions. The instructions to make a traffic stop can be found on the [Traffic Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic). Traffic stops possess a list of tags that have right-of-way over them called a locklist. If Tags 400, 450, and 500 are in the locklist of tag 350, then robots who arrive at tag 350 will wait until BotWay checks that tags 400, 450, and 500 are all vacant before allowing the robot at tag 350 to proceed. For traffic stops to function, they need to have "yield"(Y) as the action part of their command. Yields are a special type of "stop" command that do not decelerate the robot too harshly. This allows the robot to keep its speed up if the dependent tags at a traffic stop are all open instead of coming to a complete stop for no reason.
 
-Image: Example Traffic Stop. Tags in Blue are in the Locklist of the Traffic stop, shown in red.
-
-![Example Traffic stop](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b42224cf-84b0-45b3-986a-61f47f205204)
-
-<!--[Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic) occurs when multiple [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) are traveling in the same general area and there are junctions along the Path. Just like with cars at intersections, Right-Of-Way for Robots needs to be determined. Any [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) can become controlled by Traffic by turning it into a [Traffic Stop](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#Creating-a-new-Traffic-Stop) and providing it with dependent Tags. If a Robot arrives at a traffic stop and a second robot is located at one of the stop's dependent Tags, BotWay will stop the Robot at the Traffic Stop until all dependent tags are clear. The Command sent to Robots when they arrive at a Traffic Stop NEEDS to be a Yield (Y) command. This causes the Robot to slow to a stop at the Traffic Stop and wait to see if the Traffic is clear. BotWay will send it a GO command as soon as the dependent tags are clear. If there is no Traffic at any dependent tags the Robot gets a GO command right after arriving at the Tag.-->
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b42224cf-84b0-45b3-986a-61f47f205204">
+      <br/><figcaption>Image: Example Traffic Stop. Tags in Blue are in the Locklist of the Traffic stop, shown in red.</figcaption>
+   </figure>
 
 ### How are Tags and Jobs related?
-<!--[Jobs](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue#what-are-jobs) are always initiated from a specified [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) as a starting point. That Tag MUST be a [Traffic Stop](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#Creating-a-new-Traffic-Stop). If [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) line up in a queue the "Start Tag" of the Job is the last tag in the queue. Any Robot Holding at the "Start Tag" can be sent any Jobs with that same "Start Tag" in order of the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue). When a Robot arrives at the Tag it is always sent a Command from BotWay. If that command make the Robot HOLD and the Tag id matches the "Start Tag" of the next available Job in the Job Queue it will be assigned to that Robot. The Robot will then receive the jobs "Starting Route" and a GO Command and move along to the next tag in the [Route](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes).
-
-[Jobs](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue#what-are-jobs) are always assigned to a robot at a [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) which is associated with a particular job queue. That Tag MUST be a [Traffic Stop](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic#Creating-a-new-Traffic-Stop). When a robot is stopped by a "hold" command at the tag that has been designated as the start tag for a particular [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue), BotWay dispenses the topmost queued job from the queue to that robot. The Robot will then receive the job's "Starting Route" and a GO Command and move along to the next tag in the [Route](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes).
-
-Jobs also have an "End Tag" that signals when the Job is complete. However unlike the "Start tag", the "End Tag" is paired with an "End Route" so only a specific combination can be used to signal when the job is done. Since Routes can be chained together there is always the possibility of arriving at the same Tag id more than once while running multiple Routes as part of the job. -->
 
 Tags can be used to distribute jobs to robots by turning the tag into a station. Stations are special tags that are associated with a job queue in the jobData.xml file in BotWay's "Data" folder. For precise instructions on setting up job queues in BotWay, visit the [Job Queue](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue) page. When a job is in a job queue, BotWay will dispense that job to a robot that arrives at any of the queue's stations. The inclusivity of a job determines if and when a robot takes a job: concurrent jobs are taken immediately, consecutive jobs are only taken when the job above them is completed, and exclusive jobs are only allowed to have two jobs in the queue at any time: one running and one queued. When a robot takes a job, the job can then turn "active" and the robot immediately sets out to complete it, or the job can be "staged" and the robot will wait for an external stimulus to begin the job. Jobs have an end tag and end route; when a robot passes the end tag of a job while on the end route, the job will have its status changed to whatever the user specified in the "Status at end" field of the job add stage. When a job that that a robot is doing is set to "completed," then the robot will embark on the return route specified by the station from where it took the job.
 
-Image: JobData.xml file detailing creation of a station. Tag specifies the Tag that will be authorized to distribute jobs from the queue associated with the station.
-
-![jobData Station screenshotpng](https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/dd8ede3e-df5b-481e-a132-91926549586e)
-
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/dd8ede3e-df5b-481e-a132-91926549586e">
+      <br/><figcaption>Image: JobData.xml file detailing creation of a station. Tag specifies the Tag that will be authorized to distribute jobs from the queue associated with the station.</figcaption>
+   </figure>
