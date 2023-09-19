@@ -8,7 +8,20 @@ The next level of modification to BotWay includes several tools that increase Bo
 
 ## 1. Using the Job Queue
 
-The creation of the job queue was covered in the [Getting Started level 2]() section of this introduction. To use the job queue, jobs need to be added into the queue. Jobs can be added in two ways: they can be manually added by selecting the "Add" button in the job queue section of the BotWay dashboard, or a peripheral button or pedal can be assigned the "Job Add" type in the "Buttons" window. Both methods take the user through the job creation window shown below.
+The creation of the job queue was covered in the [Getting Started level 2](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Getting-Started-Level-2:-Virtual-AGVs,-Job-Queues-and-Buttons.) section of this introduction. To use the job queue, jobs need to be added into the queue. Jobs must be created in the "Buttons" dialog window. When creating a button, assign the "Job Add" type to the button command. An example of the creation of a "Job Add" button is shown below.
+
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/15943bce-09c2-4c70-b6a7-2a20d5d2291e">
+      <br/><figcaption>Image: Job Add button command creation in the Buttons dialog window.</figcaption>
+   </figure>
+<br/>
+<br/>
+
+A full description of each line in the Job Add button creation window is given on the [Buttons Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons). Making a "Job Add" button requires a physical or virtual button present in the devices tab of the robot tiles section on the dashboard. When filling in the fields to create the button, the ID field is to be filled with the device ID and the number field is to be filled in with the button number; each device may have more than one button so this field specifies which button on the device is used to add the job. When the fields are all filled, add the button, then save changes in edit mode. Now click the add button in the Job Queue section of the dashboard. This opens a window that allows the user to add one or more jobs to the queue. Pressing the button that was just created will also add a job to the queue. 
+
+Jobs in the queue will be automatically distributed to the first acceptable robot that arrives at one of the queue's stations. The inclusivity of a job determines whether a robot may take the job or not; concurrent jobs will always be taken immediately, consecutive jobs will only be taken when the consecutive job before them is completed, and exclusive jobs will only allow one robot to take them at a time. 
+
+When a job is created, the user must specify the start status and end status of the job. Jobs may be started as active or staged, and they may be ended as completed or staged. Jobs with the start status set to "Active" will be embarked upon the instant the robot is assigned the job from the queue. Jobs that have a start status of "Staged" will be assigned to a robot, but the robot will not embark on the job until a release button is pressed. Release buttons are a specific type of button command that can be made in the Buttons menu. When creating these buttons, the user must specify a tag to act on and a route to release the robot to. The signal for BotWay to end a job is when the robot passes over the tag specified by the "End Tag" field while the robot is on the job's "End Route." When this happens, the job will be ended and its status will change to what the user specified in the "Status at end" field of the job creation window. An end status of "Completed" will immediately complete the job when the job is ended and the robot will embark on the return route of the station where it received the job. An end status of "Staged" means that the job will not be immediately completed when it is ended; instead, the robot will wait for a "Job Complete" button to be pressed before the job status is changed to "Complete." The button that completes a staged job must be specified in the "Completer ID" field in the job creation window and an associated "Job Complete" Button command must be created for this to work. 
 
 ***
 
