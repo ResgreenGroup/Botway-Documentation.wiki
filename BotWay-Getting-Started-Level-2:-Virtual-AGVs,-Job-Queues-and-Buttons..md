@@ -26,7 +26,7 @@ Next, double click the virtualAGV.jar file in the BotWay main folder. This opens
 <br/>
 <br/>
 
-Now, click the "Connect" button on the bottom of the window. This will connect the robot to BotWay and the virtual robot will immediately begin following the route commands of the route that it was assigned to. 
+Now, click the "Connect" button on the bottom of the window. This will connect the robot to BotWay and the virtual robot will immediately begin following the route commands of the route that it was assigned to. Furthermore, the robot will appear as a robot tile on the left side of the BotWay dashboard. When signed in as Admin, the user can right click any robot tile in the tiles section to open a popup menu. This menu contains several fundamental commands and properties that describe the robot; the user can command the robot to go, command the robot to stop, change the robot's route, take the robot "offline," show the robot's information log, rename the robot, or remove the robot from the tiles list. An example of this menu is shown below. The "Go" and "Change Route" options will be disabled when the user is in edit mode. The "Take Offline" option is to be used when a robot is unable to travel and needs to be ignored but still needs to be powered on. In offline mode this vehicle will not be considered for any traffic decisions. 
 
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/822db58c-0f7c-4dcc-85a7-aa8356afb0ef">
