@@ -32,7 +32,7 @@ If logged in, the user may right-click to open a menu for the selected Robot wit
 The "Show Logs" button will open a window that contains information about the robot. It includes 2 tabs; one that displays general information, time metrics, job data, and cycle data, and another tab that displays the status log. Both tabs are shown below.
 
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/dff77eb2-b6af-4a86-bcbe-7b5fdee79789">
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/60cfe109-6d79-40c4-b485-95d37ddfbf84">
       <br/><figcaption>Image: Info tab in robot logs.</figcaption>
    </figure>
 <br/>
