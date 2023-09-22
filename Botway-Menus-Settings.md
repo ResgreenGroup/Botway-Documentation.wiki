@@ -38,3 +38,6 @@ This section allows the user to change the passwords used by administrators and 
 
 This section allows the user to modify some Staging settings. The toggleable option "Fill From Start" will instruct robots to fill the staging area starting from the top-left cell. Otherwise it will fill from the bottom-right. Also, the color to be applied to the cell determined to be removed next or filled next can be changed using the color change menu.
 
+### Archiving 
+
+The archiving tab takes the user to another window that allows for the creation of archives. [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Archiving) for a full description on creating and using archives.
