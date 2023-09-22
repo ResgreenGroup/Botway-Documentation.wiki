@@ -35,6 +35,11 @@ Now, click the "Connect" button on the bottom of the window. This will connect t
 <br/>
 <br/>
 
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b5e34e6f-75fe-4c22-ac77-7b22e46dae72">
+      <br/><figcaption>Image: Robot Popup menu.</figcaption>
+   </figure>
+
 ***
 ### 2. Traffic Stops
 
