@@ -64,11 +64,28 @@ Triggers allow peripheral devices to interact with the robots' workflow. [Click 
 
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/e2367ca0-2986-4973-afba-1b5e8efa9dd4">
-      <br/><figcaption>Image: Triggers dialog window..</figcaption>
+      <br/><figcaption>Image: Triggers dialog window.</figcaption>
    </figure>
 <br/>
 <br/>
 
-Triggers are written in Javascript. Each trigger needs a condition and an output. To create a new trigger, click the "Add" button in the trigger dialog window, then type a Boolean condition in the empty line below the condition box. Refer to the [Triggers Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers#trigger-tokens) for information about creating conditions. Input for conditions can vary across a large range of possible logic, but each condition will only evaluate to "true" or "false" when a condition evaluates to "true," BotWay will initialize that trigger's output actions. 
+Triggers are written in Javascript. Each trigger needs a condition and an output. To create a new trigger, click the "Add" button in the trigger dialog window, then type a Boolean condition in the empty line below the condition box. Refer to the [Triggers Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers#trigger-tokens) for information about creating conditions. Input for conditions can vary across a large range of possible logic, but each condition will only evaluate to "true" or "false." When a condition evaluates to "true," BotWay will initialize that trigger's output actions. 
 
 The "Actions" section of the triggers dialog window allows for modification of the responses to trigger conditions. When a trigger condition is created and saved, it may be selected in the "Conditions" box and an action may be assigned to it. With the condition selected, click the "Add" button in the actions section. Then, Fill in the Target #, value, and data fields. The Target # field specifies the device ID that the action will target. The data fields can only be filled in with numbers and these fields do different things depending on the device being targeted. For example: with RGGI's wireless stacklight, data 1, 2, and 3 specify RGB values and data 4 specifies a blinking pattern.
+
+***
+
+## 4. Cycles
+
+Cycles are tools used to gather information on how long it takes robots to get from one point to another. This information can be used to diagnose problems in the process of a robot completing a task. To create a cycle, click the "Edit" button while signed in as Admin to enter edit mode, then click the "Cycles" button in the map display toolbar to open the cycles dialog window. Shown below is an example of the cycles dialog window. 
+
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/68e348ab-94c2-4476-a082-16aec0e6b174">
+      <br/><figcaption>Image: Cycles dialog window.</figcaption>
+   </figure>
+<br/>
+<br/>
+
+Click the "Add" button in the upper left of the window to make a new cycle. Then, fill in the five fields on the right side of the window. The cycle ID must be an integer. Start route and start tag specify the combination of route and tag that the robot must travel to begin the cycle. End route and end tag specify the combination of route and tag that will register completion of a cycle. Robots track their cycle information individually. When a cycle is created, any robot that travels over the start tag on the start route of a cycle will begin updating its cycle metrics.
+
+Robots track cycle information individually. To reveal this information, right click on a robot tile while signed in as Admin and click the "Show Logs" option from the menu that appears. 
