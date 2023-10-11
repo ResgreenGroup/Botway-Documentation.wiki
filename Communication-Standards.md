@@ -263,7 +263,7 @@ Topic: PullBuddy/00000001/statusReport
    "id":"ABC123",
    "state":"Navigating",
    "battV":"26.4",
-   "error":"0",
+   "err":"0",
    "rte":"10",
    "tag":"107"
 }
