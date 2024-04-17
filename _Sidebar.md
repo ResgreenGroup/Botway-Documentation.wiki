@@ -102,7 +102,7 @@
   * [MQTT Information](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#mqtt-message-queueing-telemetry-transport)
   * [BotWay protocols](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#botway-protocol)
   * [Examples](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#message-topic-details-and-examples)
-  * [API](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#api)
+  * [API](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#api-documentation)
   * [Appendix](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#appendix)
 </details>
 
