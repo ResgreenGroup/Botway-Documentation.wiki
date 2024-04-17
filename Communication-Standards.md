@@ -532,6 +532,45 @@ action – Desired action for robot (N=None, Y=Yield, H=Hold, C=Charge)
 
 value – Value related to action e.g. “5” (seconds) for Hold time
 
+# API Documentation
+
+There are API endpoints published by BotWay that can be used to interact with the system. The API is a RESTful API that uses JSON or Strings for data exchange. The RESTful API can be disabled, enabled and have its port changed in the botway.properties file.
+
+```properties
+<webAPI use="true">
+   <port>8080</port>
+   <user/>
+   <pass/>
+</webAPI>
+```
+
+Below is a table showing the current API endpoints and their descriptions.
+
+| Endpoint | Description | Example Data |
+|----------|-------------|---------|
+| /api/greeting | Returns a greeting message | "Greetings from BotWay" |
+| /api/version | Returns the current version of BotWay | "2.0.0" |
+| /api/buttonPress?<serialNumber of button> | Sends a button press event to BotWay | "ACK" or "NACK" |
+
+## Example APU usage with CURL
+
+### Greeting
+```bash
+curl -X GET http://localhost:8080/api/greeting
+```
+
+### Version
+```bash
+curl -X GET http://localhost:8080/api/version
+```
+
+### Button Press
+```bash
+# Replace the serial number with the serial number of the button device
+curl -X POST http://localhost:8080/api/buttonPress?1
+```
+
+
 # Appendix
 
 **Robot Types DeviceTypes SensorTypes**
