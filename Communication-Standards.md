@@ -550,7 +550,7 @@ Below is a table showing the current API endpoints and their descriptions.
 |----------|-------------|---------|
 | /api/greeting | Returns a greeting message | "Greetings from BotWay" |
 | /api/version | Returns the current version of BotWay | "2.0.0" |
-| /api/buttonPress?<serialNumber of button> | Sends a button press event to BotWay | "ACK" or "NACK" |
+| /api/buttonPress?serialNumber of button | Sends a button press event to BotWay | "ACK" or "NACK" |
 
 ## Example APU usage with CURL
 
@@ -567,7 +567,7 @@ curl -X GET http://localhost:8080/api/version
 ### Button Press
 ```bash
 # Replace the serial number with the serial number of the button device
-curl -X POST http://localhost:8080/api/buttonPress?1
+curl -X POST http://localhost:8080/api/buttonPress?
 ```
 
 
