@@ -548,26 +548,26 @@ Below is a table showing the current API endpoints and their descriptions.
 
 | Endpoint | Description | Example Data |
 |----------|-------------|---------|
-| /api/greeting | Returns a greeting message | "Greetings from BotWay" |
-| /api/version | Returns the current version of BotWay | "2.0.0" |
-| /api/buttonPress?serialNumber of button | Sends a button press event to BotWay | "ACK" or "NACK" |
+| /bwapi/greeting | Returns a greeting message | "Greetings from BotWay" |
+| /bwapi/version | Returns the current version of BotWay | "2.0.0" |
+| /bwapi/buttonPress?serialNumber of button | Sends a button press event to BotWay | "ACK" or "NACK" |
 
 ## Example API usage with CURL
 
 ### Greeting
 ```bash
-curl -X GET http://localhost:8080/api/greeting
+curl -X GET http://localhost:8080/bwapi/greeting
 ```
 
 ### Version
 ```bash
-curl -X GET http://localhost:8080/api/version
+curl -X GET http://localhost:8080/bwapi/version
 ```
 
 ### Button Press
 ```bash
 # Replace the serial number with the serial number of the button device
-curl -X POST http://localhost:8080/api/buttonPress?1
+curl -X POST http://localhost:8080/bwapi/buttonPress?1
 ```
 
 
