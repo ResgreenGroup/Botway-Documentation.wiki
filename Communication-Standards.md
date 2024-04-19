@@ -544,30 +544,66 @@ There are API endpoints published by BotWay that can be used to interact with th
 </webAPI>
 ```
 
-Below is a table showing the current API endpoints and their descriptions.
+Below is a table showing the V1 API endpoints and their descriptions.
 
 | Endpoint | Description | Example Data |
 |----------|-------------|---------|
-| /bwapi/greeting | Returns a greeting message | "Greetings from BotWay" |
-| /bwapi/version | Returns the current version of BotWay | "2.0.0" |
-| /bwapi/buttonPress?serialNumber of button | Sends a button press event to BotWay | "ACK" or "NACK" |
+| /bwapi/v1/getGreeting | Returns a greeting message | "Greetings from BotWay" |
+| /bwapi/v1/getVersion | Returns the current version of BotWay | "V2.5.35" |
+| /bwapi/v1/getTime | Returns the current time used by BotWay | {"eSec":1713534759,"rate":5000,"count":19,"time":"2024-04-19T09:52:39.607"} |
+| /bwapi/v1/getQueue | Returns the current queues of jobs | {"queues": [{"jobs": [],"name": "Q1-Line","stations": [{"returnRoute": "R07","tag": "Q7"},{"returnRoute": "R06","tag": "Q6"}]}]} |
+| /bwapi/v1/getRobotBySerialNumber?<robot serial goes here> | Returns the robot with the given serial number | {"arrivalStatus":"DEPARTED","commStatus":"ACTIVE","curVoltage":27.6,"curRoute":"J01","lastCmd":"","curVehicleStatus":"Disabled","curErrorState":"TAG NOT FOUND","curTag":"Q10"} or "Robot not found" |
+| /bwapi/v1/buttonPress?<button serial goes here> | Sends a button press event to BotWay | "ACK" or "NACK" |
 
 ## Example API usage with CURL
 
-### Greeting
+### getGreeting
 ```bash
-curl -X GET http://localhost:8080/bwapi/greeting
+curl -X GET http://yourbotwayip:8080/bwapi/v1/getGreeting
 ```
 
-### Version
+### getVersion
 ```bash
-curl -X GET http://localhost:8080/bwapi/version
+curl -X GET http://yourbotwayip:8080/bwapi/v1/getVersion
 ```
 
-### Button Press
+### getTime
 ```bash
-# Replace the serial number with the serial number of the button device
-curl -X POST http://localhost:8080/bwapi/buttonPress?1
+curl -X GET http://yourbotwayip:8080/bwapi/v1/getTime
+```
+
+### getQueue
+```bash
+curl -X GET http://yourbotwayip:8080/bwapi/v1/getQueue
+```
+
+### getRobotBySerialNumber
+```bash
+curl -X GET http://yourbotwayip:8080/bwapi/v1/getRobotBySerialNumber?V1
+```
+
+### buttonPress
+```bash
+curl -X GET http://yourbotwayip:8080/bwapi/v1/buttonPress?V1
+```
+
+## Example API usage with Python, array is used to store all endpoints
+
+```python
+import requests
+
+endpoints = [
+    "getGreeting",
+    "getVersion",
+    "getTime",
+    "getQueue",
+    "getRobotBySerialNumber?V1",
+    "buttonPress?1"
+]
+
+for endpoint in endpoints:
+    response = requests.get(f"http://yourbotwayip:8080/bwapi/v1/{endpoint}")
+    print(response.json())
 ```
 
 
