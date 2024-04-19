@@ -584,7 +584,7 @@ curl -X GET http://yourbotwayip:8080/bwapi/v1/getRobotBySerialNumber?V1
 
 ### buttonPress
 ```bash
-curl -X GET http://yourbotwayip:8080/bwapi/v1/buttonPress?V1
+curl -X GET http://yourbotwayip:8080/bwapi/v1/buttonPress?1
 ```
 
 ## Example API usage with Python, array is used to store all endpoints
