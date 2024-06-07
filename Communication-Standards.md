@@ -593,6 +593,102 @@ action – Desired action for robot (N=None, Y=Yield, H=Hold, C=Charge)
 value – Value related to action e.g. “5” (seconds) for Hold time
 <hr/>
 
+# Additional BotWay Topics
+<hr/>
+
+**tagData Topic** (sent from BotWay)
+
+BotWay publishes the full tagData definition on the BotWay/tagData topic whenever the tag data changes. This topic is set to "Retained"
+
+**tagData JSON Sample**
+```javascript
+Topic:BotWay/tagData
+{
+  "image": "images/layout.plant_test1.png",
+  "tags": [
+    {
+      "id": "10",
+      "lockList": "100, 105",
+      "display": {
+        "orientation": 4,
+        "xScale": 0.8084061145782471,
+        "yScale": 0.3077753782272339,
+        "setDocked": false
+      },
+      "location": {
+        "x": 0,
+        "y": 0,
+        "angle": {
+          "w": 0,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "planarDatum": ""
+      }
+    },
+    {
+      "id": "100",
+      "lockList": "",
+      "display": {
+        "orientation": 4,
+        "xScale": 0.2161571979522705,
+        "yScale": 0.30561554431915283,
+        "setDocked": false
+      },
+      "location": {
+        "x": 0,
+        "y": 0,
+        "angle": {
+          "w": 0,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "planarDatum": ""
+      }
+    },
+    {
+      "id": "105",
+      "lockList": "100",
+      "display": {
+        "orientation": 2,
+        "xScale": 0.19720767438411713,
+        "yScale": 0.4234752655029297,
+        "setDocked": false
+      },
+      "location": {
+        "x": 0,
+        "y": 0,
+        "angle": {
+          "w": 0,
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "planarDatum": ""
+      }
+    }
+ ]
+}```
+**action Definitions**
+
+Topic – \[robotModel\]/\[robotSerialNumber\]/statusReport
+
+type – Action type. See appendix
+
+data1 – Additional data to support the action type. eg for New Route,
+data1 = route.
+
+data2 – Additional data to support the action type.
+
+data3 – Additional data to support the action type.
+
+data4 – Additional data to support the action type.
+##
+
+
+
 # API Documentation
 
 There are API endpoints published by BotWay that can be used to interact with the system. The API is a RESTful API that uses JSON or Strings for data exchange. The RESTful API can be disabled, enabled and have its port changed in the botway.properties file.
