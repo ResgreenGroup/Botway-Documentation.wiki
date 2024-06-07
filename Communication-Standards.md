@@ -708,7 +708,95 @@ tags – Collection of tags
 ```
 ##
 
+**clientTypes Topic** (sent from BotWay)
 
+Upon startup, BotWay publishes the full clientTypes definition on the BotWay/clientTypes topic. This topic is set to "Retained"
+
+**clientTypes  JSON Sample**
+```javascript
+{
+  "robots": [
+    {
+      "type": "AGV",
+      "battRange": []
+    },
+    {
+      "type": "AMR",
+      "battRange": []
+    },
+    {
+      "type": "BigBuddy",
+      "battRange": []
+    },
+    {
+      "type": "PullBuddy",
+      "battRange": [
+        {
+          "high": 30,
+          "low": 27.3,
+          "percent": 100
+        },
+        {
+          "high": 27.29,
+          "low": 26.4,
+          "percent": 80
+        },
+        {
+          "high": 26.39,
+          "low": 25.5,
+          "percent": 60
+        },
+        {
+          "high": 25.49,
+          "low": 24.4,
+          "percent": 40
+        },
+        {
+          "high": 24.39,
+          "low": 0,
+          "percent": 20
+        }
+      ],
+    },
+    {
+      "type": "LilBuddy",
+      "battRange": []
+    },
+    {
+      "type": "Fred",
+      "battRange": []
+    }
+  ],
+  "devices": [
+    {
+      "type": "Button"
+    },
+    {
+      "type": "StackLight"
+    },
+    {
+      "type": "LedBar"
+    },
+    {
+      "type": "Lift"
+    },
+    {
+      "type": "Switch"
+    },
+    {
+      "type": "gateway"
+    }
+  ]
+}
+
+```
+### Command JSON Definition 
+
+robots – Collection of allowed robot types
+type – Name of robot type
+battRange – Array of battery ranges for use with battery display 
+
+##
 
 # API Documentation
 
