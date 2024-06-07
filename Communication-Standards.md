@@ -688,7 +688,8 @@ tags – Collection of tags
          yScale – Position of tag in percent vertical offset from top-left of image.
          setDocked – Boolean flag specifying if tag is displayed in the dock and hidden from the image.
       }
-      location – Future usage for specifying physical location of tag.
+      ------------ Future usage for specifying physical location of tag --------------
+      location
       {
          x – Horizontal location based on origin of planerDatum 
          y – Vertical location based on origin of planerDatum 
@@ -701,6 +702,7 @@ tags – Collection of tags
          },
          planarDatum – The plane that is used for location data.
       }
+      --------------------------------------------------------------------------------
    }
 ]
 ```
