@@ -679,7 +679,9 @@ for endpoint in endpoints:
 | BigBuddy    | “BigBuddy”  |     |              |         |     | ProxSensor   | “ProxSensor” |
 |             |             |     |              |         |     |              |              |
 
-**Operational States and Error Numbers**
+##
+
+**Operational States**
 
 | Operational States        |                             |
 |---------------------------|-----------------------------|
@@ -694,6 +696,8 @@ for endpoint in endpoints:
 | MANUAL MODE               | “MANUAL MODE”               |
 | SIGNALING                 | “SIGNALING”                 |
 |                           |                             |
+
+##
 
 **Error Numbers**
 
@@ -711,6 +715,7 @@ for endpoint in endpoints:
 | BOTWAY LOSS   | 256 |
 | TAG NOT FOUND | 512 |
 
+##
 
 **Action Types**
 
@@ -722,6 +727,8 @@ for endpoint in endpoints:
 | New Route    | “Route” |
 | Stop         | “Stop”  |
 | Go           | “Go”    |
+
+<hr/>
 
 **Producing the uuid**
 
@@ -741,6 +748,7 @@ seed = “PullBuddy” + “00000001”
 md.update(seed.encode('utf-8'))
 uid = uuid.UUID(md.hexdigest())
 ```
+<hr/>
 
 **<u>identityReport Topic</u>**
 ```javascript
@@ -804,6 +812,7 @@ uid = uuid.UUID(md.hexdigest())
    "additionalProperties": false
 }
 ```
+<hr/>
 
 **<u>statusReport Topic</u>**
 ```javascript
