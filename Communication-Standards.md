@@ -110,7 +110,7 @@ Topic: BotWay/instance:
 ```
 **instance Topic Definitions**
 
-Topic – instance
+Topic – BotWay/instance
 
 id – random id from 1 - 50000.
 ##
@@ -134,7 +134,7 @@ Topic: BotWay/time:
 ```
 **time Topic Definitions**
 
-Topic – time
+Topic – BotWay/time
 
 eSec – Epoch Seconds.  Number of seconds since start of Epoch (01/01/1970).
 
