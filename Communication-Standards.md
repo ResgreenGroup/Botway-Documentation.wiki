@@ -94,6 +94,25 @@ messaging versions in this guide.
 
 ## Message Topic Details and Examples
 
+**instance Topic** (sent from BotWay)
+
+BotWay will publish a random "id" on the instance topic each time it is restarted. 
+A sample JSON **instance** message may look like this:
+
+**instance Topic (BotWay)**
+```javascript
+
+Topic: instance:
+{
+   "id": 5950
+}
+```
+**instance Topic Definitions**
+
+Topic – instance
+
+id – random id from 1 - 50000.
+
 **time Topic** (sent from BotWay)
 
 BotWay will continuously publish on the time topic at a specified rate. 
@@ -123,24 +142,6 @@ count – Number of publications since startup. From 0 to 255. Resets to 0.
 time – Current date and time of message transmission  
 
 
-**time Topic** (sent from BotWay)
-
-BotWay will continuously publish on the time topic at a specified rate. 
-A sample JSON **time** message may look like this:
-
-**instance Topic (BotWay)**
-```javascript
-
-Topic: instance:
-{
-   "id": 5950
-}
-```
-**instance Topic Definitions**
-
-Topic – instance
-
-id – random id.
 
 **identityReport Topic** (sent from robot)
 
