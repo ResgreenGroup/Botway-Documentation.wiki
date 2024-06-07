@@ -792,9 +792,9 @@ Upon startup, BotWay publishes the full clientTypes definition on the BotWay/cli
 ```
 ### Command JSON Definition 
 
-robots – Collection of allowed robot types
-type – Name of robot type
-battRange – Array of battery ranges for use with battery display 
+robots – Collection of allowed robot types.
+type – Name of robot type.
+battRange – Array of battery ranges for use with battery display.
 
 ##
 
