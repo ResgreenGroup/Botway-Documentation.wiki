@@ -664,7 +664,7 @@ for endpoint in endpoints:
     print(response.json())
 ```
 
-
+<hr/>
 # Appendix
 
 **Robot Types DeviceTypes SensorTypes**
