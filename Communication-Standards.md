@@ -59,7 +59,7 @@ messaging versions in this guide.
 
 - Client publishes an **identityReport** message and subscribes to its own **action** topic.
 
-- All clients shall republish their **identityReport** message whenever a new **Instance** is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
+- All clients shall republish their **identityReport** message whenever a new **BotWay/instance** is published.  Best practice is for the client to wait a random amount of time (1 - 30 sec) to reconnect.
 
 - BotWay receives an **identityReport** message, registers the client and subscribes to that client’s **statusReport** topic. The statusReport topic is used to provide status and state information to BotWay. 
 
