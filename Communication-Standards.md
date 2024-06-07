@@ -103,7 +103,7 @@ A sample JSON **instance** message may look like this:
 **instance Topic (BotWay)**
 ```javascript
 
-Topic: instance:
+Topic: BotWay/instance:
 {
    "id": 5950
 }
@@ -124,7 +124,7 @@ A sample JSON **time** message may look like this:
 **time Topic (BotWay)**
 ```javascript
 
-Topic: time:
+Topic: BotWay/time:
 {
    "eSec": 1642775602,
    "rate": 5000,
