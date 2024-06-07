@@ -97,6 +97,7 @@ messaging versions in this guide.
 **instance Topic** (sent from BotWay)
 
 BotWay will publish a random "id" on the instance topic each time it is restarted. The instance topic is persistent and will only be updated when BotWay is restarted.  It is used by all BotWay clients to know if BotWay has been restarted.  If the instance ID changes, all clients must reconnect to BotWay by resending an itentityRoport message.
+
 A sample JSON **instance** message may look like this:
 
 **instance Topic (BotWay)**
