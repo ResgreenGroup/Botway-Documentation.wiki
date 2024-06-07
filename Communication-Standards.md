@@ -803,6 +803,40 @@ devices – Collection of allowed device types.
 </pre>
 ##
 
+**clientData Topic** (sent from BotWay)
+
+BotWay publishes the full clientData definition on the BotWay/clientData topic any time a client connects or is removed. This topic is set to "Retained".  This topic is based on the identityReports received by BotWay and serves as a list of currently connected clients.  
+
+**clientData  JSON Sample**
+```javascript
+{
+  "devices": [
+    {
+      "serial": "VD000001",
+      "name": "VD000001",
+      "type": "Button",
+      "uuid": "62692d8e-f01c-3cf9-bbf2-fc70ff2e3941"
+    }
+  ],
+  "robots": [
+    {
+      "serial": "V1",
+      "name": "V1",
+      "model": "PullBuddy",
+      "uuid": "bf3dd5c2-1a50-3362-a6c0-ed4b93382e4a"
+    },
+    {
+      "serial": "V2",
+      "name": "V2",
+      "model": "PullBuddy",
+      "uuid": "7902f123-0b3d-30cb-bcad-f972cf19c284"
+    }
+  ],
+  "timestamp": "2024-06-07T17:51:06.180581800"
+}
+
+```
+
 # API Documentation
 
 There are API endpoints published by BotWay that can be used to interact with the system. The API is a RESTful API that uses JSON or Strings for data exchange. The RESTful API can be disabled, enabled and have its port changed in the botway.properties file.
