@@ -683,7 +683,7 @@ tags – Collection of tags
       lockList – Comma separated list of tag Ids used for traffic management.
       display – Attributes that specify how and where the tag is displayed on the image 
       {
-         orientation – One of 8 text alignments for the tag text (clockwise 12:00)
+         orientation – One of 8 text alignments for the tag text (clockwise from 12:00)
          xScale – Position of tag in percent horizontal offset from top-left of image.
          yScale – Position of tag in percent vertical offset from top-left of image.
          setDocked – Boolean flag specifying if tag is displayed in the dock and hidden from the image.
