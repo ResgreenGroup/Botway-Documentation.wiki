@@ -116,7 +116,8 @@ id – random id from 1 - 50000.
 
 **time Topic** (sent from BotWay)
 
-BotWay will continuously publish on the time topic at a specified rate. 
+BotWay will continuously publish on the time topic at a specified rate. This topic is used by BotWay clients to ensure that they are still receiving BotWay messages.  If any client does not see a new time message for a certain amount of time (usually 30 seconds), the client may assume that the connection to BotWay has been lost and the client should attempt to reconnect.
+ 
 A sample JSON **time** message may look like this:
 
 **time Topic (BotWay)**
