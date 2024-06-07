@@ -123,6 +123,25 @@ count – Number of publications since startup. From 0 to 255. Resets to 0.
 time – Current date and time of message transmission  
 
 
+**time Topic** (sent from BotWay)
+
+BotWay will continuously publish on the time topic at a specified rate. 
+A sample JSON **time** message may look like this:
+
+**instance Topic (BotWay)**
+```javascript
+
+Topic: instance:
+{
+   "id": 5950
+}
+```
+**instance Topic Definitions**
+
+Topic – instance
+
+id – random id.
+
 **identityReport Topic** (sent from robot)
 
 When BotWay starts, it will connect to the MQTT broker and subscribe to
