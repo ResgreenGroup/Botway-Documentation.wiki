@@ -75,6 +75,7 @@ messaging versions in this guide.
 - BotWay processes the **statusReport** message and updates all affected logic.
 
 - If BotWay does not receive **statusReport** messages in response to heartbeats, it displays a comms loss error for that robot or device.
+##
 
 **Additional for tag reading robots:**
 
@@ -83,6 +84,7 @@ messaging versions in this guide.
 - BotWay receives the **tagRead** message and responds by sending an **action** message of type=“**Cmd**”.
 
 - Robot receives the “Cmd” message and processes new instructions.
+##
 
 **Additional for signaling devices:**
 
@@ -91,6 +93,7 @@ messaging versions in this guide.
 - BotWay receives the **statusReport** message and responds by sending an **action** message of type=“**Ack**”.
 
 - BotWay processes the **statusReport** message and updates all affected logic.
+<hr/>
 
 ## Message Topic Details and Examples
 
