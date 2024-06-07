@@ -143,8 +143,7 @@ rate – How often the time topic is published in milliseconds.
 count – Number of publications since startup. From 0 to 255. Resets to 0.
 
 time – Current date and time of message transmission  
-
-<hr/>
+##
 
 **identityReport Topic** (sent from robot)
 
@@ -261,7 +260,7 @@ physically linked to the device
 
 \* The uuid field is generated using a md5 hash of the deviceType and
 deviceSerialNumber. For a code example, see appendix.
-
+##
 **<u>statusReport Topic</u>** (sent from robot)
 
 Once BotWay receives an **identityReport** from a robot, BotWay will
