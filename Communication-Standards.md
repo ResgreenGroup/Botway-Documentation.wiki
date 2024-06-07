@@ -96,7 +96,7 @@ messaging versions in this guide.
 
 **time Topic** (sent from BotWay)
 
-When BotWay starts, it will connect to the MQTT broker begin publishing on the time topic. 
+When BotWay starts, it will connect to the MQTT broker and begin publishing on the time topic at the specified rate. 
 A sample JSON **time** message may look like this:
 
 **time JSON Sample (BotWay)**
