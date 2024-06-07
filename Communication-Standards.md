@@ -673,11 +673,11 @@ Topic:BotWay/tagData
 }
 ```
 **tagData**
-
+```javascript
 image – path to image file on which tags are displayed
 
 tags – Collection of tags
-   {{
+   {
       id – Identifying string for tag.
       lockList – Comma separated list of tag Ids used for traffic management.
       display – Attributes that specify how and where the tag is displayed on the image 
@@ -701,6 +701,7 @@ tags – Collection of tags
          planarDatum – The plane that is used for location data.
       }
    }
+```
 ##
 
 
