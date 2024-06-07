@@ -113,7 +113,7 @@ Topic: instance:
 Topic – instance
 
 id – random id from 1 - 50000.
-<hr/>
+##
 
 **time Topic** (sent from BotWay)
 
