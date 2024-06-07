@@ -710,7 +710,7 @@ tags – Collection of tags
 
 **clientTypes Topic** (sent from BotWay)
 
-Upon startup, BotWay publishes the full clientTypes definition on the BotWay/clientTypes topic. This topic is set to "Retained"
+Upon startup, BotWay publishes the full clientTypes definition on the BotWay/clientTypes topic. This topic is set to "Retained".  This topic is read from the clientTypes.xml file.  This file specifies allowed Robot and Device types.  Only types listed in this file may connect to BotWay.
 
 **clientTypes  JSON Sample**
 ```javascript
