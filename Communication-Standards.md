@@ -665,6 +665,7 @@ for endpoint in endpoints:
 ```
 
 <hr/>
+
 # Appendix
 
 **Robot Types DeviceTypes SensorTypes**
