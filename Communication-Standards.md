@@ -118,7 +118,7 @@ eSec – Epoch Seconds.  Number of seconds since start of Epoch (01/01/1970).
 
 rate – How often the time topic is published in milliseconds.
 
-count – Number of publications since startup.
+count – Number of publications since startup. From 0 to 255. Resets to 0.
 
 time – Current date and time of message transmission  
 
