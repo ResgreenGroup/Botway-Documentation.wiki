@@ -670,7 +670,8 @@ Topic:BotWay/tagData
       }
     }
  ]
-}```
+}
+```
 **action Definitions**
 
 Topic – \[robotModel\]/\[robotSerialNumber\]/statusReport
