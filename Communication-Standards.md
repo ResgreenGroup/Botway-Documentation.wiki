@@ -94,6 +94,23 @@ messaging versions in this guide.
 
 ## Message Topic Details and Examples
 
+**time Topic** (sent from BotWay)
+
+When BotWay starts, it will connect to the MQTT broker begin publishing on the time topic. 
+A sample JSON **time** message may look like this:
+
+**time JSON Sample (BotWay)**
+```javascript
+
+Topic: time:
+{
+   "eSec": 1717787817,
+   "rate": 5000,
+   "count": 152,
+   "time": "2024-06-07T15:17:12.428786600"
+}
+```
+
 **identityReport Topic** (sent from robot)
 
 When BotWay starts, it will connect to the MQTT broker and subscribe to
