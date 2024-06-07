@@ -99,7 +99,7 @@ messaging versions in this guide.
 When BotWay starts, it will connect to the MQTT broker and begin publishing on the time topic at the specified rate. 
 A sample JSON **time** message may look like this:
 
-**time JSON Sample (BotWay)**
+**time Topic (BotWay)**
 ```javascript
 
 Topic: time:
@@ -110,6 +110,18 @@ Topic: time:
    "time": "2024-06-07T15:17:12.428786600"
 }
 ```
+**identityReport Definitions**
+
+Topic – time
+
+eSec – Epoch Seconds.  Number of seconds since start of Epoch (01/01/1970).
+
+rate – How often the time topic is published in milliseconds.
+
+count – Number of publications since startup.
+
+time – Current date and time of message transmission  
+
 
 **identityReport Topic** (sent from robot)
 
