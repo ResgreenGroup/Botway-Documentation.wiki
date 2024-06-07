@@ -207,6 +207,7 @@ current location.
 
 \* The uuid field is generated using a md5 hash of the robotModel and
 robotSerialNumber. For a code example, see Appendix.
+##
 
 **<u>identityReport Topic</u>** (sent from device)
 
@@ -261,6 +262,7 @@ physically linked to the device
 \* The uuid field is generated using a md5 hash of the deviceType and
 deviceSerialNumber. For a code example, see appendix.
 ##
+
 **<u>statusReport Topic</u>** (sent from robot)
 
 Once BotWay receives an **identityReport** from a robot, BotWay will
@@ -343,6 +345,7 @@ planarDatum – Unique ID of a Planar Datum the device is referencing
 route – Current Route
 
 tag – Last tag read
+##
 
 **<u>statusReport Topic</u>** (sent from device)
 
@@ -417,6 +420,7 @@ sensor2Data – Sensor data
 sensor3Data – Sensor data
 
 sensor4Data – Sensor data
+##
 
 **<u>action Topic</u>** (sent from BotWay)
 
@@ -456,6 +460,7 @@ data2 – Additional data to support the action type.
 data3 – Additional data to support the action type.
 
 data4 – Additional data to support the action type.
+##
 
 **<u>tagRead Topic</u>** (sent from robot)
 
@@ -502,6 +507,7 @@ timestamp – Date and time of message transmission
 route – Current route
 
 tag – Last tag read
+##
 
 **<u>action “Cmd” Topic</u>** (sent from BotWay)
 
@@ -582,6 +588,7 @@ pin – Desired position for pin (U,D)
 action – Desired action for robot (N=None, Y=Yield, H=Hold, C=Charge)
 
 value – Value related to action e.g. “5” (seconds) for Hold time
+<hr/>
 
 # API Documentation
 
