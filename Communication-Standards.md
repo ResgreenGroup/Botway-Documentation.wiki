@@ -672,20 +672,35 @@ Topic:BotWay/tagData
  ]
 }
 ```
-**action Definitions**
+**tagData**
 
-Topic – \[robotModel\]/\[robotSerialNumber\]/statusReport
+image – path to image file on which tags are displayed
 
-type – Action type. See appendix
-
-data1 – Additional data to support the action type. eg for New Route,
-data1 = route.
-
-data2 – Additional data to support the action type.
-
-data3 – Additional data to support the action type.
-
-data4 – Additional data to support the action type.
+tags – Collection of tags
+   {
+      id – Identifying string for tag.
+      lockList – Comma separated list of tag Ids used for traffic management.
+      display – Attributes that specify how and where the tag is displayed on the image 
+      {
+         orientation – One of 8 text alignments for the tag text (clockwise 12:00)
+         xScale – Position of tag in percent horizontal offset from top-left of image.
+         yScale – Position of tag in percent vertical offset from top-left of image.
+         setDocked – Boolean flag specifying if tag is displayed in the dock and hidden from the image.
+      }
+      location – Future usage for specifying physical location of tag.
+      {
+         x – Horizontal location based on origin of planerDatum 
+         y – Vertical location based on origin of planerDatum 
+         angle – Desired orientation of Robot when at tag postion based on Quaternion values.
+         {
+           w 
+           x 
+           y 
+           z
+         },
+         planarDatum – The plane that is used for location data.
+      }
+   }
 ##
 
 
