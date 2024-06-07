@@ -681,19 +681,36 @@ for endpoint in endpoints:
 
 **Operational States and Error Numbers**
 
-| Operational States        |                             |     | Error Numbers |     |
-|---------------------------|-----------------------------|-----|---------------|-----|
-| IDLE                      | “IDLE”                      |     | NONE          | 0   |
-| NAVIGATING                | “NAVIGATING”                |     | UNKNOWN       | 1   |
-| DISABLED                  | “DISABLED”                  |     | ESTOP         | 2   |
-| OFFLINE                   | “OFFLINE”                   |     | BUMPER STOP   | 4   |
-| CHARGING                  | “CHARGING”                  |     | TRACK LOSS    | 8   |
-| WAITING ON HUMAN EVENT    | “WAITING ON HUMAN EVENT”    |     | PAYLOAD ERROR | 16  |
-| WAITING ON EXTERNAL EVENT | “WAITING ON EXTERNAL EVENT” |     | LOW VOLTAGE   | 32  |
-| WAITING ON INTERNAL EVENT | “WAITING ON INTERNAL EVENT” |     | NO CHARGE     | 64  |
-| MANUAL MODE               | “MANUAL MODE”               |     | COMM LOSS     | 128 |
-| SIGNALING                 | “SIGNALING”                 |     | BOTWAY LOSS   | 256 |
-|                           |                             |     | TAG NOT FOUND | 512 |
+| Operational States        |                             |
+|---------------------------|-----------------------------|
+| IDLE                      | “IDLE”                      |
+| NAVIGATING                | “NAVIGATING”                |
+| DISABLED                  | “DISABLED”                  |
+| OFFLINE                   | “OFFLINE”                   |
+| CHARGING                  | “CHARGING”                  |
+| WAITING ON HUMAN EVENT    | “WAITING ON HUMAN EVENT”    |
+| WAITING ON EXTERNAL EVENT | “WAITING ON EXTERNAL EVENT” |
+| WAITING ON INTERNAL EVENT | “WAITING ON INTERNAL EVENT” |
+| MANUAL MODE               | “MANUAL MODE”               |
+| SIGNALING                 | “SIGNALING”                 |
+|                           |                             |
+
+**Error Numbers**
+
+| Error Numbers |     |
+|---------------|-----|
+| NONE          | 0   |
+| UNKNOWN       | 1   |
+| ESTOP         | 2   |
+| BUMPER STOP   | 4   |
+| TRACK LOSS    | 8   |
+| PAYLOAD ERROR | 16  |
+| LOW VOLTAGE   | 32  |
+| NO CHARGE     | 64  |
+| COMM LOSS     | 128 |
+| BOTWAY LOSS   | 256 |
+| TAG NOT FOUND | 512 |
+
 
 **Action Types**
 
