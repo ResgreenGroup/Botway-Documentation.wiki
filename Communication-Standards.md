@@ -49,13 +49,13 @@ messaging versions in this guide.
 
 - BotWay starts up and connects to the MQTT broker.
 
-- BotWay publishes a new value to the **Instance** topic.
+- BotWay publishes a new value to the **BotWay/instance** topic.
 
 - BotWay subscribes to the **identityReport** topic. This topic is published by each robot or device that wants to connect to BotWay.
 
-- BotWay begins publishing to the **time** topic at a rate set in the botWays.properties file (defaults to 1000ms).
+- BotWay begins publishing to the **BotWay/time** topic at a rate set in the botWays.properties file (defaults to 1000ms).
 
-- Client connects to the MQTT broker and subscribes to the **time** topic.
+- Client connects to the MQTT broker and subscribes to the **BotWay/time** topic.
 
 - Client publishes an **identityReport** message and subscribes to its own **action** topic.
 
