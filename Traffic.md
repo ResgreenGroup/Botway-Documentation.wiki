@@ -14,9 +14,7 @@ Any BotWay [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a1901bc2-76a6-4e5a-bb2f-d1e5deecb71d">
       <br/><figcaption>Image: Add a Tag to the Locklist.</figcaption>
    </figure>
-           
-3. Double-click on the highlighted Red Tag again to complete the assignment. This will exit Traffic Mode and remove the highlights.
-
+          
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/71c2fc72-e90a-4275-a599-27118f8f628b">
       <br/><figcaption>Image: Exit Traffic Mode and see the New Traffic Stop.</figcaption>
