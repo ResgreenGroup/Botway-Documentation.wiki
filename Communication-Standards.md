@@ -857,7 +857,7 @@ Below is a table showing the V1 API endpoints and their descriptions.
 | /bwapi/v1/getVersion | Returns the current version of BotWay | "V2.5.35" |
 | /bwapi/v1/getTime | Returns the current time used by BotWay | {"eSec":1713534759,"rate":5000,"count":19,"time":"2024-04-19T09:52:39.607"} |
 | /bwapi/v1/getQueue | Returns the current queues of jobs | {"queues": [{"jobs": [],"name": "Q1-Line","stations": [{"returnRoute": "R07","tag": "Q7"},{"returnRoute": "R06","tag": "Q6"}]}]} |
-| /bwapi/v1/getRobotBySerialNumber?<robot serial goes here> | Returns the robot with the given serial number | {"arrivalStatus":"DEPARTED","commStatus":"ACTIVE","curVoltage":27.6,"curRoute":"J01","lastCmd":"","curVehicleStatus":"Disabled","curErrorState":"TAG NOT FOUND","curTag":"Q10"} or "Robot not found" |
+| /bwapi/v1/getRobotBySerialNumber?<robot serial goes here> | Returns the robot with the given serial number | {"arrivalStatus":"DEPARTED","commStatus":"ACTIVE","curVoltage":27.6,"curRoute":"J01","lastCmd":"","curVehicleStatus":"Disabled","curErrorState":"TAG NOT ON ROUTE","curTag":"Q10"} or "Robot not found" |
 | /bwapi/v1/buttonPress?<button serial goes here> | Sends a button press event to BotWay | "ACK" or "NACK" |
 
 ## Example API usage with CURL
@@ -949,18 +949,18 @@ for endpoint in endpoints:
 **Error Numbers**
 
 | Error Numbers |     |
-|---------------|-----|
-| NONE          | 0   |
-| UNKNOWN       | 1   |
-| ESTOP         | 2   |
-| BUMPER STOP   | 4   |
-| TRACK LOSS    | 8   |
-| PAYLOAD ERROR | 16  |
-| LOW VOLTAGE   | 32  |
-| NO CHARGE     | 64  |
-| COMM LOSS     | 128 |
-| BOTWAY LOSS   | 256 |
-| TAG NOT FOUND | 512 |
+|------------------|-----|
+| NONE             | 0   |
+| UNKNOWN          | 1   |
+| ESTOP            | 2   |
+| BUMPER STOP      | 4   |
+| TRACK LOSS       | 8   |
+| PAYLOAD ERROR    | 16  |
+| LOW VOLTAGE      | 32  |
+| NO CHARGE        | 64  |
+| COMM LOSS        | 128 |
+| BOTWAY LOSS      | 256 |
+| TAG NOT ON ROUTE | 512 |
 
 ##
 
