@@ -10,23 +10,6 @@ Any BotWay [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags
 
 2. The "Remove" Button will revert a tag from a traffic stop to a regular tag. Left click on a tag in the Traffic stop column of the traffic status display; these are the entries in the left-most column of the table. Then click the Remove button and click "Yes" on the pop-up confirmation window that appears. The selected tag will now be reverted to a normal tag with no dependent tags. NOTE: Make sure to change the route data associated with this tag
 
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a1901bc2-76a6-4e5a-bb2f-d1e5deecb71d">
-      <br/><figcaption>Image: Add a Tag to the Locklist.</figcaption>
-   </figure>
-          
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/71c2fc72-e90a-4275-a599-27118f8f628b">
-      <br/><figcaption>Image: Exit Traffic Mode and see the New Traffic Stop.</figcaption>
-   </figure>
- 
-4. Click the "Save" button in the map display toolbar to finalize any changes.
-
-   <figure>
-      <img src="https://user-images.githubusercontent.com/90463213/160253299-124e8bc6-1f6a-44d4-b58b-35ee490bb764.png">
-      <br/><figcaption>Image: Traffic Status showing a new Traffic Stop.</figcaption>
-   </figure>
- 
 ***
 Below is an example of the Traffic process with 2 AGVs:
 
