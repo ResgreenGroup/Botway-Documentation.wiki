@@ -14,7 +14,7 @@ Any BotWay [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags
 
 4. The "Edit" button will allow for modification of an existing traffic stop. Select a traffic stop by left clicking a row in the traffic status display, then click the "Edit" button. This will open a dialogue window prefilled with the tag and locklist of the selected traffic stop. To make changes, add or delete tags from the locklist box, separating tags with commas, new lines or other whitespace. To confirm any changes, click the update button in the bottom right of the dialogue window, then click the save button in the map display toolbar.
 
-5. In order for BotWay to control traffic, all robots must be given an indefinite Hold-type command at all traffic stops. If a traffic stop exists and the command associated with it does not contain a Hold-type action, the robot will ignore traffic. For example, RGRobotix robots use key-value pairs to send information in JSON strings. In order to acknowledge traffic, the command sent to a robot must have the key-value pair " act:"H",val:"X" " where X is a number of seconds, with 0 being indefinite.
+5. In order for BotWay to control traffic, all robots must be given an indefinite Hold-type command at all traffic stops. If a traffic stop exists and the command associated with it does not contain a Hold-type action, the robot not stop at the tag and BotWay will be unable to enforce the traffic rule. 
 ***
 
 Below is an example of the Traffic process with 2 AGVs:
