@@ -1,6 +1,6 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)
 ## Botway Wiki
-Welcome to ResGreen’s Wiki site! Manuals, tutorials and downloads for BotWays, LilBuddy, PullBuddy, BigBuddy, and wireless automation devices can be found here. Please read through the site to learn more information about our products, as well as simple instructions about how they can be used, modified and installed. Updates will be made on an ongoing basis so be sure to return periodically for updates. For future reference, "Client" refers to both devices and robots that can connect to BotWay, "Device" refers only to peripheral accessories that are not robots, and "Robot" refers to machines that complete tasks.
+Welcome to ResGreen’s Wiki site! Manuals, tutorials and downloads for BotWay, LilBuddy, PullBuddy, BigBuddy, and wireless automation devices can be found here. Please read through the site to learn more information about our products, as well as simple instructions about how they can be used, modified and installed. Updates will be made on an ongoing basis so be sure to return periodically for updates. For future reference, "Client" refers to both devices and robots that can connect to BotWay, "Device" refers only to peripheral accessories that are not robots, and "Robot" refers to machines that complete tasks.
  
  
 Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at [info@rgrobotix.com](mailto:info@rgrobotix.com) to learn more about our products.
