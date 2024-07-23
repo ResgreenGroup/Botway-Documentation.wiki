@@ -1,1 +1,1 @@
-For more information on ordering BotWay or any BotWay Accessories please visit [www.resgreengroup.com](https://www.resgreengroup.com/)
+For more information on ordering BotWay or any BotWay Accessories please visit [www.rgrobotix.com](https://www.rgrobotix.com/)
