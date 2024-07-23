@@ -3,7 +3,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 Welcome to ResGreen’s Wiki site! Manuals, tutorials and downloads for our BotWays software, LilBuddy AMR, PullBuddy AGV and wireless automation devices can be found here. Please read through the site to learn more information about our products, as well as simple instructions about how they can be used, modified and installed. RGGI will be updating the ResGreen Wiki on an ongoing basis so be sure to return periodically for updates. For future reference, "Client" refers to both devices and robots that can connect to BotWay, "Device" refers only to peripheral accessories that are not robots, and "Robot" refers to machines that complete tasks.
  
  
-Visit resgreengroup.com or contact us directly at [info@rgrobotix.com](mailto:info@rgrobotix.com) to learn more about our products.
+Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at [info@rgrobotix.com](mailto:info@rgrobotix.com) to learn more about our products.
 
 ![main](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/8c48f145-9070-4a11-b4d6-0432bc026372)
 
