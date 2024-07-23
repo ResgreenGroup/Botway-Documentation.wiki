@@ -16,7 +16,6 @@ Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at 
 - Storage Space: 1+ GB
 
 ## BotWay Wiki 
-- [Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)
 - [BotWay Interface](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)
 - [First Time Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup)
 - [Getting Started](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Getting-Started)
@@ -26,4 +25,5 @@ Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at 
 - [Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)
 - [RGGI Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 - [JobMonitor Extension](https://github.com/ResgreenGroup/Botway-Documentation/wiki/JobMonitor-Application)
+- [Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)
 
