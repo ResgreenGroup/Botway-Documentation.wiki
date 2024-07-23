@@ -8,7 +8,7 @@ This section details some of the more advanced configuration options the user ca
 
 Virtual AGVs can be run on the same computer as BotWay or they can be run on different computers. Open the virtualAGV.properties file in a text editor like Notepad ++. When the virtual AGV is to be run on the same machine as BotWay, ensure that the "host" line contains the IP address 127.0.0.1. This IP address will reference the machine that it is running on.
 
-For the case where the virtual AGV is to be run on a different machine than what is running BotWay, the IP address will need to match that of the computer running BotWay. This can be acquired through several different methods like typing **ipconfig** into the command window. An example of virtualAGV.properties is shown below. The data path is on line 3 and the MQTT information begins on line 9.
+For the case where the virtual AGV is to be run on a different machine than what is running BotWay, the IP address will need to match that of the computer running BotWay. This can be acquired through several different methods like typing **ipconfig** into the command window. An example of virtualAGV.properties is shown below. MQTT information begins on line 9.
 
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/3d7695b0-29da-4a79-91b7-f9ff7826cb18">
