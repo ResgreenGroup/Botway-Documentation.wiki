@@ -1,10 +1,10 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)->Queues
 
 ## Summary
-Job queues are the way BotWay distributes jobs to robots. When a job is added to a queue, BotWay gives the job to a robot that is waiting at one of the queue's stations. Stations are tags; when robots are held at stations, BotWay distributes a job from the station's associated queue. When a robot receives a job, its route changes and it will either embark immediately, or it will wait in a "Staged" mode until an external source sets the job to "active." 
+Job queues are the way BotWay distributes jobs to robots. A job is a requested route to be executed by the next available robot. When a job is added to a queue, BotWay gives the job to a robot that is waiting at one of the queue's stations. Stations are tags; when robots are held at stations, BotWay distributes a job from the station's associated queue. When a robot receives a job, its route changes and it will either embark immediately, or it will wait in a "Staged" mode until an external source sets the job to "active." 
 
 ## Making Queues
-Queues can be added, removed, or modified from the "Queues" menu. Log in as Admin, then click edit, click options, then click queues from the dropdown menu. This opens a dialogue window to interact with queues, shown below. The Queue Configuration Dialogue window is split in half. The top half is called "Queues" and the bottom half is called "Stations." The Queues half allows for creating, modifying, and deleting queues. These actions are associated with the "Add," "Edit," and "Remove" buttons along the top of the section. 
+Queues can be added, removed, or modified from the "Queues" menu. Log in as Admin, then click "Edit," click "Options," then click"Queues" from the dropdown menu. This opens a dialogue window to interact with queues, shown below. The Queue Configuration Dialogue window is split in half. The top half is called "Queues" and the bottom half is called "Stations." The Queues half allows for creating, modifying, and deleting queues. These actions are associated with the "Add," "Edit," and "Remove" buttons along the top of the section. 
 
 <figure>
 <img src= "https://github.com/user-attachments/assets/4b6f253a-892a-4acb-847b-5d0589a6a253">
@@ -32,4 +32,10 @@ The "Stations" half of the dialogue window allows for assignment of stations to 
 4. **"Priority:"** Select a queue, then a station, then click the "Priority" button to switch the positions of the selected station and the station above it. This changes the order in which BotWay checks station availability when distributing jobs.
 
 5. **"Cancel:"** The "Cancel" button is used to erase a station in the process of being created; after the "Add" button has been clicked, press the "Cancel" button to exit out of station creation without saving changes.
+
+## Using Queues
+
+
+
+
 
