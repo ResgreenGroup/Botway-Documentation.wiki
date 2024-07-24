@@ -878,6 +878,11 @@ curl -X GET http://yourbotwayip:8080/bwapi/v1/getVersion
 curl -X GET http://yourbotwayip:8080/bwapi/v1/getTime
 ```
 
+### getJob
+```bash
+curl -X GET http://yourbotwayip:8080/bwapi/v1/getJob
+```
+
 ### getQueue
 ```bash
 curl -X GET http://yourbotwayip:8080/bwapi/v1/getQueue
