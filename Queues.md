@@ -1,7 +1,7 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)->Queues
 
 ## Summary
-Job queues are the way BotWay distributes jobs to robots. When a job is added to a queue, BotWay gives the job to a robot that is waiting at one of the queue's stations. Stations are tags that tell BotWay to distribute jobs when robots are held at them. When a robot receives a job, its route changes and it will either embark immediately, or it will wait in a "Staged" mode until an external source sets the job to "active." 
+Job queues are the way BotWay distributes jobs to robots. When a job is added to a queue, BotWay gives the job to a robot that is waiting at one of the queue's stations. Stations are tags that, when robots are held at them, signal BotWay to distribute a job from the station's associated queue or queues When a robot receives a job, its route changes and it will either embark immediately, or it will wait in a "Staged" mode until an external source sets the job to "active." 
 
 ## Making Queues
 Queues can be added, removed, or modified from the "Queues" menu. Log in as Admin, then click edit, click options, then click queues from the dropdown menu. This opens a dialogue window to interact with queues. The Queues Dialogue window is split in half. The top half is called "Queues" and the bottom half is called "Stations." The Queues half allows for creating, modifying, and deleting queues. These actions are associated with the "Add," "Edit," and "Remove" buttons along the top of the section. 
