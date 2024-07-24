@@ -4,7 +4,14 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 Job queues are the way BotWay distributes jobs to robots. When a job is added to a queue, BotWay gives the job to a robot that is waiting at one of the queue's stations. Stations are tags; when robots are held at stations, BotWay distributes a job from the station's associated queue. When a robot receives a job, its route changes and it will either embark immediately, or it will wait in a "Staged" mode until an external source sets the job to "active." 
 
 ## Making Queues
-Queues can be added, removed, or modified from the "Queues" menu. Log in as Admin, then click edit, click options, then click queues from the dropdown menu. This opens a dialogue window to interact with queues. The Queue Configuration Dialogue window is split in half. The top half is called "Queues" and the bottom half is called "Stations." The Queues half allows for creating, modifying, and deleting queues. These actions are associated with the "Add," "Edit," and "Remove" buttons along the top of the section. 
+Queues can be added, removed, or modified from the "Queues" menu. Log in as Admin, then click edit, click options, then click queues from the dropdown menu. This opens a dialogue window to interact with queues, shown below. The Queue Configuration Dialogue window is split in half. The top half is called "Queues" and the bottom half is called "Stations." The Queues half allows for creating, modifying, and deleting queues. These actions are associated with the "Add," "Edit," and "Remove" buttons along the top of the section. 
+
+<figure>
+<img src= "https://github.com/user-attachments/assets/4b6f253a-892a-4acb-847b-5d0589a6a253">
+<br/><figcaption> Figure 1: Queue Configuration dialogue window
+</figure>
+<br/>
+<br/>
 
 1. **"Add:"** The "Add" button will enable the two fields on the right side of the Queues section. Fill in the name of the queue in the "Name" field, then select how jobs will be distributed from the "Type" dropdown menu. "List" mode distributes jobs to the first available station in the order they are listed; a station is available if a robot is held at it. "Random" type will distribute jobs randomly among available stations. "RR"(Round Robin) type queues give robots priority based on how recently they took a job; when a robot receives a job, it moves to the bottom of the priority list. To finalize the new queue, click the "Save" button.
 
