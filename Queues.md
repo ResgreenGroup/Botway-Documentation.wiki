@@ -8,13 +8,13 @@ Queues can be added, removed, or modified from the "Queues" menu. Log in as Admi
 
 1.**"Add:"** The "Add" button will enable the two fields on the right side of the Queues section. Fill in the name of the queue in the "Name" field, then select how jobs will be distributed from the "Type" dropdown menu. "List" mode will distribute a job to the first available listed station. "Random" type will distribute jobs randomly among available robots. "RR"(Round Robin) type queues give robots priority based on how recently they took a job; when a robot receives a job, it moves to the bottom of the priority list. To finalize the new queue, click the "Save" button located where the "Edit" button was previously.
 
-2. "Remove" button is disabled until an existing queue is selected from the list on the left side of the window. Selecting a queue and clicking "Remove" will open a confirmation window to verify deletion. Click "Yes" and the queue will be deleted. 
+2. **"Remove:"** The "Remove" button is disabled until an existing queue is selected from the list on the left side of the window. Selecting a queue and clicking "Remove" will open a confirmation window to verify deletion. Click "Yes" and the queue will be deleted. 
 
-3. Select a queue and press the "Edit" Button to change its name or its list type, then press save in the toolbar at the top of the dialogue window.
+3. **"Edit:"** Select a queue and press the "Edit" Button to change its name or its list type, then press save in the toolbar at the top of the dialogue window.
 
 The "Stations" half of the dialogue window allows for assignment of stations to each queue. A queue can have multiple stations associated with it, and a tag can be a station for multiple queues. 
 
-1. **"Add"** Select a queue from the top half of the dialogue window to display its stations in the bottom half of the window. For a new queue this lower window will be empty. Click the "Add" button to enable the fields on the right side of the "Stations" section. Enter the name of the tag and the return route in the associated fields. BotWay uses return routes to send robots from wherever a job is completed back to the station to take another job.
+1. **"Add:"** Select a queue from the top half of the dialogue window to display its stations in the bottom half of the window. For a new queue this lower window will be empty. Click the "Add" button to enable the fields on the right side of the "Stations" section. Enter the name of the tag and the return route in the associated fields. BotWay uses return routes to send robots from wherever a job is completed back to the station to take another job.
 
 2. **"Edit:"** Select a queue, then select a station in the "Stations" window, then click the "Edit" button to change the tag name or return route. Finally, click "Save" in the toolbar of the "Stations" section.
 
