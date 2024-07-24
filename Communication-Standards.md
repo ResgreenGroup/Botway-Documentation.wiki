@@ -859,7 +859,7 @@ Below is a table showing the V1 API endpoints and their descriptions.
 | /bwapi/v1/getJob?<Job ID> | Returns the data for the given job ID | {"arrivalStatus": "AT_TAG","commStatus": "ACTIVE","curVoltage": 28.6,"curRoute": "G02","lastCmd": "","curVehicleStatus": "Charging","curErrorState": "NONE","curTag": "Q1"} or "{}" if no job found |
 | /bwapi/v1/getQueue | Returns the current queues of jobs | {"queues": [{"jobs": [],"name": "Q1-Line","stations": [{"returnRoute": "R07","tag": "Q7"},{"returnRoute": "R06","tag": "Q6"}]}]}|
 | /bwapi/v1/getRobotBySerialNumber?<robot serial number> | Returns the robot with the given serial number | {"arrivalStatus":"DEPARTED","commStatus":"ACTIVE","curVoltage":27.6,"curRoute":"J01","lastCmd":"","curVehicleStatus":"Disabled","curErrorState":"TAG NOT ON ROUTE","curTag":"Q10"} or "{}" if no robot found |
-| /bwapi/v1/buttonPress?<button serial goes here> | Sends a button press event to BotWay | "ACK" or "NACK" |
+| /bwapi/v1/sendButtonPress?<button serial number> | Sends a button press event to BotWay | "ACK" or "NACK" |
 
 ## Example API usage with CURL
 
@@ -893,9 +893,9 @@ curl -X GET http://yourbotwayip:8080/bwapi/v1/getQueue
 curl -X GET http://yourbotwayip:8080/bwapi/v1/getRobotBySerialNumber?V1
 ```
 
-### buttonPress
+### sendButtonPress
 ```bash
-curl -X GET http://yourbotwayip:8080/bwapi/v1/buttonPress?1
+curl -X GET http://yourbotwayip:8080/bwapi/v1/sendButtonPress?1
 ```
 
 ## Example API usage with Python, array is used to store all endpoints
