@@ -52,6 +52,7 @@
   * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
   * [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
   * [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
+  * [Queues](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Queues)
   * [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)
 
 ***
