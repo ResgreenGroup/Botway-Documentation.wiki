@@ -25,6 +25,7 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 <figure>
       <img src="https://github.com/user-attachments/assets/6880a861-9176-4cb2-923f-af13249801f9">
+      <br/><figcaption>Image: Emailing.</figcaption>
    </figure>
 
 
