@@ -23,7 +23,10 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 6. The data input in the rest of the fields differs based on the data type or target Id. If you have EMAIL selected as the target Id, you must input the email it is being sent to, the subject of the email, and the message of the email. 
 
-![Screenshot (4)](https://github.com/user-attachments/assets/6880a861-9176-4cb2-923f-af13249801f9)
+<figure>
+      <img src="https://github.com/user-attachments/assets/6880a861-9176-4cb2-923f-af13249801f9">
+   </figure>
+
 
 If you have SMS selected, you must input the number you are sending to and the message of the email. When inputting the phone number, you must put it all as one line with no dashes, including the country code (+1). Example phone number (+18881234567).
 
