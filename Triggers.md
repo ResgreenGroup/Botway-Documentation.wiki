@@ -25,7 +25,12 @@ Triggers are a powerful tool in BotWay that allows for interaction with the worl
 
 ![Screenshot (4)](https://github.com/user-attachments/assets/6880a861-9176-4cb2-923f-af13249801f9)
 
-If you have SMS selected, you must input the number you are sending to and the message of the email. When inputting the phone number, you must put it all as one line with no dashes, including the country code (+1). Example phone number (+18881234567). For robots, the value is the type of action that the device is being told to perform. The other four fields, marked data 1-4, fluctuate in function from device to device. For example, for the wireless Stacklight the first three Data fields are for RGB values between 0 and 255 (color selection), and the fourth field is for blinking pattern. Meanwhile, for the Scissorlift cart, Data 1 requires a value between 0 and 100 that indicates what percent of its maximum height to raise its platform to while the fields Data 2-4 do nothing. For RGGI devices, a full description of usable values for these fields can be found on their accessories wiki page.
+If you have SMS selected, you must input the number you are sending to and the message of the email. When inputting the phone number, you must put it all as one line with no dashes, including the country code (+1). Example phone number (+18881234567).
+
+![Screenshot (5)](https://github.com/user-attachments/assets/7b54a522-1773-42db-b808-60c10a6fef2f)
+
+
+For robots, the value is the type of action that the device is being told to perform. The other four fields, marked data 1-4, fluctuate in function from device to device. For example, for the wireless Stacklight the first three Data fields are for RGB values between 0 and 255 (color selection), and the fourth field is for blinking pattern. Meanwhile, for the Scissorlift cart, Data 1 requires a value between 0 and 100 that indicates what percent of its maximum height to raise its platform to while the fields Data 2-4 do nothing. For RGGI devices, a full description of usable values for these fields can be found on their accessories wiki page.
 
 7. Once the action table is filled, click the "save" button on the toolbar in the middle of the page. Steps 4-6 can be repeated many times for each created trigger to instruct changes in multiple devices when the trigger is activated. When the trigger is triggered, the associated actions are carried out sequentially in the order of their creation.
 
