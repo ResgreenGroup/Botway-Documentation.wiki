@@ -69,41 +69,7 @@ Traffic stops are tags that are given special status. These are created to manag
 ***
 ### 3. Adding job queue
 
-Job queues are important methods of distributing tasks to robots automatically. To set up a job queue, open the jobData.xml file in a text editor like Notepad++. The job Data.xml file will look like the following image. The next image shows an example of jobData.xml that has had a job queue created for reference.
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/705209c3-a389-4df0-a943-43f89ecc47a8">
-      <br/><figcaption>Image: Brand new jobData.xml example. </figcaption>
-   </figure>
-<br/>
-<br/>
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/47d6228b-b5e6-430e-98f4-65000ed565c7">
-      <br/><figcaption>Image: JobData.xml with a queue created. </figcaption>
-   </figure>
-<br/>
-<br/>
-
-Initialize a job queue by making a new section underneath the jobList declaration on line 8. On the new line, initialize one or more  "<queues>" like on line 9 in the second image. Follow the format shown in the second image to create queues and stations in jobData.xml. The termination statement is on line 97 in the example image. Each queue needs to be terminated. Furthermore, each queue needs a name; the one in the example image is simply named "A." Each queue can have one or more stations. Stations are tags that are authorized to distribute jobs from the queue they were created under. A station is composed of a tag and a route and example stations can be seen on lines 10 and 11 in the example image. The tag denotes the actual location where jobs can be dispensed while the route assigned to a station is called the return route. When a robot accepts a job from a queue, carries out the job, and BotWay changes the status of the job to "Complete," then BotWay will switch the route of the robot that took the job to the return route of that station it was taken from. In the example, if a robot takes a job from tag Q1 and completes that job, BotWay will then send it on route S1P.
-
-The information in lines 3-7 can be changed from the Job Queue section of the "Settings" window. The jobs in lines 12-83 represent jobs added to the queue. Users are not to touch data from the individual jobs: it will end up causing problems in BotWay. Cycle Definitions in lines 99-106 can be modified from the "Cycles" window, accessed from the "Cycles" button while in Edit mode. Visit the [Job Queue Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue) for more information on creating and using the job queue and visiting the [Cycles Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles) for more information on setting up cycles.
-
-Save jobData.xml and close BotWay if it is open. When BotWay is reopened, it should look like the following image.
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/d1a991d3-a194-4b31-a5f2-2414e3fc7f81">
-      <br/><figcaption>Image: Job Queue created and initialized.</figcaption>
-   </figure>
-<br/>
-<br/>
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/47d6228b-b5e6-430e-98f4-65000ed565c7">
-      <br/><figcaption>Image: JobData.xml with a queue created. </figcaption>
-   </figure>
-<br/>
-<br/>
+Job queues are important methods of distributing tasks to robots automatically. To set up a job queue, sign in as admin and click the "Edit" button, then the "Options" button, then the "Queues" button from the dropdown menu. This opens the "Queues Configuration" dialogue window. Add a queue by clicking the "Add" button in the top half of the window, then filling in the queue name and the queue list type. The list type determines how jobs are handed out for that queue: List-type hands out jobs in sequential order of stations, Random-type hands out jobs to random stations, and RR-type orders each station by priority, with each station moving to the bottom of the priority list when the robot at it takes a job. Once the fields in the top half of the window are filled in, click "Save." Once the queue is created, it will appear in the list in the top half of the window. Click on the queue, then click "Add" in the bottom half of the window to add a station to the selected queue. Fill in the tag name and return route for the station. The return route is the route that the robot will take when it completes jobs assigned from this station. Click "Save" in the bottom half of the window to save the station to the selected queue. To change the order of the stations for a queue, click on a station and then click the "Priority" button. This will switch the position of the selected station and the station above it. Finally, close the dialogue window and click the "Save" button in the toolbar. Queues will appear above the traffic status display on the right side of the map display.
 
 ***
 ### 4. Adding a Button
