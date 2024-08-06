@@ -1,30 +1,12 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Botway Menus](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus)->[Dashboard](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard)->[Map Display](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display)
 
 ### <a name="MapDisplay" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Map-Display">Map Display</a>
-The Map Display shows the path map, [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags), Robot labels, traffic status, job queue, and an information banner.
-
+The Map display is the central main window in the dashboard. It shows the uploaded map image, any placed tags, and the map display toolbar.
 ## <a name="MapDisplayToolbar">Map Display Toolbar</a>
 
-The Map Display Toolbar contains controls for creating, editing and deleting [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). It also contains access to the edit menus for [Buttons](), [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers), [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) and [Cycle Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles). Items on the toolbar are restricted to Admins only. In order to enable editing, click the "Edit" Button. While in edit mode, the toolbar will change as shown below:
+The Map Display Toolbar has several controls in it. When in User Mode, only the scale and tag visibility can be changed by using the controls on the right side of the toolbar. When logged in as Admin, edit mode is enabled. Press the edit button, then the Options button to open a dropdown menu of configuration options. This menu leads to dialogue windows that change routes, tags, triggers, job queues, buttons, and cycles. 
 
-   <figure>
-      <img src="https://user-images.githubusercontent.com/90463213/203343822-37dfb276-ba31-498e-bdf9-05efb5948920.png">
-      <br/><figcaption>Image: Run Mode.</figcaption>
-   </figure>
-<br/>
-<br/>
-
-   <figure>
-      <img src="https://user-images.githubusercontent.com/90463213/203344493-488390a8-2bcb-4e46-ad1e-fc2ff157aa95.png">
-      <br/><figcaption>Image: Edit Mode</figcaption>
-   </figure>
-   <br/>
-   <br/>
-
-   * The Edit button enables Edit Mode. While in edit mode all other toolbar buttons are enabled and the "Edit" button will change to "Save".
-<br> While in Edit Mode the user will **be unable to send robots a "go" or a "set route"** command from the menu accessed by right-clicking a robot tile.
-   * The "Cancel" button removes any changes made while in Edit Mode and exits out of edit mode. 
-   * The "Show Dock" checkbox shows or hides the [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) dock. The Dock is located on the left side of the Map and holds any Tags not placed on the Map. The image below shows the "Show Dock" toggle in the selected state. This reveals the list shown on the left side of the map display. 
+While in edit mode, the "Edit" button will change to "Save" and the **user will be unable to send robots a "go" or a "set route"** command from the menu accessed by right-clicking a robot tile. The "Cancel" button removes any changes made while in Edit Mode and exits out of edit mode. The "Show Dock" checkbox shows or hides the [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) dock. The Dock is located on the left side of the Map and holds any Tags not placed on the Map. The image below shows the "Show Dock" toggle in the selected state. This reveals the list shown on the left side of the map display. 
 
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/a5891382-e2c0-46e3-8966-e20a5de804ab">
