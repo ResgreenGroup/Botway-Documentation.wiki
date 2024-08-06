@@ -19,7 +19,7 @@ When signed in as Admin, the user may adjust several parameters of BotWay with b
 * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
 * [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
 * [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
-* [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
+* [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
 * [Cycles](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles)
 * [Dynamic Staging](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Staging)
 * [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)
