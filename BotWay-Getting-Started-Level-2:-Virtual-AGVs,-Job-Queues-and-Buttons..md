@@ -69,7 +69,7 @@ Sign in as admin, click the edit button in the map display toolbar, then click t
 <br/>
 
 ***
-### 3. Adding job queue
+### 3. Adding a Job queue
 
 Job queues are important methods of distributing tasks to robots automatically. To set up a job queue, sign in as admin and click the "Edit" button, then the "Options" button, then the "Queues" button from the dropdown menu. This opens the "Queues Configuration" dialogue window. Add a queue by clicking the "Add" button in the top half of the window, then filling in the queue name and the queue list type. The list type determines how jobs are handed out for that queue: List-type hands out jobs in sequential order of stations, Random-type hands out jobs to random stations, and RR-type orders each station by priority, with each station moving to the bottom of the priority list when the robot at it takes a job. Once the fields in the top half of the window are filled in, click "Save." Once the queue is created, it will appear in the list in the top half of the window. Click on the queue, then click "Add" in the bottom half of the window to add a station to the selected queue. Fill in the tag name and return route for the station. The return route is the route that the robot will take when it completes jobs assigned from this station. Click "Save" in the bottom half of the window to save the station to the selected queue. To change the order of the stations for a queue, click on a station and then click the "Priority" button. This will switch the position of the selected station and the station above it. Finally, close the dialogue window and click the "Save" button in the toolbar. Queues will appear above the traffic status display on the right side of the map display.
 
