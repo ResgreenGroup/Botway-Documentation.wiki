@@ -50,7 +50,7 @@
   * [Dynamic Staging](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Dynamic-Staging)
   * [Routes](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes)
   * [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags)
-  * [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
+  * [Traffic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status)
   * [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
   * [Queues](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Queues)
   * [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)
