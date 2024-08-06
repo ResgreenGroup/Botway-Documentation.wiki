@@ -67,7 +67,7 @@ The Dynamic staging section of the dashboard contains a grid of staging cells. T
 ***
 
 ### <a name="TrafficStatus" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Traffic-Status">Traffic Status</a>
-All Traffic Stops are displayed in the Traffic Status Table of the Dashboard. The first column labeled "Tag" is the Tag number of a particular Traffic Stop. Any cells to the right of a traffic stop show tags that have the right-of-way at this stop. The traffic status menu will update in real time whenever traffic conditions change.
+The traffic status shows all existing traffic stops, shows each traffic stop's locklist, and allows for creation or removal of traffic stops. Initially, this section will appear blank white until a robot arrives at a traffic stop. When the "Show All" toggle is checked, the traffic status section will reveal all existing traffic stops and their locklists. Each row in the traffic status display contains the ID of the traffic stop in the left-most cell and dependent tags in all other cells. Robots located at dependent tags have right of way over robots located at traffic stops. For information on editing traffic stops, visit the [Traffic Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic)
  
    <figure>
       <img src="https://user-images.githubusercontent.com/90463213/203340787-01147c98-82f9-4e38-9ca9-e7dcfec3a774.png">
