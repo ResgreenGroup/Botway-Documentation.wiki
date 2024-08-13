@@ -17,17 +17,10 @@ Each job is configured with an end tag and end route. When the robot reaches the
 
 ***
 ### <a name="The Job Queue" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue">The Job Queue</a>
-BotWay uses a Job queue to automatically assign Jobs to available [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) without manual input from an operator. A group of tags are set up as stations within a queue. Any robot that arrives at a station may take the next job if it is free to do so. Jobs can be added to a queue by using the "add" button in the queue's toolbar or by using a BotWay Button device that can be configured to add a job to a specific queue when pressed. Buttons and can be configured to add jobs to a queue in the "Edit Buttons" window: [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons) to visit the Buttons page for more information on how to configure a button to add a job.
+BotWay uses a Job queue to automatically assign Jobs to available [Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) without manual input from an operator. A group of tags are set up as stations within a queue. Any robot that arrives at a station may take the next job if it is available. Jobs can be added to a queue by using the "add" button in the queue's toolbar or by using a BotWay Button device that can be configured to add a job to a queue when pressed. Buttons and can be configured to add jobs to a queue in the "Edit Buttons" window: [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons) to visit the Buttons page for more information on how to configure a button to add a job.
 
 * Creating a job using the "Buttons" dialog window  
 The "Add" button on the job queue will only work if a job has been defined in the "buttons" dialog section first. Log in as Admin, open edit mode and click the "buttons" option. Then, create a new button with the type set to "Job Add." It should be the default button. Fill out the fields required by the dialog window to create the new job, then save changes and exit edit mode. Now, when clicking the "Add" button in the job queue, A dialog window will appear that allows the user to choose one job type out of all the premade jobs from the job-add buttons.
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/66e0cd21-e7a4-44f2-89a6-e353d4972b9e">
-      <br/><figcaption>Image: jobData.xml example.</figcaption>
-   </figure>
-<br/>
-<br/>
 
 * Elements of the Job Queue Display
     * Toolbar
