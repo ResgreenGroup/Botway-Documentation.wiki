@@ -35,7 +35,7 @@ The "Stations" half of the dialogue window allows for assignment of stations to 
 
 ## Using Queues
 
-
+Using a queue requires jobs to be defined. This is done in the Buttons menu. Creating a job using a button is described [Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons). When making a Job Add button, a target queue must be selected. When this button is pressed, it will instruct BotWay to add a job to the target queue. For a description of the Job Queues in the BotWay dashboard, click [Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Botway-Menus-Dashboard-Job-Queue).
 
 
 
