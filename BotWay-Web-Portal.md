@@ -16,7 +16,7 @@ Buddy view will allow for inspection of a single robot. A robot can be selected 
 * The "Send Route" button sends the route chosen in the dropdown list to the selected robot
 * "Go" sends the robot a go command. _NOTE: This will command the robot to immediately go._
 * "Stop" sends the robot a stop command.
-* "Default Lasers" will change the banks used by both the front and rear safety lasers to a configurable short setting.
+* "Default Lasers" will change the banks used by both the front and rear safety lasers to a configurable setting.
 * "Direction Forward" will cause the robot to use the forward facing tag reader and tape reader, but will not make the robot drive forward unless it is currently moving.
 * "Direction Reverse" will cause the robot to use the rear facing tag reader and tape reader, but will not make the robot drive backwards unless it is currently moving.
 * "Pin Up" engages the actuator on the pin or hitch
