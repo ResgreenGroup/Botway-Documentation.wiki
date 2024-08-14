@@ -17,8 +17,10 @@ Buddy view will allow for inspection of a single robot. A robot can be selected 
 * "Go" sends the robot a go command. _NOTE: This will command the robot to immediately go._
 * "Stop" sends the robot a stop command.
 * "Default Lasers" will change the banks used by both the front and rear safety lasers to a configurable setting.
-* "Direction Forward" will cause the robot to use the forward facing tag reader and tape reader. _Note: the robot should be stopped before changing direction._
-* "Direction Reverse" will cause the robot to use the rear facing tag reader and tape reader. _Note: the robot should be stopped before changing direction._
+* "Direction Forward" will change the robot to a forward direction and cause it to use the forward facing tag reader and tape reader. 
+   _Note: the robot should be stopped before changing direction._
+* "Direction Reverse" will change the robot to a reverse direction and cause it to use the rear facing tag reader and tape reader. 
+   _Note: the robot should be stopped before changing direction._
 * "Pin Up" engages the actuator on the pin or hitch
 * "Pin Down" retracts the actuator on the pin or hitch.
 
