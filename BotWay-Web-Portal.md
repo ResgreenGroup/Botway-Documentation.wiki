@@ -14,7 +14,7 @@ BotWay view will display all robot tiles and device tiles in the "Live View" tab
 Buddy view will allow for inspection of a single robot. A robot can be selected from the dropdown menu located at the top of the page. The tile will display the robot type, robot name, battery voltage, route, tag, and status. The tile also has an "Extra Info" dropdown that shows UUID, Battery voltage, last status, and error text. There is also a list of commands that can be sent to the robot:
 * The Route Dropdown List allows for selection of the route to be sent to the robot.
 * The "Send Route" button sends the route chosen in the dropdown list to the selected robot
-* "Go" sends the robot a go command. _NOTE: Unlike the HMI Resume Button, this command does not have a 5 second takeoff countdown._
+* "Go" sends the robot a go command. _NOTE: This will command the robot to immediately go._
 * "Stop" sends the robot a stop command.
 * "Default Lasers" will change the banks used by both the front and rear safety lasers to a configurable short setting.
 * "Direction Forward" will cause the robot to use the forward facing tag reader and tape reader, but will not make the robot drive forward unless it is currently moving.
