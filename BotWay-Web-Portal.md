@@ -1,6 +1,6 @@
 ## Summary
 
-BotWay web portal is a browser-based feature that allows for communication with BotWay without requiring the application. It allows limited communication with robots and devices connected with the BotWay instance that has been connected to.
+The BotWay web portal is a browser-based application that provides monitoring and featured control of BotWay. It can be viewed from any connected browser on any device.   Use the portal to see status of all robots, change a robot's route, default a robot's laser view, change a job's status and more right from a mobile device with no need to be at the BotWay computer.
 
 ## Using BotWay Web Portal
 
