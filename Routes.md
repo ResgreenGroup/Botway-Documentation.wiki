@@ -11,13 +11,13 @@ After logging in as Admin, click the "Edit Routes" Button to display a grid of c
 
 * **Route:** Name of route
 
-* **Tag:** Id of tag
+* **Tag:** ID of tag
 
 * **Robot:** Robot type
 
 * **Delay:** A delay in milliseconds to wait before sending command
 
-* **Jump:**  What route the robot will change to when at this tag
+* **Jump:**  What route the robot will change to when it reads this tag
 
 * **Command:** Command to be sent to the robot
 
@@ -35,6 +35,8 @@ Commands are sent to the Robot in the "data1" element of the Action Topic.  [Cli
 * The "Insert Above" and "Insert Below" buttons are used to create new rows. When these are pressed after a cell is selected, a new empty row will appear above or below the current row. These buttons can also be used to add multiple rows. When the user selects multiple rows, then presses one of these buttons, BotWay will insert a number of new rows equal to the number of selected rows; If the user were to highlight 17 rows and press the "Insert Below" button, 17 blank rows will be inserted below the bottom-most row of selected rows.
 
 * The "Remove Row" Button is used to delete selected rows. Highlight one or more rows then press this button to put them into a "To Be Deleted" state; the row will be grayed out and its row number will be highlighted in red. The row will not actually be deleted until the user hits the "Save" button.
+
+* The Filter feature is found in the top right of the routes dialogue window. Typing something into this field will cause BotWay to hide any line in the route table without that text somewhere in the line. These lines are not deleted; when the text is removed from the "filter" section, all lines will reappear. When filtered, the "Insert Above" and "Insert Below" buttons will be disabled. For example; typing "fScan:"1"" into the filter will remove any line that does not have an "fScan:"1"" in the line.
 
 * The user can use the key combination of "ctrl + quote" to copy information from existing cells quickly. When a cell is selected and this command is used, the information in the cell above the selected cell is copied and pasted into the selected cell. This can be used to fill multiple cells at once as well. If the user highlights a column of cells and performs this action, then every highlighted cell will be filled with the information from cell above the topmost entry in the highlighted column of cells. This also applies to multiple selected columns at once. If the user highlights multiple columns of cells and uses "ctrl + quote," then each column will be filled with information from the cell immediately above each column. An example is shown in the images below.
 
@@ -58,6 +60,19 @@ Commands are sent to the Robot in the "data1" element of the Action Topic.  [Cli
 * The "redo" button or "ctrl + y" will restores an edit that was previously undone.
 
 * Errors are shown when the user types something into a cell in an unacceptable format; for example, the "delay" column only accepts integers between 0 and 10000 and any character other than a number will trigger an error. Errors are denoted by the cell turning light pink. The user will be unable to save the route editor while an error is present within it. Error information is also displayed on the bottom of the route editor dialogue window. Specific information about the error may be displayed by hovering over the cell to display a message detailing the error. 
+
+## Find and Replace
+
+The route editor has a built in find and replace feature. Press "ctrl + f" to open a find-and-replace dialogue window. 
+
+
+- Type the text to be searched for in the "Find" field. RegEx can be used here.
+- Click the Magnifying glass to locate the next instance of the text in the "Find" field.
+- Type the desired replacement text into the "Replace" field.
+- Press the arrows button to replace the next instance of the text in the "Find" field with the text in the "Replace" field.
+- The "Replace ALL" button will replace all instances of the text in the "Find" field with the text in the "Replace" field.
+- Checking the "Whole Word" box will only locate instances of text in the "Find" field that have characters before and after them that are not letters or numbers. For example, typing "z" into the "Find" field will find all four of these examples: rzr, r z r, 1z1, and "z." However, if "Whole Word" is selected, only r z r and "z" will be found.
+- Selecting the "reverse" option will move up the route table instead of down when finding new instances of the text in the "Find" field.
 
 ***
 
