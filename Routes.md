@@ -24,7 +24,7 @@ After logging in as Admin, click the "Edit Routes" Button to display a grid of c
 Commands are sent to the Robot in the "data1" element of the Action Topic.  [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#command-json-definition) for a detailed description of all BotWay communications. Commands may be enclosed by quotes or curly braces. Quoted commands are sent in "data1" as simple text. Commands enclosed in curly braces are sent in "data1" as a JSON object and must be properly formed JSON. 
 
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/e5727888-728a-423d-87b7-11a96c1b52ec">
+      <img src="https://github.com/user-attachments/assets/8a8b1386-3b9e-423f-a8e7-47c46616392a">
       <br/><figcaption>Image: Route Editor dialog window.</figcaption>
    </figure>
 <br/>
@@ -64,6 +64,13 @@ Commands are sent to the Robot in the "data1" element of the Action Topic.  [Cli
 ## Find and Replace
 
 The route editor has a built in find and replace feature. Press "ctrl + f" to open a find-and-replace dialogue window. 
+
+   <figure>
+      <img src="https://github.com/user-attachments/assets/ac5b9d3c-cb11-4288-b795-9e09f06851c1">
+      <br/><figcaption>Image: Find and Replace window.</figcaption>
+   </figure>
+<br/>
+<br/>
 
 
 - Type the text to be searched for in the "Find" field. RegEx can be used here.
