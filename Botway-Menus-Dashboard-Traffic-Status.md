@@ -5,7 +5,9 @@ The Traffic Status table is part of the [Dashboard](https://github.com/ResgreenG
 
 Any BotWay [Tag](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) can be transformed into a Traffic Stop using the traffic status display. Traffic occurs when multiple robots have their paths of travel intersect. In situations where 2 AGVs meet without traffic, they may become gridlocked or bumper stopped. A traffic stop is a Tag that has special status in BotWay and aids in smooth operation of multiple vehicles. When an operator creates a traffic stop in BotWay, they must create a list of dependent tags called a locklist. This list is added to the traffic status display on the dashboard.  When a Robot arrives at a traffic stop, the associated command must tell the robot to hold. It is then up to BotWay to release the robot with a "GO" command. BotWay will check every tag in the locklist associated with that traffic stop and issue a "GO" command only if no tags in this list are occupied by another robot. 
 
-### <a name="Creating a New Traffic Stop" href="https://github.com/ResgreenGroup/Botway-Documentation/wiki/Traffic">Creating a new Traffic Stop</a>
+***
+
+### Creating a New Traffic Stop
 NOTE: In order for BotWay to control traffic, all robots must be given an indefinite Hold-type command at all traffic stops. If a traffic stop exists and the command associated with it does not contain a Hold, the robot will not stop at the tag and BotWay will be unable to enforce the traffic rule. See [Routing](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes) for more information.
 
 1. Sign in as Admin, then enter edit mode and press the "Show All" button in the traffic status window in the bottom right of the map display below the job queues. The "Remove," "Add," and "Edit" buttons will become interactable. When a traffic stop's row is selected in the traffic status table, BotWay will show the traffic stop in red and all of the traffic stop's dependent tags in blue on the map.
@@ -19,14 +21,12 @@ NOTE: In order for BotWay to control traffic, all robots must be given an indefi
 
 4. The "Edit" button will allow for modification of an existing traffic stop. Select a traffic stop by left clicking a row in the traffic status display, then click the "Edit" button. This will open a dialogue window prefilled with the tag and locklist of the selected traffic stop. To make changes, add or delete tags from the locklist box, separating tags with commas, new lines or other whitespace. To confirm any changes, click the update button in the bottom right of the dialogue window, then click the save button in the map display toolbar.
 
-***
-
 Below is an example of the Traffic process with 2 AGVs:
 
 1. AGV1 is at Tag 100. AGV2 is arriving at Tag 200. 
     * Tags 100 and 200 are just before a merge point of two different paths.
-    * Tag 200 is a trafic stop and its Locklist includes Tag number 100.
-    * NOTE: Any Tag that is a Traffic Stop must have a Route Command of Yield (Y) for Traffic to work properly.
+    * Tag 200 is a traffic stop and its locklist includes Tag number 100.
+    * NOTE: Any Tag that is a Traffic Stop must have a Route Command of Hold (H) for Traffic to work properly.
 2. BotWay checks if a Locklist exists for Tag 200.
 3. If a Locklist exists BotWay checks the Tag numbers in the Locklist.
 4. Tag 100 is in Tag 200's Locklist.
