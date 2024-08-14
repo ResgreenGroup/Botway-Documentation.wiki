@@ -5,7 +5,7 @@ BotWay web portal is a browser-based application that provides monitoring and fe
 ## Using BotWay Web Portal
 
 To connect with and use BotWay web Portal, your version of BotWay must be version 2.5.45 or later. To connect to BotWay Web Portal, open a 
-web browser and type "http://x.x.x.x:3000" into the URL/search bar where x.x.x.x is the IP address of the BotWay computer. When connecting while on the same network as the BotWay computer, replace x.x.x.x with the IP address listed on the bottom banner in BotWay. When connecting from an outside network, replace x.x.x.x with the outward-facing IP address of the BotWay computer.
+web browser and type "http://x.x.x.x:3000" into the URL/search bar where x.x.x.x is the IP address of the BotWay computer. When connecting while on the same network as the BotWay computer, replace x.x.x.x with the IP address listed on the bottom banner in BotWay. When connecting from an outside network, replace x.x.x.x with the public outward-facing IP address of the BotWay computer.
 
 Log in to BotWay web by clicking the "Login" option in the top banner and entering administrator credentials, then clicking enter. There are three sections in this portal. The Home screen allows for navigation to BotWay view, Buddy view, and Device view.
 
