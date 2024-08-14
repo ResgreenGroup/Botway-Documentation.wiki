@@ -11,7 +11,7 @@ Log in to BotWay web by clicking the "Login" option in the top banner and enteri
 
 BotWay view will display all robot tiles and device tiles in the "Live View" tab and job queues and jobs in the "Job Queue(s)" tab.
 
-Buddy view will allow for inspection of a single robot. A robot can be selected from the dropdown menu located at the top of the page. The tile will display the robot type, robot name, battery voltage, route, tag, and status. The tile also has an "Extra Info" dropdown that shows UUID, Battery voltage, last status, and error text. There is also a list of commands that can be sent to the robot:
+Buddy view will allow for inspection of a single robot. A robot can be selected from the dropdown menu located at the top of the page. The tile will display the robot type, robot name, battery voltage, route, tag, and status. The tile also has an "Extra Info" dropdown that shows UUID, Battery voltage, last status, and error text. There is also a set of commands buttons that can be used to send the following commands to the robot:
 * The Route Dropdown List allows for selection of the route to be sent to the robot.
 * The "Send Route" button sends the route chosen in the dropdown list to the selected robot
 * "Go" sends the robot a go command. _NOTE: This will command the robot to immediately go._
