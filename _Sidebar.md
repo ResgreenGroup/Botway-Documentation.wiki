@@ -4,6 +4,10 @@
 
 ***
 
+### [BotWay Web Portal](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Web-Portal)
+
+***
+
 ### [First Time Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup)
 <details>
   <summary>More</summary>
@@ -42,6 +46,8 @@
 ***
 
 ### [Customizing BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Customizing-BotWay)
+<details>
+  <summary>More</summary>
 
 
   * [Archiving](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Archiving)
@@ -54,6 +60,7 @@
   * [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
   * [Queues](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Queues)
   * [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)
+</details>
 
 ***
 
