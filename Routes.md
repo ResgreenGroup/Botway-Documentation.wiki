@@ -81,6 +81,7 @@ The route editor has a built in find and replace feature. Press "ctrl + f" to op
 - Checking the "Whole Word" box will only locate instances of text in the "Find" field that have characters before and after them that are not letters or numbers. 
 - For example, typing "z" into the "Find" field will find all four of these examples: rzr, r z r, 1z1, and "z." However, if "Whole Word" is selected, only r z r and "z" will be found.
 - Selecting the "reverse" option will move up the route table instead of down when finding new instances of the text in the "Find" field.
+- At the bottom of the find and replace window, the current instance and the total number of found instances are listed
 
 ***
 
