@@ -21,3 +21,5 @@ Buddy view will allow for inspection of a single robot. The robot in question ca
 * "Direction Reverse" will cause the robot to use the rear facing tag reader and tape reader, but will not make the robot drive backwards unless it is currently moving.
 * "Pin Up" engages the actuator on the pin or hitch
 * "Pin Down" retracts the actuator on the pin or hitch.
+
+Device View will allow for interaction with any devices connected to BotWay. These devices are visible in the devices tab on the left side of BotWay. When a button is selected, a virtual interface that represents the device will appear that allows the user to configure or activate it.
