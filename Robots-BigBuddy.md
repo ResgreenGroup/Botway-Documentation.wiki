@@ -1,7 +1,7 @@
 Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/)->[Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)->[BigBuddy](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots-BigBuddy)
 ## Summary
 
-BigBuddy is a larger and more capable version of PullBuddy. It is an Autonomous guided vehicle that follows magnetic tape just like PullBuddy. However, BigBuddy can pull more weight and drive in both forward and reverse. BigBuddy has a programmable safety laser with 16 configurations on both the front and rear of the vehicle. BigBuddies are guided by commands received from BotWay whenever the robot reads an RFID tag.
+BigBuddy is a larger and more capable version of PullBuddy. It is an Autonomous guided vehicle that follows magnetic tape just like PullBuddy. However, BigBuddy can pull more weight and drive in both forward and reverse. BigBuddy has a programmable safety laser with 16 configurations on both the front and rear of the vehicle. BigBuddies are guided by commands received from BotWay whenever the robot reads an RFID tag. Regarding proper tag placement for optimal BigBuddy operation; RFID tags should be placed with the left edge of the tag 3" to the right of the centerline of the path of travel for straightaways. This applies to both forward and reverse direction of travel.
 
 ***
 
