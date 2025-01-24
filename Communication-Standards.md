@@ -858,7 +858,7 @@ Below is a table showing the V1 API endpoints and their descriptions.
 | /bwapi/v1/getTime | Returns the current time used by BotWay | {"eSec":1713534759,"rate":5000,"count":19,"time":"2024-04-19T09:52:39.607"} |
 | /bwapi/v1/getJob?<Job ID> | Returns the data for the given job ID | {"arrivalStatus": "AT_TAG","commStatus": "ACTIVE","curVoltage": 28.6,"curRoute": "G02","lastCmd": "","curVehicleStatus": "Charging","curErrorState": "NONE","curTag": "Q1"} or "{}" if no job found |
 | /bwapi/v1/getQueue | Returns the current queues of jobs | {"queues": [{"jobs": [],"name": "Q1-Line","stations": [{"returnRoute": "R07","tag": "Q7"},{"returnRoute": "R06","tag": "Q6"}]}]}|
-| /bwapi/v1/getRobotBySerialNumber?<robot serial number> | Returns the robot with the given serial number | {"arrivalStatus":"DEPARTED","commStatus":"ACTIVE","curVoltage":27.6,"curRoute":"J01","lastCmd":"","curVehicleStatus":"Disabled","curErrorState":"TAG NOT ON ROUTE","curTag":"Q10"} or "{}" if no robot found |
+| /bwapi/v1/getRobotData?<ID=V1&ErrorCode=ALL> | Returns robot data for the robot with the given serial number and error state | {"arrivalStatus":"DEPARTED","commStatus":"ACTIVE","curVoltage":27.6,"curRoute":"J01","lastCmd":"","curVehicleStatus":"Disabled","curErrorState":"TAG NOT ON ROUTE","curTag":"Q10"} or "{}" if no robot found |
 | /bwapi/v1/sendButtonPress?<button serial number> | Sends a button press event to BotWay | "ACK" or "NACK" |
 
 ## Example API usage with CURL
