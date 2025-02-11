@@ -894,6 +894,11 @@ curl -X GET http://yourbotwayip:8080/bwapi/v1/getQueue
 curl -X GET http://yourbotwayip:8080/bwapi/v1/getRobotData
 ```
 
+### sendCMD
+```bash
+curl -X GET http://yourbotwayip:8080/bwapi/v1/sendCMD?id=V1&cmd=%7BPin:U%7D
+```
+
 ### sendButtonPress
 ```bash
 curl -X GET http://yourbotwayip:8080/bwapi/v1/sendButtonPress?1
