@@ -908,7 +908,7 @@ endpoints = [
     "getVersion",
     "getTime",
     "getQueue",
-    "getRobotBySerialNumber?V1",
+    "getRobotData?id=V1",
     "buttonPress?1"
 ]
 
