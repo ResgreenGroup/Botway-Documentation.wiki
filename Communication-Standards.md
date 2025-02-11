@@ -888,9 +888,9 @@ curl -X GET http://yourbotwayip:8080/bwapi/v1/getJob?44021
 curl -X GET http://yourbotwayip:8080/bwapi/v1/getQueue
 ```
 
-### getRobotBySerialNumber
+### getRobotData
 ```bash
-curl -X GET http://yourbotwayip:8080/bwapi/v1/getRobotBySerialNumber?V1
+curl -X GET http://yourbotwayip:8080/bwapi/v1/getRobotData
 ```
 
 ### sendButtonPress
