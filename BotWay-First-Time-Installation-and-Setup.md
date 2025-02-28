@@ -13,8 +13,6 @@ If you are using a preconfigured Computer Image or Kiosk from RGGI it will be pr
 
 ![JavaInstall](https://github.com/user-attachments/assets/f909e9de-5b83-44dc-a59e-376048b6d011)
 
-Follow default settings.
-
 ***
 
 ### Step 2. Mosquitto Broker Install <a name="Mosquitto">Instructions</a>
