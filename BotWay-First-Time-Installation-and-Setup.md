@@ -3,11 +3,12 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ## BotWay Associated Software Installation
 If you are using a preconfigured Computer Image or Kiosk from RGGI it will be preconfigured already and tested. Otherwise, follow the instructions listed below. 
 
-### Step 1. Java SE Development Kit 21 Install <a name="Java">Instructions</a>
+### Step 1. Download Java SE Development Kit 21 Install from the link below<a name="Java">Instructions</a>
 
-Download Java SE Development Kit 21 from Oracle [Here](https://download.oracle.com/java/21/latest/jdk-21_windows-x64_bin.exe)
+[Java Download](https://download.oracle.com/java/21/latest/jdk-21_windows-x64_bin.exe)
 
-Image: Screenshot of Java Installation.
+2. Install the Java SE Development Kit
+    - No settings need to be changed
 
 ![JavaInstall](https://github.com/user-attachments/assets/f909e9de-5b83-44dc-a59e-376048b6d011)
 
