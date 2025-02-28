@@ -3,7 +3,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ## BotWay Associated Software Installation
 If you are using a preconfigured Computer Image or Kiosk from RGGI it will be preconfigured already and tested. Otherwise, follow the instructions listed below. 
 
-### Step 1. Java 8 Install <a name="Java">Instructions</a>
+### Step 1. Java 21 LTS Install <a name="Java">Instructions</a>
 
 [Download Java 8 from Oracle](https://download.oracle.com/java/21/latest/jdk-21_windows-x64_bin.exe)
 Image: Java Installation Screenshot
