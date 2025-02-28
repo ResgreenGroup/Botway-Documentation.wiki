@@ -154,8 +154,8 @@ Below is an explanation for each of the settings you can control from the settin
     - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\botway.properties
     - Default file: 
     - ```
-    <properties rev="1">
-    </properties>
+       <properties rev="1">
+       </properties>
     ```
 ***
 
