@@ -8,6 +8,7 @@ If you are using a preconfigured Computer Image or Kiosk from RGGI it will be pr
 [Download Java 21 LTS from Oracle](https://download.oracle.com/java/21/latest/jdk-21_windows-x64_bin.exe)
 
 Image: Screenshot of Java Installation.
+
 ![JavaInstall](https://github.com/user-attachments/assets/f909e9de-5b83-44dc-a59e-376048b6d011)
 
 Follow default settings.
