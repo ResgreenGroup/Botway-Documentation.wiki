@@ -159,10 +159,7 @@ Below is an explanation for each of the settings you can control from the settin
            <pass2>755-641-245-44d-425</pass2>
            <emailAccount>RGBotWay@gmail.com</emailAccount>
            <emailPass>76c-761-869-272-379-777-662-373-86c-56b-664-66b-761-668-563-77f</emailPass>
-           <dataPath>data\StanleyPhase3.2</dataPath>
-           <!--cheatCode 1: Random display of Stack Lights-->
-           <!--cheatCode 2: Fake data for Cycle Times and Metrics-->
-           <cheatCode>0</cheatCode>
+           <dataPath>data\Phase.1</dataPath>
            <confirmExit>Yes</confirmExit>
            <mainLoopRate>500</mainLoopRate>
            <timeBeaconRate>5000</timeBeaconRate>
