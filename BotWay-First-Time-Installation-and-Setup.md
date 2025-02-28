@@ -220,7 +220,7 @@ Below is an explanation for each of the settings you can control from the settin
               <pass/>
            </webAPI>
         </properties>
-    ```
+      ```
 ***
 
 ### Step 3. Changing Map <a name="MapImages">Images</a>
