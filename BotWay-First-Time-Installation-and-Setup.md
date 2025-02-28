@@ -154,75 +154,75 @@ Below is an explanation for each of the settings you can control from the settin
     - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\botway.properties
     - Default file: 
     - ```
-    <properties rev="1">
-       <pass>85a-443-641-841-829-524</pass>
-       <pass2>755-641-245-44d-425</pass2>
-       <emailAccount>RGBotWay@gmail.com</emailAccount>
-       <emailPass>76c-761-869-272-379-777-662-373-86c-56b-664-66b-761-668-563-77f</emailPass>
-       <dataPath>data\StanleyPhase3.2</dataPath>
-       <!--cheatCode 1: Random display of Stack Lights-->
-       <!--cheatCode 2: Fake data for Cycle Times and Metrics-->
-       <cheatCode>0</cheatCode>
-       <confirmExit>Yes</confirmExit>
-       <mainLoopRate>500</mainLoopRate>
-       <timeBeaconRate>5000</timeBeaconRate>
-       <heartBeatRate>29000</heartBeatRate>
-       <triggerCheckRate>300</triggerCheckRate>
-       <monitor>true</monitor>
-       <monitorLimit>1000</monitorLimit>
-       <outputToConsole>false</outputToConsole>
-       <logStdOutStdErr>true</logStdOutStdErr>
-       <saveStatusError>false</saveStatusError>
-       <jumpBeforeCommand>true</jumpBeforeCommand>
-       <statusLogDisplayLines>250</statusLogDisplayLines>
-       <errorLogDisplayLines>100</errorLogDisplayLines>
-       <mainRightSplit>1162</mainRightSplit>
-       <mainLeftSplit>165</mainLeftSplit>
-       <logo>images/Logo.BotWay.png</logo>
-       <zoomLevel>90</zoomLevel>
-       <homePage>https://resgreengroup.com/</homePage>
-       <helpLink>https://github.com/ResgreenGroup/Botway-Documentation/wiki</helpLink>
-       <mapHeaderColor>-16777216</mapHeaderColor>
-       <mapFooterColor>-16777216</mapFooterColor>
-       <mqtt>
-          <host>127.0.0.1</host>
-          <port>1883</port>
-          <user/>
-          <pass/>
-          <qos>2</qos>
-       </mqtt>
-       <autoRun>
-          <process>
-             <enabled>true</enabled>
-             <name>Portal</name>
-             <log>Portal.log</log>
-             <cmd>"C:\Program Files\nodejs\npm.cmd"</cmd>
-             <arg>start</arg>
-             <arg>--prefix</arg>
-             <arg>C:\Development\BotWayWeb</arg>
-          </process>
-       </autoRun>
-       <archives>
-          <archive>
-             <enabled>true</enabled>
-             <name>logs</name>
-             <mode>MOVE</mode>
-             <dest>C:/Archive</dest>
-             <count>8</count>
-             <days>1</days>
-             <nextDate>20250228-070100</nextDate>
-             <src>
-                <path>%dataPath%</path>
-                <pattern>monitor.log</pattern>
-             </src>
-          </archive>
-       </archives>
-       <webAPI use="true">
-          <port>8080</port>
-          <user/>
-          <pass/>
-       </webAPI>
-    </properties>
+        <properties rev="1">
+           <pass>85a-443-641-841-829-524</pass>
+           <pass2>755-641-245-44d-425</pass2>
+           <emailAccount>RGBotWay@gmail.com</emailAccount>
+           <emailPass>76c-761-869-272-379-777-662-373-86c-56b-664-66b-761-668-563-77f</emailPass>
+           <dataPath>data\StanleyPhase3.2</dataPath>
+           <!--cheatCode 1: Random display of Stack Lights-->
+           <!--cheatCode 2: Fake data for Cycle Times and Metrics-->
+           <cheatCode>0</cheatCode>
+           <confirmExit>Yes</confirmExit>
+           <mainLoopRate>500</mainLoopRate>
+           <timeBeaconRate>5000</timeBeaconRate>
+           <heartBeatRate>29000</heartBeatRate>
+           <triggerCheckRate>300</triggerCheckRate>
+           <monitor>true</monitor>
+           <monitorLimit>1000</monitorLimit>
+           <outputToConsole>false</outputToConsole>
+           <logStdOutStdErr>true</logStdOutStdErr>
+           <saveStatusError>false</saveStatusError>
+           <jumpBeforeCommand>true</jumpBeforeCommand>
+           <statusLogDisplayLines>250</statusLogDisplayLines>
+           <errorLogDisplayLines>100</errorLogDisplayLines>
+           <mainRightSplit>1162</mainRightSplit>
+           <mainLeftSplit>165</mainLeftSplit>
+           <logo>images/Logo.BotWay.png</logo>
+           <zoomLevel>90</zoomLevel>
+           <homePage>https://resgreengroup.com/</homePage>
+           <helpLink>https://github.com/ResgreenGroup/Botway-Documentation/wiki</helpLink>
+           <mapHeaderColor>-16777216</mapHeaderColor>
+           <mapFooterColor>-16777216</mapFooterColor>
+           <mqtt>
+              <host>127.0.0.1</host>
+              <port>1883</port>
+              <user/>
+              <pass/>
+              <qos>2</qos>
+           </mqtt>
+           <autoRun>
+              <process>
+                 <enabled>true</enabled>
+                 <name>Portal</name>
+                 <log>Portal.log</log>
+                 <cmd>"C:\Program Files\nodejs\npm.cmd"</cmd>
+                 <arg>start</arg>
+                 <arg>--prefix</arg>
+                 <arg>C:\Development\BotWayWeb</arg>
+              </process>
+           </autoRun>
+           <archives>
+              <archive>
+                 <enabled>true</enabled>
+                 <name>logs</name>
+                 <mode>MOVE</mode>
+                 <dest>C:/Archive</dest>
+                 <count>8</count>
+                 <days>1</days>
+                 <nextDate>20250228-070100</nextDate>
+                 <src>
+                    <path>%dataPath%</path>
+                    <pattern>monitor.log</pattern>
+                 </src>
+              </archive>
+           </archives>
+           <webAPI use="true">
+              <port>8080</port>
+              <user/>
+              <pass/>
+           </webAPI>
+        </properties>
     ```
 ***
 
