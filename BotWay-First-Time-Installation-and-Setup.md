@@ -5,7 +5,7 @@ If you are using a preconfigured Computer Image or Kiosk from RGGI it will be pr
 
 ### Step 1.  Install Java
 
-1. Download Java SE Development Kit Install from the link below<a name="Java">Instructions</a>
+1. Download Java SE Development Kit Install from the link below<a name="Java"></a>
     - [Java Download](https://download.oracle.com/java/21/latest/jdk-21_windows-x64_bin.exe)
 
 2. Install the Java SE Development Kit
