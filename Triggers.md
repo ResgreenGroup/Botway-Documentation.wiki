@@ -73,13 +73,15 @@ When writing the conditions for a trigger, placeholders, called tokens, can be u
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
 | %R.V1.Batt% | NOCHARGE / FULL / OK / LOW / CRITICAL| Battery State. | LOW |
-| %R.V1.BattDur% | Number | Duration (sec) of current Battery State. | 25 |
+| %R.V1.BattDur% | Number | Duration (sec) of current Battery State. | 550 |
 | %R.V1.Tag% | Text | Outputs the Tag that the vehicle is at. | A55 |
 | %R.V1.Route% | Text | Outputs the route that the vehicle is on. | B1 |
 | %R.V1.Speed% | Number | Outputs vehicle speed in meters per second or percentage of maximum speed.| 2 |
 | %R.V1.CommLoss% | True, False | Outputs "true" if the vehicle is not communicating with BotWay and "false" otherwise | false |
 | %R.V1.Error% | NONE / UNKNOWN / E_STOP / BUMPER_STOP / TRACK_LOSS / PAYLOAD_ERROR / LOW_VOLTAGE / NO_CHARGE / NETWORK_LOSS / BOTWAY_LOSS / TAG_NOT_FOUND | Outputs the type of error when inquired. The abbreviations for all listed errors are enumerated in this table. | E_STOP |
+| %R.V1.ErrorDur% | Number | Duration (sec) of current Error. | 180|
 | %R.V1.Status% | IDLE / STOPPED / NAVIGATING / DISABLED / OFFLINE / CHARGING / WAITING_HUMAN_EVENT / WAITING_EXTERNAL_EVENT / WAITING_INTERNAL_EVENT / MANUAL_MODE | Outputs vehicle condition. Abbreviations for all available statuses are enumerated in this table. | WAITING |
+| %R.V1.StatusDur% | Number | Duration (sec) of current Status. | 55|
 | %R.V1.JOBSTATUS% | UNKNOWN / NONE / ASSIGNED / EXECUTING | Outputs the current status of the job | NONE |
 | %R.V1.CycleStatus% | 0, 1 | Outputs "1" if a [cycle](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Cycles) is in process and outputs "0" otherwise. | 1 |
 | %R.V1.MinCycleTime% | Number | Outputs smallest time to complete a cycle in HH:MM:SS | 00:02:13 |
