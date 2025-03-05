@@ -72,7 +72,8 @@ When writing the conditions for a trigger, placeholders, called tokens, can be u
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
-| %R.V1.Batt% | NOCHARGE/ FULL / OK / LOW / CRITICAL| Battery State. | LOW |
+| %R.V1.Batt% | NOCHARGE / FULL / OK / LOW / CRITICAL| Battery State. | LOW |
+| %R.V1.BattDur% | Number | Duration (sec) of current Battery State. | 25 |
 | %R.V1.Tag% | Text | Outputs the Tag that the vehicle is at. | A55 |
 | %R.V1.Route% | Text | Outputs the route that the vehicle is on. | B1 |
 | %R.V1.Speed% | Number | Outputs vehicle speed in meters per second or percentage of maximum speed.| 2 |
