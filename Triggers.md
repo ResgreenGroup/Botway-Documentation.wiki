@@ -88,7 +88,7 @@ When writing the conditions for a trigger, placeholders, called tokens, can be u
 | %R.V1.MaxCycleTime% | Number | Outputs longest time to complete a cycle in HH:MM:SS | 00:27:08 |
 | %R.V1.LastCycleTime% | Number | Outputs time taken to complete most recent cycle in HH:MM:SS | 00:15:51 |
 | %R.V1.TotalCycleTime% | Number | Outputs total amount of time spent running cycles in HH:MM:SS | 02:09:11 |
-| %R.V1.ArrivalStatus% | UNKNOWN, NONE, ARRIVED, AT_TAG, DEPARTED | Outputs arrival/departure status of vehicle. | AT_TAG |
+| %R.V1.ArrivalStatus% | UNKNOWN / NONE / ARRIVED / AT_TAG / DEPARTED | Outputs arrival/departure status of vehicle. | AT_TAG |
 
 ### Tag Tokens
 
@@ -97,8 +97,8 @@ When writing the conditions for a trigger, placeholders, called tokens, can be u
 | %T.145.IsOccupied% | True, False | Indicates whether or not a robot is at the tag | true |----- |
 | %T.145.Vehicle%, %T.145.Robot%  | Text | Outputs the name of the robot at this tag. | V12 |
 | %T.145.Route%| Text | Outputs the route of the robot that is at this tag. | B1 |
-| %T.145.TrafficStatus% | UNOCCUPIED, OCCUPIED, LOCKED, WAITING | Outputs traffic status the tag. | WAITING |
-| %T.145.ArrivalStatus% | ARRIVED, AT, DEPARTED | the first time a robot reaches a tag, its arrival status is set to "arrived." The next update cycle sets its arrival status to "at." Robot's arrival status is set to "departed" if it is still "navigating" while its arrival status is set to "at."| ARRIVED |
+| %T.145.TrafficStatus% | UNOCCUPIED / OCCUPIED / LOCKED / WAITING | Outputs traffic status the tag. | WAITING |
+| %T.145.ArrivalStatus% | ARRIVED / AT / DEPARTED | the first time a robot reaches a tag, its arrival status is set to "arrived." The next update cycle sets its arrival status to "at." The robot's arrival status is then set to "departed" once the robot changes to "navigating"| ARRIVED |
 
 ### Button Tokens
 
