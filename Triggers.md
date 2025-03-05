@@ -173,6 +173,6 @@ Note: for these examples:
 | %T.H17.isOccupied%  | true | true |Evaluates to true whenever tag H17 has any robot |
 | %R.V01.Route% == 'A201' | 'A200' == 'A201' | false | Evaluates to whether or not robot V01 is on route A201 |
 | %T.St128.Route%.matches([A,B].00) | 'A200'.matches([A,B].00) | true | Evaluates to true if tag St128 has a robot that is on any route that begins with A or B, followed by a single character, and ends with 00 |
-| %B.VD000001.1.Status% == "Pressed" | true | "Pressed" == "Pressed" | Evaluates to true if the first button of button VD0001 is pressed |
+| %B.VD000001.1.Status% == "Pressed" | "Pressed" == "Pressed" | true | Evaluates to true if the first button of button VD0001 is pressed |
 | %Q.A.Count% > 5 | 8 > 5 | true | Evaluates to true whenever the number or queued jobs in queue 'A' is greater than 5 |
 ***
