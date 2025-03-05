@@ -168,7 +168,7 @@ Note: for these examples:
 | Trigger |  After Token Replacement | Evaluation | Notes |
 | ----------- | ------------ | ------------ | ------------ |
 | %Sys.Time%.charAt(7) > '5' | '15:29:38'.charAt(7) > '5' | true | Evaluates to true whenever the last digit of the time is greater than 5 |
-| %R.H17.Batt% == "Low" | 'Ok == 'Low' | false | Evaluates to true if robot H17's battery state is "Low" or "NoCharge" |
+| %R.H17.Batt% == "Low" | 'Ok' == 'Low' | false | Evaluates to true whenever robot H17's battery state is "Low"|
 | %T.H17.Vehicle%  == 'V11' | 'V10' == 'V11' | false | Evaluates to true whenever tag H17 has robot V11|
 | %T.H17.isOccupied%  | true | true |Evaluates to true whenever tag H17 has any robot |
 | %R.V01.Route% == 'A201' | 'A200' == 'A201' | false | Evaluates to whether or not robot V01 is on route A201 |
