@@ -170,6 +170,7 @@ Note: for these examples:
 | %Sys.Time%.charAt(7) > '5' | '15:29:38'.charAt(7) > '5' | true | Evaluates to true whenever the last digit of the time is greater than 5 |
 | %R.H17.Batt% == "Low" | 'Ok' == 'Low' | false | Evaluates to true whenever robot H17's battery state is "Low"|
 | %T.H17.Vehicle%  == 'V11' | 'V10' == 'V11' | false | Evaluates to true whenever tag H17 has robot V11|
+| %R.V10.ERROR% != "NONE" && %R.V10.ERRORDUR% > 120 | 'ESTOP' != 'NONE' && 200 > 120 | true | Evaluates to true whenever robot V10 has an error lasting over 120 seconds|
 | %T.H17.isOccupied%  | true | true |Evaluates to true whenever tag H17 has any robot |
 | %R.V01.Route% == 'A201' | 'A200' == 'A201' | false | Evaluates to whether or not robot V01 is on route A201 |
 | %T.St128.Route%.matches([A,B].00) | 'A200'.matches([A,B].00) | true | Evaluates to true if tag St128 has a robot that is on any route that begins with A or B, followed by a single character, and ends with 00 |
