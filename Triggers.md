@@ -95,7 +95,7 @@ When writing the conditions for a trigger, placeholders, called tokens, can be u
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
 | %T.145.IsOccupied% | True, False | Indicates whether or not a robot is at the tag | true |----- |
-| %T.145.Vehicle%, %T.145.Robot%  | Text | Outputs the name of the robot that this tag. | V12 |
+| %T.145.Vehicle%, %T.145.Robot%  | Text | Outputs the name of the robot at this tag. | V12 |
 | %T.145.Route%| Text | Outputs the route of the robot that is at this tag. | B1 |
 | %T.145.TrafficStatus% | UNOCCUPIED, OCCUPIED, LOCKED, WAITING | Outputs traffic status the tag. | WAITING |
 | %T.145.ArrivalStatus% | ARRIVED, AT, DEPARTED | the first time a robot reaches a tag, its arrival status is set to "arrived." The next update cycle sets its arrival status to "at." Robot's arrival status is set to "departed" if it is still "navigating" while its arrival status is set to "at."| ARRIVED |
