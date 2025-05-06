@@ -3,6 +3,8 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 ## Summary
 Routes provide a way to control the actions of a Robot at each tag it encounters.  Commands such as: Wait, Speed Up, Pin Up, Follow Left... etc. are used to control how and where the Robot travels.  Each Route is a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). Each Tag physically placed in the robot's path will trigger BotWay to send that robot a command when the Tag is read. Tags can have multiple commands associated with them, and they can have different sets of commands in different routes. When a Robot arrives at a Tag the combination of the Route, Tag, and Robot type are used to know which commands to run at that location. Commands vary by [Robot](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots) type and capability and are determined by the manufacturer. An example command for ResGreen Robots can be found at the bottom of this page. 
 
+# BotWay Versions older than 2.7.0
+
 ## Editing Through BotWay
 
 ![Routes2](https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/956e9388-37d3-4545-9c81-2710ee497de6)
@@ -117,3 +119,18 @@ This example is for a single route where each tag has one command.
 2. Add a number of rows equal to the number of tags that the route is made up of by using the "Insert Above" or "Insert Below" buttons. Instructions can be found earlier in this page.
 3. Fill out each row with the route number, tag number, Robot type, time delay, target route for a jump, and command message. The jump column can be left blank if no route switching occurs, but every other cell must be filled in with something, including the time delay column. The command can either be a JSON Object (by surrounding it in curly braces) or raw text (by surrounding it in double quotes). BotWay does not need to know what the command is; it just sends what is supplied. In this way, interoperability with other robot types is allowed since the manufacturer determines the message format and BotWay sends what is written.
 4. Click the "Save" button in the route editor dialogue window, then click the "Save" save button in the map display toolbar to finalize any route changes. Both buttons must be clicked to save the route data changes. Examples of a command can be found below.
+
+# BotWay version 2.7.6 or later
+
+<figure>
+<img src= "https://github.com/user-attachments/assets/c2a0ed4f-771f-4495-8d3c-bd19ce71e49e">
+<br/><figcaption> Figure: Rout editor dialogue window in V2.7.6 
+</figure>
+<br/>
+<br/>
+
+In BotWay V2.7.6, The route table was changed to include a module that allows for editing of multiple rows at once. Editing the route table directly is now impossible. The only interaction in the route table is to select rows to populate the "command" and routing "fields". Select a cell in a row to populate the routing and command sections in the right half of the window. click once in a cell in the "Value" column of either section to delete the entry there and allow input of new data. Press the enter key to confirm any changes. Press the escape key to exit the cell without saving changes. Clicking out of the cell will save the value as empty and change the command even if nothing was typed. The previous data is not saved. Press the undo button to fix this.
+
+
+
+
