@@ -60,6 +60,7 @@
   * [Triggers](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Triggers)
   * [Queues](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Queues)
   * [Buttons](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons)
+  * [Job Definitions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Job-Definitions)
 </details>
 
 ***
