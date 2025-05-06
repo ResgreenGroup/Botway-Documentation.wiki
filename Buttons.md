@@ -21,7 +21,7 @@ After logging in, click the "Edit" Button and then hit the "Buttons" button to d
 <br/>
 <br/>
 
-Every button configured in the "Buttons" configurator must be given a button type, a device ID number, and a button number; RGGI pushbuttons and footpedals may contain multiple pedals or buttons on the actual device. This third number specifies which button or pedal on a device will trigger the specific action being created. These fields are visible at the top right of the button dialog and take the form of dropdown menus. A list of Buttons types that can currently be configured is listed below.
+Every button configured in the "Buttons" dialogue window must be given a button type, a device ID number, and a button number; RGGI pushbuttons and footpedals may contain multiple pedals or buttons on the actual device. This third number specifies which button or pedal on a device will trigger the specific action being created. These fields are visible at the top right of the button dialog and take the form of dropdown menus. A list of Buttons types that can currently be configured is listed below.
 
 ## Job Add
 
@@ -29,6 +29,7 @@ Every button configured in the "Buttons" configurator must be given a button typ
 
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/104447688/7a5e19ee-cf8c-444c-95ec-39cfc1c7dcd8">
+   <br/> <figcaption> Figure 1: Job Add Button dialogue window for BotWay older than V2.7.0
    </figure>
 <br/>
 <br/>
@@ -54,6 +55,16 @@ specifies what route to switch to when the job is accepted.
 
 ```Stage time limit``` used on Jobmonitor application to flag jobs that are in the "Staged" state for too long.
 
+  In BotWay V2.7.0 or later, the Job Add button type has been changed. The following figure is an example of the Job Add button.
+
+   <figure>
+      <img src="https://github.com/user-attachments/assets/8ad56410-8899-4091-8cf1-689a3a56e530">
+   <br/> <figcaption> Figure 2: Job Add Button dialogue window for BotWay V2.7.0 or later
+   </figure>
+<br/>
+<br/>
+
+This format only requires the selection of a job definition. Job definitions are made in the Job Definitions dialogue window. 
 
 ## Job Complete
 
