@@ -65,8 +65,9 @@ For robots, the value is the type of action that the device is being told to per
 ### Trigger Tokens
 
 When writing the conditions for a trigger, placeholders, called tokens, can be used as substitutes for any actual information needed at the time of evaluation but that is unknown when writing the condition. Tokens are delimited by percent symbols.  For example, if robot V1's route is needed for a trigger, the token %R.V1.Route% can be used. When the trigger is evaluated, the token, %R.V1.Route%, will be replaced with the actual route robot V1 is on at that time. The expression is then evaluated according to the logic of the trigger. 
+### Wildcard Tokens
 
-For robots only, a wildcard can be used in the trigger. This means the token will fill with information from any robot connected to BotWay. An example of a token with a wildcard is %R.?.Batt%. If a condition with a wildcard line is tested, the test output dialogue box will fill with conditions for each robot, separated by or symbols (||). For example: if the condition %R.?.Batt% == "LOW" is tested with units named BB1, BB2, and BB3, all of which are full or OK on battery, connected to BotWay, the test output dialogue will read "OK" == "LOW" || "FULL" == "LOW" || "OK" == "LOW". When the token is evaluated, the information from every robot is concatenated together, and it is separated by logical "OR"s.
+For robots only, a wildcard can be used in the trigger. This means the token will fill with information from any robot connected to BotWay. An example of a token with a wildcard is %R.?.Batt%. If a condition with a wildcard line is tested, the test output dialogue box will fill with conditions for each robot, separated by OR symbols ( || ). For example: if the condition %R.?.Batt% == "LOW" is tested with units named BB1, BB2, and BB3, all of which are full or OK on battery, connected to BotWay, the test output dialogue will read "OK" == "LOW" || "FULL" == "LOW" || "OK" == "LOW". When the token is evaluated, the information from every robot is concatenated together, and it is separated by logical "OR"s.
 
 <!--To distinguish similar tokens, such as a robot with name "120" from a tag with name "120", a collection identifier can be used. These are letters or words placed at the beginning of a token that denote what type of object is being referenced. If no collection id is used, BotWay will assume the name refers to a robot. If no robot with that name is found, BotWay will check for a tag of the same name.  Therefore, if any robots and tags have the same name, it is recommended to use collection ids to prevent trigger confusion.-->
 
@@ -74,6 +75,7 @@ For robots only, a wildcard can be used in the trigger. This means the token wil
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
+| %R.?.Batt% | NOCHARGE / FULL / OK / LOW / CRITICAL| Battery State. | LOW |
 | %R.V1.Batt% | NOCHARGE / FULL / OK / LOW / CRITICAL| Battery State. | LOW |
 | %R.V1.BattDur% | Number | Duration (sec) of current Battery State. | 550 |
 | %R.V1.Tag% | Text | Outputs the Tag that the vehicle is at. | A55 |
