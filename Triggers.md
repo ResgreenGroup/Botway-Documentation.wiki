@@ -75,8 +75,8 @@ For robots only, a wildcard can be used in the trigger. This means the token wil
 
 | Tokens | Output Type | Notes | Example Output |
 | ----------- | ------------ | ------------ | ------------ |
-| %R.?.Batt% | NOCHARGE / FULL / OK / LOW / CRITICAL| Battery State. | LOW |
-| %R.V1.Batt% | NOCHARGE / FULL / OK / LOW / CRITICAL| Battery State. | LOW |
+| %R.?.Batt% | NOCHARGE / FULL / OK / LOW / CRITICAL| Battery State. Will get the states of all robots connected to BotWay.| LOW |
+| %R.V1.Batt% | NOCHARGE / FULL / OK / LOW / CRITICAL| Battery State. Will only get the status of Unit named V1. | LOW |
 | %R.V1.BattDur% | Number | Duration (sec) of current Battery State. | 550 |
 | %R.V1.Tag% | Text | Outputs the Tag that the vehicle is at. | A55 |
 | %R.V1.Route% | Text | Outputs the route that the vehicle is on. | B1 |
