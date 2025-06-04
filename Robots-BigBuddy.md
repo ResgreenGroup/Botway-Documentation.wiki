@@ -29,3 +29,8 @@ BigBuddy will come to a stop when it can no longer see any magnetic tape and wil
 
 BigBuddy also requires Commands to be sent from BotWay after each Tag Read. If BotWay is NOT running or if the Wireless Network is NOT working BigBuddy will stop running and alert users to the disconnect. This prevents BigBuddy from running past a Stop even when the network goes down. 
 ***
+
+### Repair and Maintenance documents
+
+[BigBuddy V1 part replacement instructions.pdf](https://github.com/user-attachments/files/20593299/BigBuddy.V1.part.replacement.instructions.pdf)
+[BigBuddy V1 Maintenance photos.pdf](https://github.com/user-attachments/files/20593309/BigBuddy.V1.Maintenance.photos.pdf)
