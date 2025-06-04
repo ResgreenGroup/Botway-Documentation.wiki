@@ -26,4 +26,5 @@ Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at 
 - [RGGI Robots](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Robots)
 - [JobMonitor Extension](https://github.com/ResgreenGroup/Botway-Documentation/wiki/JobMonitor-Application)
 - [Accessories](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories)
+- [Downloadable Maintenance and Repair Documents](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Repair-and-Maintenance-Documents)
 
