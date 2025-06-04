@@ -116,14 +116,5 @@
 </details>
 
 ***
-### Downloadable repair and maintenance documents
-<details>
-  <summary>BigBuddy V1</summary>
-
-  1.[BigBuddy V1 part replacement instructions.pdf](https://github.com/user-attachments/files/20593361/BigBuddy.V1.part.replacement.instructions.pdf)
-
-  2.[BigBuddy V1 Maintenance photos.pdf](https://github.com/user-attachments/files/20593362/BigBuddy.V1.Maintenance.photos.pdf)
-
-</details>
-
+### [Downloadable Repair and Maintenance Documents](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Repair-and-Maintenance-Documents)
 ***
