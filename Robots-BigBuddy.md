@@ -32,5 +32,6 @@ BigBuddy also requires Commands to be sent from BotWay after each Tag Read. If B
 
 ### Repair and Maintenance documents
 
-[BigBuddy V1 part replacement instructions.pdf](https://github.com/user-attachments/files/20593299/BigBuddy.V1.part.replacement.instructions.pdf)
-[BigBuddy V1 Maintenance photos.pdf](https://github.com/user-attachments/files/20593309/BigBuddy.V1.Maintenance.photos.pdf)
+- [BigBuddy V1 part replacement instructions.pdf](https://github.com/user-attachments/files/20593299/BigBuddy.V1.part.replacement.instructions.pdf)
+
+- [BigBuddy V1 Maintenance photos.pdf](https://github.com/user-attachments/files/20593309/BigBuddy.V1.Maintenance.photos.pdf)
