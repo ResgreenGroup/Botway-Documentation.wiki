@@ -7,7 +7,8 @@
 ### [BotWay Web Portal](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Web-Portal)
 
 ***
-
+### [Downloadable Repair and Maintenance Documents](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Repair-and-Maintenance-Documents)
+***
 ### [First Time Setup](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup)
 <details>
   <summary>More</summary>
@@ -116,5 +117,4 @@
 </details>
 
 ***
-### [Downloadable Repair and Maintenance Documents](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Repair-and-Maintenance-Documents)
-***
+
