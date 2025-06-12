@@ -12,7 +12,7 @@ Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at 
 ## PlantLogic Wiki
 - [Starting From Scratch](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Starting-From-Scratch)
 - [Datastore](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Datastore)
-- [Roots, Branches, and Leaves]()
+- [Roots, Branches, and Leafs]()
 - [API]()
 - [OPC]()
 - [SQL]()
