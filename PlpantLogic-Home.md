@@ -1,2 +1,0 @@
-## Summary
-PlantLogic is a 
