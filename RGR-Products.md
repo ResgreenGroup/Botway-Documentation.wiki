@@ -2,5 +2,5 @@
 This page contains a list of software published by RGRobotix
 
 
-- [BotWay]()
-- [PlantLogic]()
+- [BotWay](https://github.com/ResgreenGroup/Botway-Documentation/wiki)
+- [PlantLogic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic-Home)
