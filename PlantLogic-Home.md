@@ -11,7 +11,6 @@ Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at 
 
 ## PlantLogic Wiki
 - [Starting From Scratch](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Starting-From-Scratch)
-- [Project Management]()
 - [Datastore]()
 - [Roots, Branches, and Leaves]()
 - [API]()
