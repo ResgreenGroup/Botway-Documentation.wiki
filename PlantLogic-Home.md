@@ -1,4 +1,11 @@
 Current Location: [RGR Products](https://github.com/ResgreenGroup/Botway-Documentation/wiki/RGR-Products)->PlantLogic
 
 ## Summary
-PlantLogic
+ This is the Homepage for RGRobotix's PlantLogic MES software. On this wiki, there are instructions for starting from scratch in PlantLogic, in-depth descriptions of its features, tutorials, manuals, guides, example use cases, and more. 
+
+Note that while PlantLogic can communicate via SQL, OPC, API, and MQTT, RGRobotix does not provide any of the associated tools to create databases, PLC logic, websites, or MQTT brokers. PlantLogic only handles existing resources. 
+
+Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at [info@rgrobotix.com](mailto:info@rgrobotix.com) to learn more about our products.
+
+
+## PlantLogic Wiki
