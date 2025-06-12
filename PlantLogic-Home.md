@@ -7,5 +7,6 @@ Note that while PlantLogic can communicate via SQL, OPC, API, and MQTT, RGRoboti
 
 Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at [info@rgrobotix.com](mailto:info@rgrobotix.com) to learn more about our products.
 
+## System Requirements
 
 ## PlantLogic Wiki
