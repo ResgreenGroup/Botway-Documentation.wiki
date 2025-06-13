@@ -21,7 +21,7 @@ There is a row of buttons beneath the settings and help menus.
 - Run: switches to "stop" after it is pressed. Continuously runs the trigger logic. Data store will update, and branches will fire when their logic evaluates to true. Disables editing while running.
 - Stop: Stops the trigger logic and enables editing.
 - Save: Saves the project. Function is identical to the "save" button in the file menu.
-- Add new branch: Creates a new branch. 
+- Add new branch: Creates a new branch. Enabled when not running and either main trunk, roots, or any branch is selected. Disabled otherwise.
 - Add new root: Begins creation of a new root. Opens a window that allows for selection of root type. Can select MQTT, API, OPC, MySQL, File Write, or File Read root types. A description of the root may be added to explain what device or resource it interacts with. Press the "add" button to create the new root, or press "cancel" to abort root creation. Disabled when running or when a leaf is selected in the tree structure. Enabled otherwise.
 - Add new leaf: Creates a new leaf. Enabled when a branch or leaf is selected and not running. Disabled otherwise.
-- Show monitor
+- Show monitor: Opens a separate window that shows an event log for PlantLogic. Shows all datastore updates, error messages, and any important notifications for debugging or event handling.
