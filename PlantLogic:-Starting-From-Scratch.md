@@ -32,4 +32,7 @@ The left side of the window has two sections. The top section shows the plant st
 
 The datastore is a section that holds key-value pairs. Any resource that roots interact with will appear here.  While PlantLogic is in the "run" state, any row that is updated will flash blue. The datastore cannot be directly interacted with.
 
-The right side of the window is reserved for modifications of roots, branches, and leafs. When one is created or edited, the right side of the window fills with                                     
+The right side of the window is reserved for modifications of roots, branches, and leafs. When one is created or edited, the right side of the window fills with appropriate information and allows for creation, editing, or deletion of its properties.
+- When creating or editing a root, 
+- 
+- 
