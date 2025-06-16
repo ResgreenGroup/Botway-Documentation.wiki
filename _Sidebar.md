@@ -125,10 +125,14 @@
 
 ### PlantLogic
 <details>
-- [Starting From Scratch](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Starting-From-Scratch)
-- [Datastore](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Datastore)
-- [Roots, Branches, and Leafs](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Roots,-Branches,-and-Leafs)
-- [API](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-API)
-- [OPC](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-OPC)
-- [SQL](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-SQL)
+
+<summary>More</summary>
+
+* [Starting From Scratch](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Starting-From-Scratch)
+* [Datastore](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Datastore)
+* [Roots, Branches, and Leafs](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Roots,-Branches,-and-Leafs)
+* [API](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-API)
+* [OPC](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-OPC)
+* [SQL](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-SQL)
+
 </details>
