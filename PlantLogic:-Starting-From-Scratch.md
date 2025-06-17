@@ -9,7 +9,7 @@ This page describes how to start up a new project in PlantLogic for first-time u
 When the application is received and launched for the first time, it will look like the image shown below.
 
 <figure>
-<img src= "https://github.com/user-attachments/assets/9d0b5c3e-2a69-408c-bc02-c65a5fe5e2b2">
+<img src= "">
 <br/><figcaption> Figure 1: Blank PlantLogic Window 
 </figure>
 <br/>
@@ -17,7 +17,7 @@ When the application is received and launched for the first time, it will look l
 
 ## Window Layout
 
-In the toolbar on the top left of the window, there are two options: settings and help. Help contains an information window about PlantLogic. The settings menu contains project management tools: new project, open project, save, save as, close project, and exit application. PlantLogic uses files with the extension .plt, a form of XML. Open the file menu and click on "new project." Specify the save location and project name. The file extension will populate with .plt by default. Save the project.
+In the menu bar on the top left of the window, there are two options: settings and help. Help contains an information window about PlantLogic. The settings menu contains project management tools: new project, open project, save, save as, close project, and exit application. PlantLogic uses files with the extension .plt (PlantLogic Template), a form of XML. Open the file menu and click on "new project." Specify the save location and project name. The file extension will populate with .plt by default. Save the project.
 
 There is a row of buttons beneath the settings and help menus. 
 - Run: switches to "stop" after it is pressed. Continuously runs the trigger logic. Data store will update, and branches will fire when their logic evaluates to true. Disables editing while running.
