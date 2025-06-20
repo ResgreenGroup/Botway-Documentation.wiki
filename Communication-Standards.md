@@ -851,8 +851,8 @@ There are API endpoints published by BotWay that can be used to interact with th
 
 Below is a table showing the V1 API endpoints and their descriptions.
 
-| Endpoint | Description | Example Data |
-|----------|-------------|---------|
+| Endpoint                      | Description | Example Data |
+|-------------------------------|-------------|---------|
 | /bwapi/v1/getGreeting | Returns a greeting message | "Greetings from BotWay" |
 | /bwapi/v1/getVersion | Returns the current version of BotWay | "V2.5.35" |
 | /bwapi/v1/getTime | Returns the current time used by BotWay | {"eSec":1713534759,"rate":5000,"count":19,"time":"2024-04-19T09:52:39.607"} |
