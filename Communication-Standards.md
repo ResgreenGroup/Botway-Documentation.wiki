@@ -895,7 +895,7 @@ http://yourbotwayip:8080/bwapi/v1/getQueue
 http://yourbotwayip:8080/bwapi/v1/getRobotData
 ```
 
-### sendCMD
+### addJob
 ```bash
 http://yourbotwayip:8080/bwapi/v1/addJob?jobDefId=A1&jobNote=Rush!
 ```
