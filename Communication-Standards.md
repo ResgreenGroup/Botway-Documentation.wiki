@@ -855,8 +855,8 @@ Below is a table showing the V1 API endpoints and their descriptions.
 <table>
   <tr>
     <th style="width: 30%;">Endpoint</th>
-    <th style="width: 30%;">Description</th>
-    <th style="width: 40%;">Example Data</th>
+    <th style="width: 50%;">Description</th>
+    <th style="width: 20%;">Example Data</th>
   </tr>
   <tr>
     <td>/bwapi/v1/getGreeting</td>
