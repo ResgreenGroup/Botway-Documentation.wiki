@@ -852,14 +852,14 @@ There are API endpoints published by BotWay that can be used to interact with th
 Below is a table showing the V1 API endpoints and their descriptions.
 
 | Endpoint                      | Description | Example Data |
-|-------------------------------|-------------|---------|
+|-------------------------------|-------------|--------------|
 | /bwapi/v1/getGreeting | Returns a greeting message | "Greetings from BotWay" |
 | /bwapi/v1/getVersion | Returns the current version of BotWay | "V2.5.35" |
 | /bwapi/v1/getTime | Returns the current time used by BotWay | {"eSec":1713534759,"rate":5000,"count":19,"time":"2024-04-19T09:52:39.607"} |
 | /bwapi/v1/getJob?<Job ID> | Returns the data for the given job ID | {"arrivalStatus": "AT_TAG","commStatus": "ACTIVE","curVoltage": 28.6,"curRoute": "G02","lastCmd": "","curVehicleStatus": "Charging","curErrorState": "NONE","curTag": "Q1"} or "{}" if no job found |
 | /bwapi/v1/getQueue | Returns the current queues of jobs | {"queues": [{"jobs": [],"name": "Q1-Line","stations": [{"returnRoute": "R07","tag": "Q7"},{"returnRoute": "R06","tag": "Q6"}]}]}|
 | /bwapi/v1/getRobotData?<ID=0&ErrorCode=NONE> | Returns robot data for the robot with the given serial number and error state | [{"arrivalStatus":"AT_TAG","commStatus":"ACTIVE","curVoltage":26.7,"battState":"FULL","curRoute":"S02","lastCmd":"{tape:\"L\",fScan:\"4\",rScan:\"9\",spd:\"15\",dir:\"F\",pin:\"U\",act:\"C\",val:\"0\"}","curVehicleStatus":"Charging","id":"V2","curErrorState":"NONE","curTag":"Q2"},{"arrivalStatus":"AT_TAG","commStatus":"ACTIVE","curVoltage":26.2,"battState":"OK","curRoute":"S01","lastCmd":"{tape:\"L\",fScan:\"4\",rScan:\"9\",spd:\"15\",dir:\"F\",pin:\"U\",act:\"C\",val:\"0\"}","curVehicleStatus":"Charging","id":"V1","curErrorState":"NONE","curTag":"Q1"}] |
-| /bwapi/v1/addJob?jobDefId=A1&jobNote=X11-AB STAT | Request a new job to be added to queue | New Job ID |
+| /bwapi/v1/addJob?jobDefId=A1&jobNote=X11-AB STAT | Request a new job to be added to queue. Returns Job # | 1125 |
 | /bwapi/v1/sendCMD?id=V1&cmd=%7BPin:U%7D | Sends CMD to the specified robot | "ACK" or "NACK" |
 | /bwapi/v1/sendButtonPress?<button serial number> | Sends a button press event to BotWay | "ACK" or "NACK" |
 
