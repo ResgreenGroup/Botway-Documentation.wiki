@@ -866,7 +866,7 @@ Below is a table showing the V1 API endpoints and their descriptions.
   <tr>
     <td>/bwapi/v1/getVersion</td>
     <td>Returns the current version of BotWay</td>
-    <td>"V2.5.35"</td>
+    <td>"V2.5.77"</td>
   </tr>
   <tr>
     <td>/bwapi/v1/getTime</td>
