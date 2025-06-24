@@ -12,8 +12,8 @@ Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at 
 ## PlantLogic Wiki
 - [What Is PlantLogic](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-What-is-PlantLogic-MES%3F)
 - [Starting From Scratch](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Starting-From-Scratch)
-- [Datastore](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Datastore)
 - [Roots, Branches, and Leafs](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Roots,-Branches,-and-Leafs)
+- [Datastore](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Datastore)
 - [API](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-API)
 - [OPC](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-OPC)
 - [SQL](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-SQL)
