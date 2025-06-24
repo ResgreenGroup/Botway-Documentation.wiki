@@ -10,7 +10,7 @@ Roots are data structures responsible for listening to external resources and up
 
 ### MQTT Root
 
-These roots listen to topics hosted by an MQTT broker. PlantLogic is not sold with an MQTT broker. When creating a new MQTT root, PlantLogic should look like figure 1 below.
+These roots listen to topics hosted by an MQTT broker. PlantLogic is not sold with an MQTT broker. Click on the "Create New Root" button in the main toolbar, then select an MQTT root type and click "Add." When creating a new MQTT root, PlantLogic should look like figure 1 below.
 
 <figure>
 <img src= "https://github.com/user-attachments/assets/637d1973-e32b-402e-8687-9e1e43885434">
@@ -18,3 +18,9 @@ These roots listen to topics hosted by an MQTT broker. PlantLogic is not sold wi
 </figure>
 <br/>
 <br/>
+
+Fill in the Host field with the MQTT IP address. Fill in the Port field with the channel that communications will come through. Fill in the client ID field with the name that PlantLogic will publish to the MQTT broker under. Go down to the details field and press the "add" button. Fill in the Topic field with the topic pathway, then press the "Save" button in the details section. A root can subscribe to multiple topics. When subscribing to a topic, all subtopics will be displayed. All of the MQTT topics that PlantLogic's MQTT root subscribes to will appear in the "Items" section. Click the "Save" button at the top of the "Settings" section. The MQTT root will now listen to all topics supplied to it and fill the datastore with label-value pairs. The label will be the topic path and the value will be whatever is published to the broker under that topic path. Best practice is to have one MQTT root per port. 
+ 
+The MQTT root can be made to publish to the MQTT broker as well, but that is a property of Leafs. Reference the "MQTT Leaf" section of this wiki for instructions on publishing to the MQTT broker.
+
+### API root
