@@ -37,7 +37,30 @@ SQL roots listen to and publish to databases. SQL databases are not sold with Pl
 
 ### File Read root
 
-File read roots can only read files with the formats json, xml, or csv.
+File read roots can read any file type as long as the data structure uses label-value pairs. Each root can read one data type of the following three: .xml, .csv, and .json. File read roots allow PlantLogic to get information from data files. Add a new root and select the "File Read" root type, then click "Add" in the main toolbar. Fill in the "Folder Watched" field with the path to the folder that PlantLogic should listen to. Fill in the File Name With the name or names of files to be listened to in that folder. DOS wildcards can be used here in the file name or extension. Fill in the data type with one of the file extensions from the dropdown menu.
 
 ### File Write root
 
+File Write roots are the simplest root type. They allow PlantLogic to write data to a file. There is no limit to the size of the file that PlantLogic can generate. Add a new root and select the "File Write root type, then click "Add." That is all that is needed. There is no settings section to customize, and the details section automatically fills with whatever was last written out to the destination file. Creating the root only makes the mechanism that allows PlantLogic to write to files. In order to specify what and where to write, a linked leaf is needed. Reference the "Leafs" section of this wiki for instructions on writing to files.
+
+***
+
+## Branches
+
+Branches are the parts of PlantLogic where trigger logic is implemented. All created branches share the same format, shown in figure <number> below. When a Branch's trigger logic evaluates to "true," PlantLogic will execute the leafs associated with that branch one by one from top to bottom based on the order in the plant layout in the top left of the application.
+
+<figure>
+<img src= "https://github.com/user-attachments/assets/47b7d68d-83b6-4ee6-9b78-5b6f7c6f3ffc">
+<br/><figcaption> Figure : New Branch in sample PlantLogic Project. 
+</figure>
+<br/>
+<br/>
+
+Name the branch by entering something into the "Name" field. This will appear in the Plant, shown in the top left of the application. The branches are between the main trunk and the roots. 
+Filling in the "Description" field is optional; it will only be visible when the branch is selected. 
+There are two toggleable boxes in the branch: One-Shot and Continue-on-Failure. The "One Shot" toggle is activated by default on each new branch. This toggle changes the branch to use rising edge conditions; it will only begin executing its leafs when the trigger condition turns from false to true. It will not fire again until after its condition becomes false. 
+The "Continue on Failure" box is disabled by default. This means that if a leaf fails to execute, PlantLogic will stop executing that leaf and any leafs below it in the plant structure. When this toggle is enabled, PlantLogic will not stop executing leafs if one of them fails. It will attempt to execute every one of its associated leafs, even if all of them fail.
+
+***
+
+## Leafs
