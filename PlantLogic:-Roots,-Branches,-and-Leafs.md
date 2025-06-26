@@ -2,7 +2,7 @@ Current Location: [RGR Products](https://github.com/ResgreenGroup/Botway-Documen
 
 ## Summary
 
-This page describes the main structure of PlantLogic. PlantLogic's input and output data structures are called roots. Roots read from and write to the datastore. Once data is in the datastore, it can be used in comparisons for the trigger logic in the branches. Branches do not need to be associated with a root. When the condition associated with a branch evaluates to true, all the leafs on that branch will execute.  Branches have toggleable options that allow for rising edge logic and continue-on-fail. Leafs must be associated with a root; each leaf can only be associated with one root, but one root can be used by multiple leafs. Leafs cause keys in the datastore to be modified through their linked roots.
+This page describes the main structure of PlantLogic. PlantLogic's input and output data structures are called roots. Roots read from and write to the datastore. Once data is in the datastore, it can be used in comparisons for the trigger logic in the branches. Branches do not need to be associated with a root. When the condition associated with a branch evaluates to true, all the leafs on that branch will execute. Branches have toggleable options that allow for rising edge logic and continue-on-fail. Leafs must be associated with a root; each leaf can only be associated with one root, but one root can be used by multiple leafs. Leafs cause keys in the datastore to be modified through their linked roots.
 
 ## Roots
 
@@ -25,7 +25,7 @@ The MQTT root can be made to publish to the MQTT broker as well, but that is a p
 
 ### API root
 
-The API root is used to communicate between PlantLogic and an external API. Create a new root and select the API option, then click "Add." Specify the port that communications will go through, and that is all that needs to be done for the API root; the "Last Sent" and "Last Received" fields will populate on their own and cannot be interacted with. Click save in the settings toolbar to finalize the root. This root needs no additional customization. This root relies on API leafs; the leafs contain the URL for external API calls and direct the root to make the calls. Reference the "API Leaf" section of the wiki for instructions on making external API calls. In addition, Plantlogic has its own API that can get values from the datastore or write values to the datastore. Reference the "Leafs" section of this wiki for instructions about performing an external API call.
+The API root is used to communicate between PlantLogic and an external API. Create a new root and select the API option, then click "Add." Specify the port that communications will go through, and that is all that needs to be done for the API root; the "Last Sent" and "Last Received" fields will populate on their own and cannot be interacted with. Click save in the settings toolbar to finalize the root. This root needs no additional customization. This root relies on API leafs; the leafs contain the URL for external API calls and direct the root to make the calls. Reference the "API Leaf" section of the wiki for instructions on making external API calls. In addition, PlantLogic has its own API that can get values from the datastore or write values to the datastore. Reference the "Leafs" section of this wiki for instructions about performing an external API call.
 
 ### OPC root
 
@@ -37,7 +37,7 @@ SQL roots listen to and publish to databases. SQL databases are not sold with Pl
 
 ### File Read root
 
-File read roots can read any file type as long as the data structure uses label-value pairs. Each root can read one data type of the following three: .xml, .csv, and .json. File read roots allow PlantLogic to get information from data files. Add a new root and select the "File Read" root type, then click "Add" in the main toolbar. Fill in the "Folder Watched" field with the path to the folder that PlantLogic should listen to. Fill in the File Name With the name or names of files to be listened to in that folder. DOS wildcards can be used here in the file name or extension. Fill in the data type with one of the file extensions from the dropdown menu.
+File read roots can read any file type as long as the data structure uses label-value pairs. Each root can read one data type of the following three: .xml, .csv, and .json. File read roots allow PlantLogic to get information from data files. Add a new root and select the "File Read" root type, then click "Add" in the main toolbar. Fill in the "Folder Watched" field with the path to the folder that PlantLogic should listen to. Fill in the File Name With the name or names of files to be listened to in that folder. DOS wildcards can be used here in the file name or extension. Fill in the data type with one of the file extensions from the dropdown menu. The Details section contains a "Last Contents" window that fills with the last set of information read by the root. It will fill by itself and cannot be interacted with. 
 
 ### File Write root
 
@@ -56,11 +56,31 @@ Branches are the parts of PlantLogic where trigger logic is implemented. All cre
 <br/>
 <br/>
 
-Name the branch by entering something into the "Name" field. This will appear in the Plant, shown in the top left of the application. The branches are between the main trunk and the roots. 
+Name the branch by entering something into the "Name" field. This will appear in the plant, shown in the top left of the application. The branches are between the main trunk and the roots. 
 Filling in the "Description" field is optional; it will only be visible when the branch is selected. 
 There are two toggleable boxes in the branch: One-Shot and Continue-on-Failure. The "One Shot" toggle is activated by default on each new branch. This toggle changes the branch to use rising edge conditions; it will only begin executing its leafs when the trigger condition turns from false to true. It will not fire again until after its condition becomes false. 
 The "Continue on Failure" box is disabled by default. This means that if a leaf fails to execute, PlantLogic will stop executing that leaf and any leafs below it in the plant structure. When this toggle is enabled, PlantLogic will not stop executing leafs if one of them fails. It will attempt to execute every one of its associated leafs, even if all of them fail.
 
+The main feature of the branch creation window is the large section for creating trigger logic. Using C# syntax and operators, create trigger conditions. The data used by the trigger logic is the information in the datastore. In order to use information from the datastore, use the expression "DS["label name"]" where <label name> is replaced with the name of the label whose value is to be used in the condition. A list of accepted operators can be found [here](). An example condition is "(DateTime.Parse(DS["Sys.Time"].ToString()).Second % 10) == 0" This condition will return 0 unless the seconds part of the timestamp is a multiple of 10, when it returns 1. Use the C# operators and the datastore information to create conditions and branches. 
+
+Branches will have sets of associated leafs. If a leaf is created under a branch, that leaf will execute when the branch's trigger logic evaluates to true, pending one shot and continue-on-fail checks.
+
 ***
 
 ## Leafs
+ Leafs are sets of instructions to be carried out when their parent branch fires. These data structures tell their linked root to carry out the function assigned to the leaf. Create a new leaf by selecting the "New Leaf" option in the plant toolbar. It will only enable itself when a branch is selected. The customization section will fill with a blank new leaf template that looks like figure below.
+
+<figure>
+<img src= "https://github.com/user-attachments/assets/93c1f2de-5edc-4f4d-b50e-a4f63136a57f">
+<br/><figcaption> Figure : New Leaf in sample PlantLogic Project. 
+</figure>
+<br/>
+<br/>
+
+Fill in the name and description of the leaf. The name will appear under the leaf's parent branch in the plant structure, and the description will show up when the leaf is selected. Assign the leaf to a root by using the "Linked Root" dropdown menu. Leafs cannot carry an action out or communicate with external resources by themselves. They rely on roots to do that. The settings section will change based on the linked root type. 
+- Leafs linked to MQTT, API, or OPC roots all behave similarly and have the same settings section. These leafs do not need extra properties specified in the settings section. Create details for the leaf by selecting the "Add" button in the details section. For MQTT roots, specify the topic that PlantLogic will be publishing to in the key field, then select something from the datastore to publish. Use "DS["label name"]" and replace label name with a label in the datastore. When the leaf executes, the Data store reference will be replaced by the value associated with it. The "items" section will fill with all assigned topics.
+- For Leafs connected to API roots, fill in the key field with a description of the API method function. This will be the label that the returned value will be associated with in the datastore. Fill in the value field with the API request URL. An example is "http://127.0.0.1:3001/api/v1/getGreeting." The API leafs can use PlantLogic's API, which has 4 methods: getTime, getGreeting, getValue, and setValue. When contacting an external API, change the request URL to refer to the proper endpoint. The API root will write whatever the API returns to the datastore. The "items" field will fill with all assigned API calls.
+- For Leafs connected to OPC roots, fill in the key field with the tag that PlantLogic's OPC root will be publishing to. Fill in the value field with a datastore reference. Use the expression "DS["label name"]" and insert the label of something in the datastore. The OPC root will now publish to its specified OPC server when it fires.
+- For leafs connected to MySQL roots, additional information must be supplied to the settings section. In the "Table Name" field, write the name of the table that will be written to. The name, description, and linked root are the same as for all other leafs. 
+- 
+
