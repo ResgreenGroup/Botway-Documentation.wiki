@@ -43,6 +43,10 @@ File read roots can read any file type as long as the data structure uses label-
 
 File Write roots are the simplest root type. They allow PlantLogic to write data to a file. There is no limit to the size of the file that PlantLogic can generate. Add a new root and select the "File Write root type, then click "Add." That is all that is needed. There is no settings section to customize, and the details section automatically fills with whatever was last written out to the destination file. Creating the root only makes the mechanism that allows PlantLogic to write to files. In order to specify what and where to write, a linked leaf is needed. Reference the "Leafs" section of this wiki for instructions on writing to files.
 
+### Socket Root
+
+Socket roots are used for direct network connection via wireless network or ethernet cable. These roots communicate directly with the external resources without the aid of a broker or server. Fill in the IP address, port number, protocol format and poll rate of the external resource. The Protocol prefills with TCP or UDP. The poll rate should be as long as possible that still captures the data. There are no items or details in a socket root. Socket roots expect data to be structured in XML, csv, or JSON. Reference the Leafs section of this wiki for instructions on sending communications to external resources using the socket root.
+
 ***
 
 ## Branches
@@ -68,7 +72,7 @@ Branches will have sets of associated leafs. If a leaf is created under a branch
 ***
 
 ## Leafs
- Leafs are sets of instructions to be carried out when their parent branch fires. These data structures tell their linked root to carry out the function assigned to the leaf. Create a new leaf by selecting the "New Leaf" option in the plant toolbar. It will only enable itself when a branch is selected. The customization section will fill with a blank new leaf template that looks like figure below.
+Leafs are sets of instructions to be carried out when their parent branch fires. These data structures tell their linked root to carry out the function assigned to the leaf. Create a new leaf by selecting the "New Leaf" option in the plant toolbar. It will only enable itself when a branch is selected. The customization section will fill with a blank new leaf template that looks like figure below.
 
 <figure>
 <img src= "https://github.com/user-attachments/assets/93c1f2de-5edc-4f4d-b50e-a4f63136a57f">
@@ -78,9 +82,11 @@ Branches will have sets of associated leafs. If a leaf is created under a branch
 <br/>
 
 Fill in the name and description of the leaf. The name will appear under the leaf's parent branch in the plant structure, and the description will show up when the leaf is selected. Assign the leaf to a root by using the "Linked Root" dropdown menu. Leafs cannot carry an action out or communicate with external resources by themselves. They rely on roots to do that. The settings section will change based on the linked root type. 
-- Leafs linked to MQTT, API, or OPC roots all behave similarly and have the same settings section. These leafs do not need extra properties specified in the settings section. Create details for the leaf by selecting the "Add" button in the details section. For MQTT roots, specify the topic that PlantLogic will be publishing to in the key field, then select something from the datastore to publish. Use "DS["label name"]" and replace label name with a label in the datastore. When the leaf executes, the Data store reference will be replaced by the value associated with it. The "items" section will fill with all assigned topics.
+- Leafs linked to MQTT, API, or OPC roots all behave similarly and have the same settings section. These leafs do not need extra properties specified in the settings section. Create details for the leaf by selecting the "Add" button in the details section. For MQTT roots, specify the topic that PlantLogic will be publishing to in the key field, then select something from the datastore to publish. Use the datastore reference "DS["label name"]" and replace label name with a label from the datastore. When the leaf executes, the Data store reference will be replaced by the value associated with it. The "items" section will fill with all assigned topics.
 - For Leafs connected to API roots, fill in the key field with a description of the API method function. This will be the label that the returned value will be associated with in the datastore. Fill in the value field with the API request URL. An example is "http://127.0.0.1:3001/api/v1/getGreeting." The API leafs can use PlantLogic's API, which has 4 methods: getTime, getGreeting, getValue, and setValue. When contacting an external API, change the request URL to refer to the proper endpoint. The API root will write whatever the API returns to the datastore. The "items" field will fill with all assigned API calls.
 - For Leafs connected to OPC roots, fill in the key field with the tag that PlantLogic's OPC root will be publishing to. Fill in the value field with a datastore reference. Use the expression "DS["label name"]" and insert the label of something in the datastore. The OPC root will now publish to its specified OPC server when it fires.
 - For leafs connected to MySQL roots, additional information must be supplied to the settings section. In the "Table Name" field, write the name of the table that will be written to. The name, description, and linked root are the same as for all other leafs. 
-- 
+- For leafs connected to File Read roots,
+- For leafs connected to File Write roots,
+- For leafs connected to Socket roots, fill in the name, description, and which root to link to. Then, add details using the "Add" button in the "Details" toolbar. Leafs that use the socket root are unlikely to have a data store element to send directly to the external resource, but they can be directed so send static label value pairs instead. Any data sent by a leaf linked to a socket root will be structured in JSON. Values from the datastore can be used in the value section of the details, but they do not have to be. Instead, enter the label name and static value that needs to be sent to the external resource. The value will not be dynamic, but it will work.
 
