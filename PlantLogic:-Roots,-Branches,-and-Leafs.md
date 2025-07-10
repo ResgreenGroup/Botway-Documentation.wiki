@@ -25,27 +25,72 @@ The MQTT root can be made to publish to the MQTT broker as well, but that is a p
 
 ### API root
 
-The API root is used to communicate between PlantLogic and an external API. Create a new root and select the API option, then click "Add." Specify the port that communications will go through, and that is all that needs to be done for the API root; the "Last Sent" and "Last Received" fields will populate on their own and cannot be interacted with. Click save in the settings toolbar to finalize the root. This root needs no additional customization. This root relies on API leafs; the leafs contain the URL for external API calls and direct the root to make the calls. Reference the "API Leaf" section of the wiki for instructions on making external API calls. In addition, PlantLogic has its own API that can get values from the datastore or write values to the datastore. Reference the "Leafs" section of this wiki for instructions about performing an external API call.
+The API root is used to communicate between PlantLogic and an external API. Create a new root and select the API option, then click "Add." Specify the port that communications will go through, and that is all that needs to be done for the API root. The "Last Sent" and "Last Received" fields will populate on their own and cannot be interacted with. Click "Save" in the settings toolbar to finalize the root. This root needs no additional customization. This root relies on API leafs; the leafs contain the URL for external API calls and direct the root to make the calls. Reference the "API Leaf" section of the wiki for instructions on making external API calls. In addition, PlantLogic has its own API that can get values from the datastore or write values to the datastore. Reference the "Leafs" section of this wiki for instructions about performing an external API call.
+
+<figure>
+<img src= "https://github.com/user-attachments/assets/2bd73b5a-81fd-4992-84d0-5d219384a3dc">
+<br/><figcaption> Figure 2: New API root in sample PlantLogic Project. 
+</figure>
+<br/>
+<br/>
+
 
 ### OPC root
 
 PlantLogic is not sold with an OPC server; the OPC server must already be present in order to use the OPC root. The OPC root is used to communicate with external OPC servers. Create a new root, select the OPC root type, then click "Add." Fill in the Host field with the OPC server address, fill in the port field with the port of the server that is being contacted, fill in the client ID with the name that PlantLogic will publish to the OPC server under, and fill in the poll rate with the highest possible time that will still capture the desired data. Click the "Add" button in the "Details" toolbar, then fill in the "Tag" field with the topic or subtopic from the OPC server that is to be captured. Just like with the MQTT root, if a selected topic has several subtopics or several pieces of data, all of them will be added to the datastore. Finally, click the "Save" button in the "Details" toolbar, then click the "Save" button in the "Settings" toolbar. The "Items" field will populate with all tags associated with the OPC root and each root can be associated with several tags. Best practice is one root per server port. The root can now listen to the OPC server and fill the datastore with information. The OPC root can also publish to the OPC server. This is done using OPC leafs. Reference the "Leafs" section of this wiki for instructions to publish to OPC servers.
 
+<figure>
+<img src= "https://github.com/user-attachments/assets/e15278b2-0930-4e69-8256-aa76f8a6a42f">
+<br/><figcaption> Figure 3: New OPC root in sample PlantLogic Project. 
+</figure>
+<br/>
+<br/>
+
+
 ### MySQL root
 
 SQL roots listen to and publish to databases. SQL databases are not sold with PlantLogic. Click on the "add root" button in the main toolbar, select the MySQL type, then select "Add." Fill out the "Connection" field with a valid server connection string. Click [here](https://www.connectionstrings.com) to see a list of valid connection string formats. Fill in the poll rate with the largest amount of time (in milliseconds) possible that will still catch changes in the data. <placeholder for statement field>. Last, click "Save" in the settings toolbar. Best practice is one root per database. PlantLogic can now listen to SQL databases and publish changes to them. In order to publish, PlantLogic needs a leaf linked to the SQL root. See the "Leafs" section of this wiki for instructions on publishing to a database using a leaf. 
+
+<figure>
+<img src= "https://github.com/user-attachments/assets/d4bc7b7b-c459-4311-8f7d-c224a593bfe3">
+<br/><figcaption> Figure 4: New SQL root in sample PlantLogic Project. 
+</figure>
+<br/>
+<br/>
 
 ### File Read root
 
 File read roots can read any file type as long as the data structure uses label-value pairs. Each root can read one data type of the following three: .xml, .csv, and .json. File read roots allow PlantLogic to get information from data files. Add a new root and select the "File Read" root type, then click "Add" in the main toolbar. Fill in the "Folder Watched" field with the path to the folder that PlantLogic should listen to. Fill in the File Name With the name or names of files to be listened to in that folder. DOS wildcards can be used here in the file name or extension. Fill in the data type with one of the file extensions from the dropdown menu. The Details section contains a "Last Contents" window that fills with the last set of information read by the root. It will fill by itself and cannot be interacted with. 
 
+<figure>
+<img src= "https://github.com/user-attachments/assets/1d757a37-4384-41f2-ba88-9bd88505dd77">
+<br/><figcaption> Figure 5: New File Read root in sample PlantLogic Project. 
+</figure>
+<br/>
+<br/>
+
 ### File Write root
 
 File Write roots are the simplest root type. They allow PlantLogic to write data to a file. There is no limit to the size of the file that PlantLogic can generate. Add a new root and select the "File Write" root type, then click "Add." That is all that is needed. There is no settings section to customize, and the details section automatically fills with whatever was last written out to the destination file. Creating the root only makes the mechanism that allows PlantLogic to write to files. In order to specify what and where to write, a linked leaf is needed. Reference the "Leafs" section of this wiki for instructions on writing to files.
 
+<figure>
+<img src= "https://github.com/user-attachments/assets/985c5042-ad5d-4102-b146-7ccf04a9c0b2">
+<br/><figcaption> Figure 6: New File Write root in sample PlantLogic Project. 
+</figure>
+<br/>
+<br/>
+
 ### Socket Root
 
 Socket roots are used for direct network connection via wireless network or ethernet cable. These roots communicate directly with the external resources without the aid of a broker or server. Fill in the IP address, port number, protocol format and poll rate of the external resource. The Protocol prefills with TCP or UDP. The poll rate should be as long as possible that still captures the data. There are no items or details in a socket root. Socket roots expect data to be structured in XML, csv, or JSON. Reference the Leafs section of this wiki for instructions on sending communications to external resources using the socket root.
+
+<figure>
+<img src= "https://github.com/user-attachments/assets/9f84b045-c088-4d35-960b-dd6a4939c5bb">
+<br/><figcaption> Figure 7: New Socket root in sample PlantLogic Project. 
+</figure>
+<br/>
+<br/>
+
 
 ***
 
