@@ -127,7 +127,6 @@
 <details>
 
 <summary>More</summary>
-* [What Is PlantLogic MES](https://github.com/ResgreenGroup/Botway-Documentation/wiki/What-Is-PlantLogic:-What-Is-PlantLogic-MES)
 * [Starting From Scratch](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Starting-From-Scratch)
 * [Datastore](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Datastore)
 * [Roots, Branches, and Leafs](https://github.com/ResgreenGroup/Botway-Documentation/wiki/PlantLogic:-Roots,-Branches,-and-Leafs)
