@@ -1,0 +1,133 @@
+# PlantLogic MES Overview
+
+## Table of Contents
+- [PlantLogic Introduction](#plantlogic-introduction)
+- [Understanding the DataStore](#understanding-the-datastore)
+- [Roots and Data Integration](#roots-and-data-integration)
+- [Trunk Structure](#trunk-structure)
+- [Roots: Data Importation](#roots-data-importation)
+- [Branches: Logic Evaluation](#branches-logic-evaluation)
+- [Leafs: Data Output](#leafs-data-output)
+- [Creating and Running a PLT](#creating-and-running-a-plt)
+- [Logic Trigger and Root/Leaf Glossary](#logic-trigger-and-rootleaf-glossary)
+
+---
+
+## PlantLogic Introduction
+PlantLogic is a **Manufacturing Execution System (MES)** that enables high-level automation through triggers and logic statements.  
+These statements operate on elements in the **DataStore**, where all acquired data is stored.
+
+Every item in the DataStore has:
+- **Key** – the name/identifier
+- **Value** – the data itself
+
+Example:  
+If you need to trigger off of `Sys.Time`, you would use `"Sys.Time"` in your logic statement. This value updates from your computer’s clock.
+
+There is no size limit to the DataStore. You can trigger off any element as long as it exists there.
+
+---
+
+## Understanding the DataStore
+Data enters the DataStore via **Roots** (the “plant roots” of PlantLogic).  
+Roots are the basis for any data in a project. Data always flows through a Root before it can be read or written.
+
+---
+
+## Roots and Data Integration
+
+| Root Type         | Description |
+|-------------------|-------------|
+| **DataStore Root** | Write to the internal DataStore (always exists). |
+| **MQTT Root**     | Receive and write data to MQTT. |
+| **API Root**      | Receive and write data through an API. |
+| **OPC Root**      | Receive and write data through an OPC server. |
+| **File Read**     | Watch for and parse files in a specific location. |
+| **File Write Root** | Write files in a specific location (various formats). |
+| **SQL Root**      | Receive and write data through an SQL database. |
+| **Socket Root**   | Receive data through a WebSocket. |
+| **Messaging Root** | Write to email lists (always exists). |
+
+Roots have parameters specific to their type (e.g., MQTT Root requires Host IP, Port, and Client ID).
+
+---
+
+## Trunk Structure
+The **Trunk** organizes all nodes in the tree (Roots, Branches, Leafs).  
+There’s only one tree (and therefore one trunk) per file.  
+You can have unlimited Roots, Branches, and Leafs.
+
+---
+
+## Branches: Logic Evaluation
+Branches evaluate logic statements and trigger actions.  
+When a branch evaluates to `true`:
+- All attached Leafs are triggered.
+
+Branch settings:
+- **One-Shot** – triggers only once after evaluation is true.
+- **Continue After Fail** – continues triggering remaining Leafs even if one fails.
+
+---
+
+## Leafs: Data Output
+Leafs perform actions based on their linked Root.  
+If no Root is selected, they default to the DataStore.
+
+Some Roots (like File Read) do not have Leafs.  
+Some Leafs require extra parameters (e.g., Messaging needs email subject & body).
+
+| Root Type         | Key Meaning | Value Meaning |
+|-------------------|-------------|---------------|
+| **DataStore Root** | Key of DataStore item | Value of DataStore item |
+| **MQTT Root**     | MQTT topic | Value to write to MQTT |
+| **API Root**      | Cosmetic/notation | Full API call URL |
+| **OPC Root**      | OPC label | OPC tag being written |
+| **File Write Root** | Key of value being written | Value being written |
+| **SQL Root**      | SQL field | Field value |
+| **Socket Root**   | JSON key | JSON value |
+| **Messaging Root** | Cosmetic/notation | Email recipient(s) |
+
+---
+
+## Creating and Running a PLT
+1. Open the **File** menu (or press `Alt + F`).
+2. Create a new PLT project.
+3. Add Roots, Branches, and Leafs using the toolbar.
+4. Press the **Run** button to start the project.
+
+**Adding Branches:**
+- Attach to the Main Trunk.
+- Set trigger logic (C#-based).
+- Optional: One-Shot and Continue After Fail.
+
+**Adding Roots:**
+- Select a Root type from the list.
+- Enter required parameters.
+- Optionally add a prefix for all received data keys.
+
+**Adding Leafs:**
+- Select a Branch to attach to.
+- Choose a Linked Root.
+- Set parameters and data to write.
+
+---
+
+## Logic Trigger and Root/Leaf Glossary
+
+### Example Triggers
+| Description | Logic |
+|-------------|-------|
+| Every 5 seconds | `DateTime.Parse(DS["Sys.Time"].ToString()).Second % 5 == 0` |
+| Every 10 min, on 10th sec | `DateTime.Parse(DS["Sys.Time"].ToString()).Minute % 10 == 0 && DateTime.Parse(DS["Sys.Time"].ToString()).Second == 10` |
+| Robot Status (tag 304) | `(DS["BigBuddy.204.statusReport.Tag"]).ToString() == "304"` |
+| Task complete, no error | `DS["BigBuddy.Task.Status"].ToString() == "COMPLETE" && DS["BigBuddy.Task.Error"].ToString() == "0"` |
+| File deleted trigger | `DS["204.CLEAR.XML"].ToString() == "deleted"` |
+| API ACK response | `DS["203 Go"].ToString() == "ACK"` |
+| StatusReport with time restriction | `return (!(string.IsNullOrEmpty(DS["BigBuddy.204.statusReport.timestamp"]?.ToString()))) && DateTime.Parse(DS["Sys.Time"].ToString()).Second % 2 == 0;` |
+
+---
+
+**Note:**  
+The **DataStore Root** and **Messaging Root** always exist and cannot be deleted.  
+Deleting a Branch deletes all Leafs attached to it.
