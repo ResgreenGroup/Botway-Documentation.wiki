@@ -70,14 +70,15 @@ Open the "Files" menu and select the "Settings" option. In the window that appea
 ***
 ### 4. Add Tags
 
-The user must be logged in as Admin to make changes. Click the "edit" button in the top left corner of the map display in the green map display toolbar. This reveals several options for customizing BotWay. Click on the "Tags" button to open the tag creation and deletion dialogue window. The user must supply one or more tag labels and click the "Add" button in the Tag dialogue window. Tags may be supplied individually, comma separated, or separated on a new line. The tags will be placed on the map and the user may move them around to correspond to their physical location in the working environment. A full description of tags and their function in BotWay can be found on the [Tags Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). The following images show the process of tag creation.
+The user must be logged in as Admin to make changes. Click the "edit" button in the top left corner of the map display in the green map display toolbar. This reveals the "Save," "Cancel," and "Options" buttons. Click on the "Options" button, then click the "Tags" option from the menu that appears to open the tag creation and deletion dialogue window. Enter the IDs of tags that need to be created or deleted, then click "Add" or "Remove." Multiple IDs can be entered into the window at once as long as they are separated by commas, separated by spaces, or placed on their own lines. The tag dialogue window recognizes number ranges. Rather than manually entering every number between 1 and 100, use a hyphen: entering the text 1-100 will result in the creation or deletion of 100 tags with the IDs of every whole number between 1 and 100. In addition, the numbers can have prefixes or suffixes in the form of letters or words: The hyphen will work just as well for the range of RED001LEFT-RED150LEFTT. In this case, 150 tags will be created, each beginning with RED and ending with LEFT. When the tags are created, they appear on the map display. In order to interact with the tags, click the "Move Tag" toggle in the top right of the map display toolbar or press the "alt" key. A full description of tags and their function in BotWay can be found on the [Tags Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). The following images show the process of tag creation.
 
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b477b6ca-b9e4-4bd4-a981-364de12a5865">
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/f6422fba-010d-43d7-a078-6dbb61b2dec0">
       <br/><figcaption>Image: Putting BotWay into Edit Mode.</figcaption>
    </figure>
 <br/>
 <br/> 
+
 
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/9794c760-2f87-432c-a55a-2b4ca1351659">
@@ -87,18 +88,19 @@ The user must be logged in as Admin to make changes. Click the "edit" button in 
 <br/> 
 
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/f6f5ae2e-11eb-4d35-8af8-482a1199f644">
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/2ba4f611-2e59-46dc-af3d-85030edd5553">
       <br/><figcaption>Image: Tags placed on BotWay Map..</figcaption>
    </figure>
 <br/>
 <br/> 
 
+
 ***
 ### 5 Add Routes
 
-Routes provide a way to control the actions of a Robot at each tag it encounters. Commands such as: Wait, Speed Up, Pin Up, Follow Left... etc. are used to control how and where the Robot travels. Each Route is a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags). When a robot is assigned a route, it will report the route it is on whenever it reads a tag. BotWay looks through all the route data and picks the appropriate tag-route-robot combination, then sends that command or series of commands to the robot to carry out. 
+Routes provide a way to control the actions of a Robot at each tag it encounters. Commands such as: Wait, Speed Up, Pin Up, Follow Left... etc. are used to control how and where the Robot travels. Each Route is a collection of [Tags](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Tags) in the route table. Depending on the robot, the route table will be referenced in BotWay, or the route table will be stored on the robot. When a robot reads a tag, it reports its tag and route to wherever the route table is. The route and tag are used to determine which command to send to the robot.
 
-Enter edit mode by clicking the "Edit" button in the map display toolbar, just like the first step for making tags, then click the "Routes" button to open the route editor dialog window. The following images show and describe the route creation process. The first image below shows an empty route editor dialog window, which is what the window will look like for the user when first creating a route. Add new rows by highlighting row 1 and selecting the "Insert Above" or "Insert Below" buttons in the dialogue window toolbar. There needs to be at least 1 line per tag on the route the robot will travel. For cases with loading and unloading, The robot may need to switch routes, in which case more lines will be needed.
+Enter edit mode by clicking the "Edit" button in the map display toolbar, just like the first step for making tags, then click the "Options" button to open the configuration menu, then click the "Routes" button to open the route editor dialog window. The following images show and describe the route creation process. The first image below shows an empty route editor dialog window, which is what the window will look like for the user when first creating a route. Add new rows by highlighting row 1 and selecting the "Insert Above" or "Insert Below" buttons in the dialogue window toolbar. There needs to be at least 1 line per tag on the route the robot will travel. 
 
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/15d7bc47-c4ad-4fb0-9ed3-0825414ee080">
