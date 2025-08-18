@@ -103,24 +103,29 @@ Routes provide a way to control the actions of a Robot at each tag it encounters
 Enter edit mode by clicking the "Edit" button in the map display toolbar, just like the first step for making tags, then click the "Options" button to open the configuration menu, then click the "Routes" button to open the route editor dialog window. The following images show and describe the route creation process. The first image below shows an empty route editor dialog window, which is what the window will look like for the user when first creating a route. Add new rows by highlighting row 1 and selecting the "Insert Above" or "Insert Below" buttons in the dialogue window toolbar. There needs to be at least 1 line per tag on the route the robot will travel. 
 
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/15d7bc47-c4ad-4fb0-9ed3-0825414ee080">
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/4558726f-4903-4893-9321-de9db7ae5962">
       <br/><figcaption>Image: Route editor window.</figcaption>
    </figure>
 <br/>
 <br/> 
 
+
+
 Now fill in each line. There are 6 columns in each line: Route name, Tag label, Robot type, Delay(ms), Route jump, and Command to issue. Route Name is the ID of the route that the tags are grouped under. When a robot is assigned this route, it will receive commands associated with tags in this route. Tag label is the ID at each tag. Robot type specifies which robot will receive the command. If the user operates multiple types of robots that can complete their task, then a second line in the route editor with the same route and tag ID can be added with a different robot type rather than making an entire separate route. Delay specifies how long in ms BotWay will wait between the robot reading the tag and sending the command associated with that tag. Route jump specifies a new route name to jump to when this tag is read. Command to issue specifies the set of Instructions BotWay will send to the robot. Commands may be enclosed in double quotes or curly braces. Commands in curly braces must be properly formed JSON objects and quoted commands are sent in "data1" as simple text. For a full description of routes, their creation, and their characteristics, visit the [Routes Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Routes). For a full description of acceptable commands, visit the [Communications Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Communication-Standards#command-json-definition). Now save the changes to the route by clicking BOTH the "Save" button in the Route Editor and the "Save" button in the map display toolbar. Canceling out of edit mode will not save the route changes.
 
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/63ae301d-d8c7-433d-84b5-464699951047">
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b3b5674e-2eb0-4d23-95ad-07b53de1aa40">
       <br/><figcaption>Image: Route editor with multiple empty lines.</figcaption>
    </figure>
 <br/>
 <br/> 
 
+
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/2ee97123-c932-4e0a-ac6a-c107760cbd43">
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/aaad12c0-6b21-4df7-95cb-3031728c658b">
       <br/><figcaption>Image: Route Editor filled in.</figcaption>
    </figure>
 <br/>
 <br/> 
+
+
