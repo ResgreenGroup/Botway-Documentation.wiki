@@ -42,10 +42,10 @@ Roots are the basis for any data in a project. Data always flows through a Root 
 | **MQTT Root**     | Receive and write data through an MQTT broker. |
 | **API Root**      | Receive and write data through an API. |
 | **OPC Root**      | Receive and write data through an OPC server. |
-| **File Read**     | Watch for and parse files in a specific location. |
-| **File Write Root** | Write files in a specific location (various formats). |
 | **SQL Root**      | Receive and write data through an SQL server. |
 | **Socket Root**   | Receive data through a WebSocket. |
+| **File Read**     | Watch for and parse files in a specific location. |
+| **File Write Root** | Write files in a specific location (various formats). |
 | **Messaging Root** | Send email to a list or recipients (always exists). |
 
 Roots have parameters specific to their type (e.g., MQTT Root requires Host IP, Port, and Client ID).
