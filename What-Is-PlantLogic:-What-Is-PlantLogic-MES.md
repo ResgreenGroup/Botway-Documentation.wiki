@@ -38,15 +38,15 @@ Roots are the basis for any data in a project. Data always flows through a Root 
 
 | Root Type         | Description |
 |-------------------|-------------|
-| **DataStore Root** | Write to the internal DataStore (always exists). |
-| **MQTT Root**     | Receive and write data to MQTT. |
+| **DataStore Root** | Read from and Write to the internal DataStore (always exists). |
+| **MQTT Root**     | Receive and write through an MQTT broker. |
 | **API Root**      | Receive and write data through an API. |
 | **OPC Root**      | Receive and write data through an OPC server. |
 | **File Read**     | Watch for and parse files in a specific location. |
 | **File Write Root** | Write files in a specific location (various formats). |
-| **SQL Root**      | Receive and write data through an SQL database. |
+| **SQL Root**      | Receive and write data through an SQL server. |
 | **Socket Root**   | Receive data through a WebSocket. |
-| **Messaging Root** | Write to email lists (always exists). |
+| **Messaging Root** | Send email to a list or recipients (always exists). |
 
 Roots have parameters specific to their type (e.g., MQTT Root requires Host IP, Port, and Client ID).
 
