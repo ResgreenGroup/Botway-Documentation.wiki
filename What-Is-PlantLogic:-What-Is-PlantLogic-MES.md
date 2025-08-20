@@ -14,7 +14,7 @@
 ---
 
 ## PlantLogic Introduction
-PlantLogic is a **Manufacturing Execution System (MES)** that enables high-level automation through triggers and logic statements.  
+PlantLogic is a **Manufacturing Execution System (MES)** that enables high-level automation through triggers and logic statements. The software intends to allow automation at a high level, executed through various triggers and logic statements. These triggers and logic statements act off of elements in the **DataStore**. 
 These statements operate on elements in the **DataStore**, where all acquired data is stored.
 
 Every item in the DataStore has:
