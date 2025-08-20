@@ -72,7 +72,7 @@ Branch settings:
 ---
 
 ## Leafs: Data Output
-Leafs are the workers of PlantLogic.  They perform data operations on the internal DataStore or on external data sources (thru an associated Root). With access to the DataStore, Leafs can output data points, in various structures, to many destinations. For instance, a Leaf can be configured to: create files and populate them with data, publish messages on a MQTT Topic, write a new record to an SQL data table, etc...  Output is based on the associated Root. Depending on the selected Root, various parameters will be specified to support the targeted connection.
+Leafs are the workers of PlantLogic.  They perform data operations on the internal DataStore or on external data sources (thru an associated Root). With access to the DataStore, Leafs can output data points, in various structures, to many destinations. For instance, a Leaf can be configured to: create or update a DataStore item, create files and populate them with data, publish messages on a MQTT Topic, write a new record to an SQL data table, etc...  Output is based on the associated Root. Depending on the selected Root, various parameters will be specified to support the targeted connection.
 
 
 | Root Type         | Key Meaning | Value Meaning |
