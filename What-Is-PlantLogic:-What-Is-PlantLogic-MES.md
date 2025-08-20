@@ -22,15 +22,15 @@ Every item in the DataStore has:
 - **Value** – the data itself
 
 Example:  
-If you need to trigger off of `Sys.Time`, you would use `"Sys.Time"` in your logic statement. This value updates from your computer’s clock.
+If you need to trigger off of `Sys.Time`, you will use `"Sys.Time"` in your logic statement. This value updates from your computer’s clock.
 
 There is no size limit to the DataStore. You can trigger off any element as long as it exists there.
 
 ---
 
 ## Understanding the DataStore
-Data enters the DataStore via **Roots** (the “plant roots” of PlantLogic).  
-Roots are the basis for any data in a project. Data always flows through a Root before it can be read or written.
+PlantLogic maintains an array of data points called the DataStore. Each data point is stored as a key/value pair. The DataStore is shared by all components of the Trunk. It is where data that comes in thru Roots is stored.  Data points can be used in a Branch's trigger logic created and updated from a Leaf. The DataStore can be thought as the "working memory" of PlantLogic. You will use the DataStore items as you would variables in a programming language.
+
 
 ---
 
