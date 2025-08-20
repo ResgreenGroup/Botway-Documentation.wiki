@@ -50,8 +50,7 @@ Roots allow data to flow in and out of PlantLogic.  It is where connections to t
 | **File Write Root** | Write files in a specific location (various formats). |
 | **Messaging Root** | Send email to a list or recipients (always exists). |
 
-Roots have parameters specific to their type (e.g., MQTT Root requires Host IP, Port, and Client ID).
-
+PlantLogic is also extensible and supports 3rd party Roots.  Roots can be written in any language that can produce a .NET DLL. In this way, PlantLogic can be expanded to work with any data source that holds the data you need.
 ---
 
 ## Trunk Structure
