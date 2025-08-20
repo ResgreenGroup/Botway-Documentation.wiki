@@ -36,6 +36,8 @@ PlantLogic maintains an array of data points called the DataStore. Each data poi
 
 ## Roots and Data Integration
 
+Roots allow data to flow in and out of PlantLogic.  It is where connections to the "outside" are made.  PlantLogic comes with a collection of Roots for connecting to common data sources.
+
 | Root Type         | Description |
 |-------------------|-------------|
 | **DataStore Root** | Read from and Write to the internal DataStore (always exists). |
