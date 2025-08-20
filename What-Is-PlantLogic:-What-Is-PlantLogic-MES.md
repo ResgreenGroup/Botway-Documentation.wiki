@@ -60,13 +60,11 @@ You can have unlimited Roots, Branches, and Leafs.
 ---
 
 ## Branches: Logic Evaluation
-Branches evaluate logic statements and trigger actions.  
-When a branch evaluates to `true`:
-- All attached Leafs are triggered.
+Branches are the decision points.  This is where PlantLogic decides whether or not to execute actions. In each Trunk cycle, PlantLogic will test each Branch's logic, one-by-one, in the order they appear in the Trunk.  If a Branch's logic evaluates to TRUE, it will trigger its actions (Leafs). The Leafs are triggered one-by-one in the order they are listed.
 
 Branch settings:
-- **One-Shot** – triggers only once after evaluation is true.
-- **Continue After Fail** – continues triggering remaining Leafs even if one fails.
+- **One-Shot** – Triggers only once after evaluation is TRUE. Will not trigger again until the logic goes FALSE and back to TRUE
+- **Continue After Fail** – Continues triggering remaining Leafs even if one fails.
 
 ---
 
