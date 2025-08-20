@@ -27,6 +27,12 @@ If you need to trigger off of `Sys.Time`, you will use `"Sys.Time"` in your logi
 There is no size limit to the DataStore. You can trigger off any element as long as it exists there.
 
 ---
+## Trunk Structure
+The **Trunk** organizes all nodes in the tree (Roots, Branches, Leafs).  
+There’s only one tree (and therefore one trunk) per file.  
+You can have unlimited Roots, Branches, and Leafs.
+
+---
 
 ## Understanding the DataStore
 PlantLogic maintains an array of data points called the DataStore. Each data point is stored as a key/value pair. The DataStore is shared by all components of the Trunk. It is where data that comes in thru Roots is stored.  Data points can be used in a Branch's trigger logic or created and updated from a Leaf. The DataStore can be thought as the "working memory" of PlantLogic. You will use the DataStore items as you would variables in a programming language.
@@ -53,13 +59,6 @@ Roots allow data to flow in and out of PlantLogic.  It is where connections to t
 ## 3rd Party Roots and Extensibility
 PlantLogic is also extensible and supports 3rd party Roots.  Roots can be written in any language that can produce a .NET DLL. In this way, PlantLogic can be expanded to work with any data source that holds the data you need.
 
-
----
-
-## Trunk Structure
-The **Trunk** organizes all nodes in the tree (Roots, Branches, Leafs).  
-There’s only one tree (and therefore one trunk) per file.  
-You can have unlimited Roots, Branches, and Leafs.
 
 ---
 
