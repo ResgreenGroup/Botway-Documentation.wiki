@@ -72,8 +72,10 @@ Branch settings:
 ---
 
 ## Leafs: Data Output
-Leafs perform actions based on their linked Root.  
-If no Root is selected, they default to the DataStore.
+Leafs are the workers of PlantLogic.  They perform data operations on the internal DataStore or on external data sources thru an associated Root. Leafs can be configured to: 
+-- Create files and populate them with data
+-- Publish messages on a MQTT Topic
+-- Write a new record to an SQL data table
 
 Some Roots (like File Read) do not have Leafs.  
 Some Leafs require extra parameters (e.g., Messaging needs email subject & body).
