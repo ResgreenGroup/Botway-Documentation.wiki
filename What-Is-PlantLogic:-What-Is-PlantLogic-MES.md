@@ -29,10 +29,12 @@ If you need to trigger off of `Sys.Time`, you will use `"Sys.Time"` in your logi
 There is no size limit to the DataStore. You can trigger off any element as long as it exists there.
 
 ---
+
 ## Trunk Structure
 The **Trunk** organizes all nodes in the tree (Roots, Branches, Leafs).  
 There’s only one tree (and therefore one trunk) per file.  
 You can have unlimited Roots, Branches, and Leafs.
+
 ---
 
 ## Roots and Data Integration
