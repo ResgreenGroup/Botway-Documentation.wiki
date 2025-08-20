@@ -35,7 +35,7 @@ You can have unlimited Roots, Branches, and Leafs.
 ---
 
 ## Understanding the DataStore
-PlantLogic maintains an array of data points called the DataStore. Each data point is stored as a key/value pair. The DataStore is shared by all components of the Trunk. It is where data that comes in thru Roots are stored.  Data points can be used in a Branch's trigger logic or created and updated from a Leaf. The DataStore can be thought as the "working memory" of PlantLogic. You will use DataStore items as you would variables in a programming language.
+PlantLogic maintains an array of data points called the DataStore. Each data point is stored as a key/value pair. The DataStore is shared by all components of the Trunk. It is where data that comes in thru Roots are stored.  Data points can be used in a Branch's trigger logic or created and updated from a Leaf. The DataStore can be thought of as the "working memory" of PlantLogic. You will use DataStore items as you would variables in a programming language.
 
 
 ---
@@ -46,7 +46,7 @@ Roots allow data to flow into and out of PlantLogic.  It is where connections to
 
 | Root Type         | Description |
 |-------------------|-------------|
-| **DataStore Root** | Read from and Write to the internal DataStore (always exists). |
+| **DataStore Root** | Read from and write to the internal DataStore (always exists). |
 | **MQTT Root**     | Receive and write data through an MQTT broker. |
 | **API Root**      | Receive and write data through an API. |
 | **OPC Root**      | Receive and write data through an OPC server. |
