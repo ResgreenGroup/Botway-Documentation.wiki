@@ -113,7 +113,7 @@ Leafs are the workers of PlantLogic.  They perform data operations on the intern
 
 ## Logic Triggers
 
-Each branch has a single trigger.  The logic for this trigger is based on the C# language and will always evaluate to TRUE or FALSE.  It can be a simple as ```javascript DS['Item1'] > 10 ``` or as complex as a full C# code segment:
+Each branch has a single trigger.  The logic for this trigger is based on the C# language and will always evaluate to TRUE or FALSE.  It can be a simple as ```DS['Item1'] > 10``` or as complex as a full C# code segment:
 ```javascript
 try {
     var temp = Convert.ToDouble(DS["Sensor.Temp"]);
