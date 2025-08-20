@@ -14,8 +14,10 @@
 ---
 
 ## PlantLogic Introduction
-PlantLogic is a **Manufacturing Execution System (MES)** that enables high-level automation through triggers and logic statements. The software intends to allow automation at a high level, executed through various triggers and logic statements. These triggers and logic statements act off of elements in the **DataStore**. 
-These statements operate on elements in the **DataStore**, where all acquired data is stored.
+PlantLogic is a **Manufacturing Execution System (MES)** that enables high-level automation through triggers and logic statements. The software intends to allow automation at a high level, executed through various triggers and logic statements. These triggers and logic statements act off of elements in the **DataStore**, where all data is stored.
+
+## Understanding the DataStore
+PlantLogic maintains an array of data points called the DataStore. Each data point is stored as a key/value pair. The DataStore is shared by all components of the Trunk. It is where data that comes in thru Roots are stored.  Data points can be used in a Branch's trigger logic or created and updated from a Leaf. The DataStore can be thought of as the "working memory" of PlantLogic. You will use DataStore items as you would variables in a programming language.
 
 Every item in the DataStore has:
 - **Key** – the name/identifier
@@ -31,13 +33,6 @@ There is no size limit to the DataStore. You can trigger off any element as long
 The **Trunk** organizes all nodes in the tree (Roots, Branches, Leafs).  
 There’s only one tree (and therefore one trunk) per file.  
 You can have unlimited Roots, Branches, and Leafs.
-
----
-
-## Understanding the DataStore
-PlantLogic maintains an array of data points called the DataStore. Each data point is stored as a key/value pair. The DataStore is shared by all components of the Trunk. It is where data that comes in thru Roots are stored.  Data points can be used in a Branch's trigger logic or created and updated from a Leaf. The DataStore can be thought of as the "working memory" of PlantLogic. You will use DataStore items as you would variables in a programming language.
-
-
 ---
 
 ## Roots and Data Integration
