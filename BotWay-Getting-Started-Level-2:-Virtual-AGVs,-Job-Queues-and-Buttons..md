@@ -43,35 +43,55 @@ Now, click the "Connect" button on the bottom of the window. This will connect t
 ***
 ### 2. Traffic Stops
 
-Traffic stops are tags that are given special status. These are created to manage areas where multiple robots travel over the same stretch of tape. First, sign in as Admin and enter edit mode. Tags that are turned into traffic stops are essentially turned into stop signs. Robots that arrive at traffic stops will halt and wait for BotWay to send it a "Go." This is to allow other robots with higher priority at the dependent tags to proceed first since BotWay will not send a "Go" until all dependent tags are unoccupied. 
+Traffic stops are tags that are given special status. These are created to manage areas where multiple robots travel over the same stretch of tape. Tags that are turned into traffic stops are essentially turned into stop signs. Robots that arrive at traffic stops will halt and wait for BotWay to send it a "Go." This is to allow other robots with higher priority at the dependent tags to proceed first since BotWay will not send a "Go" until all dependent tags are unoccupied. Dependent tags are tags that the traffic stop waits for; if there is a robot at any dependent tag, then the robot at the traffic stop will not be given a go.
 
-Sign in as admin, click the edit button in the map display toolbar, then click the "Show All" checkbox in the traffic status section of the dashboard. This enables traffic editing and shows all traffic stops next to their locklists. Click the "Add" button to open an empty dialogue window that allows for traffic stop creation. Fill in the "Tag" field with the name of the traffic stop and fill in the "Locklist" field with the tag IDs of all dependent tags. Dependent tags are tags that have right of way over the traffic stop: if there is a robot at the traffic stop and another at the dependent tag, the robot at the dependent tag will go first and the robot at the traffic stop will wait until all dependent tags are unoccupied. Click "Update," then click "Save" in the toolbar to finalize changes. The "Edit" button opens the same dialogue window, but prefilled with whatever existing traffic stop was selected. The "Remove" button can be used to revert a traffic stop to a normal tag. NOTE: change the command associated with a reverted traffic stop to no longer hold the robot, as now it will never receive a "Go" if the robot stops there.
+Sign in as admin, click the edit button in the map display toolbar, then click the "Show All" checkbox in the traffic status section of the dashboard. This enables traffic editing and shows all traffic stops and their locklists. Click anywhere in the traffic status table, then click the "Add" button to open an empty dialogue window that allows for traffic stop creation. Fill in the "Tag" field with the name of the traffic stop and fill in the "Locklist" field with the tag IDs of all dependent tags. The dialogue window will only recognize tags that are currently in the tag map. Dependent tags are tags that have right of way over the traffic stop: if there is a robot at the traffic stop and another at the dependent tag, the robot at the dependent tag will go first and the robot at the traffic stop will wait until all dependent tags are unoccupied. Click "Update," then click "Save" in the toolbar to finalize changes. Click on a row in the traffic status table to highlight the traffic stop and all of its dependent tags. When a row traffic stop is selected, the "Edit" and "Remove" buttons become clickable. The "Edit" button opens the same dialogue window, but prefilled with whatever existing traffic stop was selected. The "Remove" button can be used to revert a traffic stop to a normal tag. NOTE: change the command associated with a reverted traffic stop to no longer hold the robot, as now it will never receive a "Go" if the robot stops there.
 
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/00d1b039-a1c8-4d9a-999c-0976411d1e2c">
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/29ddc393-5ab5-48c8-a2f1-9e536e3071b4">
       <br/><figcaption>Image: Entering Traffic mode by initializing a traffic stop.</figcaption>
    </figure>
 <br/>
 <br/>
 
+
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/ded6e617-c79b-47f5-a92e-04bb10cd6e91">
-      <br/><figcaption>Image: Designating tags.</figcaption>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/e7ef5497-7bbe-44c3-9476-c231d436db50">
+      <br/><figcaption>Image: Add Traffic stop dialogue window</figcaption>
+   </figure>
+<br/>
+<br/>
+
+
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/cd50e75d-8bdb-4a4a-bf70-d97c82fee67e">
+      <br/><figcaption>Image: Existing traffic stop selected. </figcaption>
    </figure>
 <br/>
 <br/>
 
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/37af7bf1-7fe3-403c-b522-700a37f64a6e">
-      <br/><figcaption>Image: Exiting traffic mode.</figcaption>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/ec7babf2-32d2-401e-8914-7c4601b1b475">
+      <br/><figcaption>Image: Editing existing traffic stop. </figcaption>
    </figure>
 <br/>
 <br/>
+
 
 ***
+
 ### 3. Adding a Job queue
 
 Job queues are important methods of distributing tasks to robots automatically. To set up a job queue, sign in as admin and click the "Edit" button, then the "Options" button, then the "Queues" button from the dropdown menu. This opens the "Queues Configuration" dialogue window. Add a queue by clicking the "Add" button in the top half of the window, then filling in the queue name and the queue list type. The list type determines how jobs are handed out for that queue: List-type hands out jobs in sequential order of stations, Random-type hands out jobs to random stations, and RR-type orders each station by priority, with each station moving to the bottom of the priority list when the robot at it takes a job. Once the fields in the top half of the window are filled in, click "Save." Once the queue is created, it will appear in the list in the top half of the window. Click on the queue, then click "Add" in the bottom half of the window to add a station to the selected queue. Fill in the tag name and return route for the station. The return route is the route that the robot will take when it completes jobs assigned from this station. Click "Save" in the bottom half of the window to save the station to the selected queue. To change the order of the stations for a queue, click on a station and then click the "Priority" button. This will switch the position of the selected station and the station above it. Finally, close the dialogue window and click the "Save" button in the toolbar. Queues will appear above the traffic status display on the right side of the map display.
+<br/>
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/f2a90aa7-67a4-4f90-81d1-560c75117b56">
+      <br/><figcaption>Image: Queues creation dialogue window. </figcaption>
+   </figure>
+<br/>
+<br/>
+
+
 
 ***
 ### 4. Adding a Button
