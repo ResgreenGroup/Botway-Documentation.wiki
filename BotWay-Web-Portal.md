@@ -11,17 +11,11 @@ Log in to BotWay web by clicking the "Login" option in the top banner and enteri
 
 BotWay view will display all robot tiles and device tiles in the "Live View" tab and job queues and jobs in the "Job Queue(s)" tab.
 
-Buddy view will allow for inspection of a single robot. A robot can be selected from the dropdown menu located at the top of the page. The tile will display the robot type, robot name, battery voltage, route, tag, and status. Below the status section is the "Extra Info" section that shows UUID, Battery voltage, last status, and error text. There is also a set of commands buttons that can be used to send the following commands to the robot:
+Buddy view will allow for inspection of a single robot. A robot can be selected from the dropdown menu located at the top of the page. The tile will display the robot type, robot name, battery voltage, route, tag, and status. Below the status section is the "Extra Info" section that shows UUID, Battery voltage, last status, and error text. There is also a section for commands to be sent to the robot. The following commands are permanent:
 * The Route Dropdown List allows for selection of the route to be sent to the robot.
 * The "Send Route" button sends the route chosen in the dropdown list to the selected robot
 * "Go" sends the robot a go command. _NOTE: This will command the robot to immediately go._
 * "Stop" sends the robot a stop command.
-* "Default Lasers" will change the banks used by both the front and rear safety lasers to a configurable setting.
-* "Direction Forward" will change the robot to a forward direction and cause it to use the forward facing tag reader and tape reader. 
-   _Note: the robot should be stopped before changing direction._
-* "Direction Reverse" will change the robot to a reverse direction and cause it to use the rear facing tag reader and tape reader. 
-   _Note: the robot should be stopped before changing direction._
-* "Pin Up" engages the actuator on the pin or hitch
-* "Pin Down" retracts the actuator on the pin or hitch.
+Through BotWay, the user can define other commands to send to the robot from BotWayWeb. In this way, BotWayWeb can serve as a fully customizable command "remote control".
 
 Device View will allow for interaction with any devices connected to BotWay. These devices are visible in the devices tab on the left side of BotWay. When a button is selected, a virtual interface that represents the device will appear that allows the user to configure or activate it.
