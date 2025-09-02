@@ -44,4 +44,4 @@ The archiving tab takes the user to another window that allows for the creation 
 
 ### Web Commands
 
-The web commands tab allows the user to define what commands they can send to their AGV's from the BotWayWeb interface. [Click Here]() for a full description on creating web commands.
+The web commands tab allows the user to define what commands they can send to their AGV's from the BotWayWeb interface. [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Web-Commands) for a full description on creating web commands.
