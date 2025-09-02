@@ -3,7 +3,7 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/f319fa09-1406-46ff-b047-c6edf6e7301b">
-      <br/><figcaption>Image: Settings menu.</figcaption>
+      <br/><figcaption>**Note This is an old image of the Settings Dialog. The new Dialog split Job Queue, Login, and Staging into tabs.</figcaption>
    </figure>
 <br/>
 <br/>
@@ -41,3 +41,7 @@ This section allows the user to modify some Staging settings. The toggleable opt
 ### Archiving 
 
 The archiving tab takes the user to another window that allows for the creation of archives. [Click Here](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Archiving) for a full description on creating and using archives.
+
+### Web Commands
+
+The web commands tab allows the user to define what commands they can send to their AGV's from the BotWayWeb interface. [Click Here]() for a full description on creating web commands.
