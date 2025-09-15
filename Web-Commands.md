@@ -1,3 +1,8 @@
+Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki/) -> [BotWay Web Portal](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-Web-Portal)-> Web Commands
+
+## Summary
+The BotWay Web Portal can direct commands to be sent to selected robots. These commands will appear in the "Buddy View" tab. They are customizable in the BotWay "Settings" tab.
+
 <img src="https://github.com/user-attachments/assets/4935943d-62bd-4ed8-a263-98bcd36c02ff" />
 
 # Managing Web Commands in BotWay
