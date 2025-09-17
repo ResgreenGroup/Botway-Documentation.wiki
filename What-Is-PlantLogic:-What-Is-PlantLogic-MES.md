@@ -13,6 +13,9 @@
 
 ---
 
+<img width="898" height="692" alt="PlantLogic" src="https://github.com/user-attachments/assets/fa704019-fb0a-4c68-897f-fc557347bad5" />
+
+
 ## PlantLogic Introduction
 PlantLogic is a **Manufacturing Execution System (MES)** that enables high-level automation through triggers and logic statements. The software intends to allow automation at a high level, executed through various triggers and logic statements. These triggers and logic statements act off of elements in the **DataStore**, where all data is stored.
 
