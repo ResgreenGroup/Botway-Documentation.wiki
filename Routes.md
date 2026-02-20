@@ -129,8 +129,9 @@ This example is for a single route where each tag has one command.
 <br/>
 <br/>
 
-In BotWay V2.7.6, The route table was changed to include a module that allows for editing of multiple rows at once. Editing the route table directly is now impossible. The only interaction in the route table is to select rows to populate the "command" and routing "fields". Select a cell in a row to populate the routing and command sections in the right half of the window. click once in a cell in the "Value" column of either section to delete the entry there and allow input of new data. Press the enter key to confirm any changes. Press the escape key to exit the cell without saving changes. Clicking out of the cell will save the value as empty and change the command even if nothing was typed. The previous data is not saved. Press the undo button to fix this.
+In BotWay V2.7.6, The route table was changed to include a module that allows for editing of multiple rows at once. In addition, the Command section will prefill based on the command definition for each robot type.
 
 
+https://github.com/user-attachments/assets/c650f8a3-e892-4c06-a72b-d5f833890a63
 
 
