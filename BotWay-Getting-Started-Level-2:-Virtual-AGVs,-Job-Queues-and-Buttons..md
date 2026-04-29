@@ -4,54 +4,17 @@ Current Location [Home](https://github.com/ResgreenGroup/Botway-Documentation/wi
 
 This section details some of the more advanced configuration options the user can modify in BotWay like the Job queue and peripheral devices, as well as setting up a virtual robot.
 
-### 1. Setting up a Virtual Robot.
+### 1. Traffic Stops
 
-Virtual AGVs can be run on the same computer as BotWay or they can be run on different computers. Open the virtualAGV.properties file in a text editor like Notepad ++. When the virtual AGV is to be run on the same machine as BotWay, ensure that the "host" line contains the IP address 127.0.0.1. This IP address will reference the machine that it is running on.
-
-For the case where the virtual AGV is to be run on a different machine than what is running BotWay, the IP address will need to match that of the computer running BotWay. This can be acquired through several different methods like typing **ipconfig** into the command window. An example of virtualAGV.properties is shown below. MQTT information begins on line 9.
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/3d7695b0-29da-4a79-91b7-f9ff7826cb18">
-      <br/><figcaption>Image: virtualAGV.properties example.</figcaption>
-   </figure>
-<br/>
-<br/>
-
-Next, double click the virtualAGV.jar file in the BotWay main folder. This opens a window that allows for modification of the virtual AGV. Name the robot in the "Serial #" box and specify the type of robot in the "model" box, then click the "Connect" button. The ability to name the robot and specify the type is disabled while the virtual AGV is connected. Shown below is an example of the virtualAGV.jar dialogue window. This shows a virtual robot that has not been connected yet. This is shown by the information banner on the bottom of the dialogue window saying "Disconnected in the bottom left, and the ability to rename the robot still being enabled. The robot will be on route 10, tag 100 by default. Change the route and tag information in the virtualAGV window to an existing route-tag combination in the route editor.
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/607b1dee-7136-4417-aabe-3af8558df75c">
-      <br/><figcaption>Image: Image: VirtualAGV.jar example.</figcaption>
-   </figure>
-<br/>
-<br/>
-
-Now, click the "Connect" button on the bottom of the window. This will connect the robot to BotWay and the virtual robot will immediately begin following the route commands of the route that it was assigned to. Furthermore, the robot will appear as a robot tile on the left side of the BotWay dashboard. When signed in as Admin, the user can right click any robot tile in the tiles section to open a popup menu. This menu contains several fundamental commands and properties that describe the robot; the user can command the robot to go, command the robot to stop, change the robot's route, take the robot "offline," show the robot's information log, rename the robot, or remove the robot from the tiles list. An example of this menu is shown below. The "Go" and "Change Route" options will be disabled when the user is in edit mode. The "Take Offline" option is to be used when a robot is unable to travel and needs to be ignored but still needs to be powered on. In offline mode this vehicle will not be considered for any traffic decisions. 
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/822db58c-0f7c-4dcc-85a7-aa8356afb0ef">
-      <br/><figcaption>Image: Virtual AGV tile in BotWay.</figcaption>
-   </figure>
-<br/>
-<br/>
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b5e34e6f-75fe-4c22-ac77-7b22e46dae72">
-      <br/><figcaption>Image: Robot Popup menu.</figcaption>
-   </figure>
-
-***
-### 2. Traffic Stops
-
-Traffic stops are tags that are given special status. These are created to manage areas where multiple robots travel over the same stretch of tape. Tags that are turned into traffic stops are essentially turned into stop signs. Robots that arrive at traffic stops will halt and wait for BotWay to send it a "Go." This is to allow other robots with higher priority to proceed first. BotWay will not send a "Go" until all dependent tags are unoccupied. Dependent tags are tags that the traffic stop waits for; if there is a robot at any dependent tag, then the robot at the traffic stop will not be given a go. NOTE: If the command in the route table for the traffic stop is not some variation of "stop and wait for traffic," the AGV will not stop and wait for the dependent tags. 
-
+Tags can be turned into traffic stops. Making a tag into a traffic stop will allow BotWay to direct multiple mobile robots and reduce gridlock. When a robot arrives at a traffic stop, its command must contain the "stop" value; for Freds, this is "maneuver":"1" and for BigBuddies, this is "act":"H". If the robot command does not contain the segment that directs it to stop, the robot will not obey traffic. Traffic stops are created with a list of tags called a locklist. This list contains every tag that has priority over the traffic stop. When a mobile robot is stopped at a traffic stop, it reports its position to BotWay and BotWay checks the occupancy status of every tag in the locklist. Botway only sends a go if none of the locklist tags are occupied. Traffic stops are normally used when a mobile robot enters an assembly station or is on a tributary to the main track.
 
 Sign in as admin, click the edit button in the map display toolbar, then click the "Show All" checkbox in the traffic status section of the dashboard. This enables traffic editing and shows all traffic stops and their dependent tags. This should be empty for a new instance of BotWay. 
 
-Click anywhere in the traffic status table, then click the "Add" button to open an empty dialogue window that allows for traffic stop creation. Fill in the "Tag" field with the name of the traffic stop and fill in the "Locklist" field with the IDs of the tags that will have priority over this traffic stop. "Locklist is the name given to the list of dependent tags for a traffic stop. The dialogue window will only recognize tags that are currently in the tag map. Dependent tags are tags that have right of way over the traffic stop: if there is a robot at the traffic stop and another at the dependent tag, the robot at the dependent tag will go first and the robot at the traffic stop will wait until all dependent tags are unoccupied. 
+Click anywhere in the traffic status table, then click the "Add" button to open the traffic stop creation dialogue window. Fill in the "Tag" field with the name of the traffic stop and fill in the "Locklist" field with the IDs of the tags that will have priority over this traffic stop; these tags are referred to as dependent tags. The dialogue window will only recognize tags that are currently in the tag map. If a tag is not present on the map and its ID is entered to the dialogue window, then BotWay will disable saving and display the message "This tag does not exist."
 
-Click "Update," then click "Save" in the toolbar to finalize changes. Click on a row in the traffic status table to highlight the traffic stop and all of its dependent tags in the map display. When a row traffic stop is selected, the "Edit" and "Remove" buttons become clickable. The "Edit" button opens the same dialogue window, but prefilled with whatever existing traffic stop was selected. The "Remove" button can be used to revert a traffic stop to a normal tag. NOTE: change the command associated with a reverted traffic stop to no longer hold the robot, as now it will never receive a "Go" if the robot stops there.
+Click "Update," then click "Save" in the toolbar to finalize changes. Click on a row in the traffic status table to highlight the traffic stop and all of its dependent tags in the map display. When a row in the traffic status table is selected, the "Edit" and "Remove" buttons become clickable. The "Edit" button opens the same dialogue window, but it is prefilled with whatever existing traffic stop was selected. The "Remove" button can be used to revert a traffic stop to a normal tag. NOTE: change the command associated with a reverted traffic stop to no longer hold the robot, as now it will never receive a "Go" if the robot stops there.
 
+BotWay checks traffic several times a second. The traffic status table will show highlights over a traffic stop and its dependent tags based on occupancy status. If a mobile robot is at a traffic stop and no dependent tags are occupied, then the traffic stop cell will be highlighted in green. If a dependent tag is occupied, the dependent tag cell will be highlighted in green, and the traffic stop cell will be highlighted in red.
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/29ddc393-5ab5-48c8-a2f1-9e536e3071b4">
       <br/><figcaption>Image: Entering Traffic mode by initializing a traffic stop.</figcaption>
@@ -85,9 +48,15 @@ Click "Update," then click "Save" in the toolbar to finalize changes. Click on a
 
 ***
 
-### 3. Adding a Job queue
+### 2. Adding a Job queue
 
-Job queues are important methods of distributing tasks to robots automatically. To set up a job queue, sign in as admin and click the "Edit" button, then the "Options" button, then the "Queues" button from the dropdown menu. This opens the "Queues Configuration" dialogue window. Add a queue by clicking the "Add" button in the top half of the window, then filling in the queue name and the queue list type. The list type determines how jobs are handed out for that queue: List-type hands out jobs in sequential order of stations, Random-type hands out jobs to random stations, and RR-type orders each station by priority, with each station moving to the bottom of the priority list when the robot at it takes a job. Once the fields in the top half of the window are filled in, click "Save." Once the queue is created, it will appear in the list in the top half of the window. Click on the queue, then click "Add" in the bottom half of the window to add a station to the selected queue. Fill in the tag name and return route for the station. The return route is the route that the robot will take when it completes jobs assigned from this station. Click "Save" in the bottom half of the window to save the station to the selected queue. To change the order of the stations for a queue, click on a station and then click the "Priority" button. This will switch the position of the selected station and the station above it. Finally, close the dialogue window and click the "Save" button in the toolbar. Queues will appear above the traffic status display on the right side of the map display.
+Job queues are important methods of distributing tasks to robots automatically. 
+
+To set up a job queue, sign in as admin and click the "Edit" button, then the "Options" button, then the "Queues" button from the dropdown menu. This opens the "Queues Configuration" dialogue window. Add a queue by clicking the "Add" button in the top half of the window, then filling in the queue name and the queue list type. The list type determines how jobs are handed out for that queue: List-type hands out jobs in sequential order based on a list of created stations, Random-type hands out jobs to random stations, and RR-type orders each station by priority, with each station moving to the bottom of the priority list when the robot at it takes a job. Once the fields in the top half of the window are filled in, click "Save." 
+
+Once the queue is created, it will appear in the list in the top half of the window. Click on the queue, then click "Add" in the bottom half of the window to add a station to the selected queue. Fill in the tag name and return route for the station. The return route is the route that the robot must be on in order to complete a job from this queue. Click "Save" in the bottom half of the window to save the station to the selected queue. To change the order of the stations for a queue, click on a station and then click the "Priority" button. This will switch the position of the selected station and the station above it. Finally, close the dialogue window and click the "Save" button in the toolbar. Queues will appear above the traffic status display on the right side of the map display.
+
+BotWay will place jobs into job queues and distribute them to mobile robots that have a "stop" or "charge" action at one of the queue's stations. Jobs can be customized in the "job defs" dialogue window which will be described in the next section.
 <br/>
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/f2a90aa7-67a4-4f90-81d1-560c75117b56">
@@ -97,9 +66,12 @@ Job queues are important methods of distributing tasks to robots automatically. 
 <br/>
 
 
+***
+### 3. Making a job definition
+
 
 ***
-### 4. Adding a Button
+### 3. Adding a Button
 
 Buttons are accessories to BotWay. They can be [Purchased from ResGreenGroup Here](https://resgreengroup.com/wireless-automation-devices/). Buttons can be configured to interact with BotWay and activate specific functions. Visit the [Accessories Wireless connection instructions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Wireless-Connection-Instructions) page for instructions on connecting buttons to BotWay. 
 
@@ -145,3 +117,38 @@ Image: Button creation process. When the "Add" button is clicked, the "Button Ty
    <figure>
       <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/5508e6e0-4577-4499-9a12-c927c1323d47">
    </figure>
+
+### 3. Setting up a Virtual Robot.
+
+Virtual robots are a feature of BotWay used to check traffic and routing.
+
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/3d7695b0-29da-4a79-91b7-f9ff7826cb18">
+      <br/><figcaption>Image: virtualAGV.properties example.</figcaption>
+   </figure>
+<br/>
+<br/>
+
+
+   <figure>
+      <img src="https://github.com/user-attachments/assets/d4d220c9-50b4-49ac-9396-dd1a5659322b">
+      <br/><figcaption>Image: Image: VirtualAGV.jar example.</figcaption>
+   </figure>
+<br/>
+<br/>
+
+
+
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/822db58c-0f7c-4dcc-85a7-aa8356afb0ef">
+      <br/><figcaption>Image: Virtual AGV tile in BotWay.</figcaption>
+   </figure>
+<br/>
+<br/>
+
+   <figure>
+      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b5e34e6f-75fe-4c22-ac77-7b22e46dae72">
+      <br/><figcaption>Image: Robot Popup menu.</figcaption>
+   </figure>
+
+***
