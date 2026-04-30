@@ -83,86 +83,32 @@ In BotWay versions 2.7.0 or later, Job definitions were given their own configur
  - Completor ID and number: The device ID and button number that will complete a staged job. Must be defined in the BotWay Buttons interface which is described in the next section.
  - Staged time limit: Number of seconds that a job can be staged before being considered late. Staged jobs appear yellow and late jobs appear red on the RGRobotix jobMonitor tablet application 
 
-Job instances can be added to queues directly by using the add button in the queue toolbar. up to 98 jobs can be added at a time in this way. Alternatively, a job creation button can be defined in BotWay's buttons dialogue window. When this button is pressed, a job will be added to the queue in BotWay.
+When making a job definition. BotWay will highlight the next required Job instances can be added to queues directly by using the add button in the queue toolbar. up to 98 jobs can be added at a time in this way. Alternatively, a job creation button can be defined in BotWay's buttons dialogue window. When this button is pressed, a job will be added to the queue in BotWay.
 ***
 ### 4. Adding a Button
 
-Buttons are accessories to BotWay. They can be [Purchased from ResGreenGroup Here](https://resgreengroup.com/wireless-automation-devices/). Buttons can be configured to interact with BotWay and activate specific functions. Visit the [Accessories Wireless connection instructions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Wireless-Connection-Instructions) page for instructions on connecting buttons to BotWay. 
+BotWay Button definitions are used to direct BotWay to do things when a signal from a device is received. Devices can be physical or virtual. Log in as Admin and click the "Edit" button in the map display toolbar, then click the "Buttons" option. This opens the button dialogue window. Click the "Add" button to create a new button definition. Each button requires a type, device ID, and a button number. The button types and what they do are listed below:
 
-BotWay also has a virtual button that can be connected and run just like a virtual robot. Open the VirtualDevice.properties file in a text editor like Notepad++. Input the correct IP address of the machine running BotWay. 127.0.0.1 can be used if the virtual device is on the same machine as BotWay, or input the IP address of the computer running BotWay otherwise. The port should be left to 1883 as the MQTT default port. If the user has changed the MQTT port, then the port should be whatever it was changed to. Save the file and open virtualDevice.jar. Set the name of the device in the "Serial #" box, the click the "connect" button. Shown below are examples of virtualDevice.properties and virtualDevice.jar.
+ - Job Add: Associates a job definition with a button press. When the device ID's button number is pressed, an instance of the associated job definition will be added to that job's queue in the "queued" status.
+ - Job Complete: This does not need any configuration. The ID and Button number need to match those of a job definition Completor ID. These button types change the job status of a job from "staged" to "completed" if the job definition status at end is set to "staged."
+ - Release: These buttons are used to give route changes and go commands to mobile robots at one or more tags. When this button is pressed, any mobile robot at one of the specified tags will have its route changed to the release route and then be given go commands.
+ - Pause Jobs: Stops job handling for a single queue, specified in the queue name dropdown menu, on button press
+ - Resume Jobs: Continues job handling for a single queue, specified in the queue name dropdown menu, on button press
+ - Trigger: These buttons definitions an interact with BotWay's Trigger functionality. Triggers are discussed in a later section. To learn more about triggers, visit the [triggers]() page. There is no configuration for this button.
+ - Stop All: There is no configuration for this button definition. This type of button stops job handling in all created job queues when pressed.
+ - Job Status: This type of button definition changes job status at a single tag, usually a station. These buttons are usually for changing jobs that start as "staged" to "active," But it can change jobs to any job status. This button targets a station, BotWay checks the job of the Robot at that station, changes its job status, and gives it a go command if the "give go" toggle is checked.
+ - Action: These Buttons tell a target robot to do something if that mobile robot is at one of a specified set of tags. The action is only carried out if the mobile robot is located at one of the specified tags; otherwise, nothing happens. The action field must be filled by a command segment that has proper JSON syntax and is enclosed in curly braces. The target field prefills with connected mobile robots, and the Tags field should be filled with a selection of tags or a tag range (two tag numbers separated with a hyphen. Tag range logic is the same as that for creating tags in the tags dialogue window).
 
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b19ba16c-35cd-4f4d-af40-c15d703818c5">
-      <br/><figcaption>Image: VirtualDevice.properties example.</figcaption>
-   </figure>
-<br/>
-<br/>
+When creating A button definition, BotWay will highlight the next required field in yellow. BotWay will not allow the button definition to be saved until all required information is filled in. RGRobotix sells physical Buttons that can be configured to communicate via MQTT broker to BotWay. They are available [here](https://resgreengroup.com/wireless-automation-devices/). RGRobotix is also able to create custom tablet applications to serve as buttons upon request.
 
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/2481b9cc-daf9-46fb-b4fe-9f1e963c9d90">
-      <br/><figcaption>Image: VirtualDevice.jar example.</figcaption>
-   </figure>
-<br/>
-<br/>
+Reference the [Accessories Wireless connection instructions](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Accessories-Wireless-Connection-Instructions) page for instructions on connecting buttons to BotWay. 
 
-Log in as Admin and click the "Edit" button in the map display toolbar, then click the "Buttons" option. This opens the button dialogue window. Shown below is an example of the buttons dialogue window. The buttons in the button dialogue window can be configured to have one of many different types. The most common types will be the "Job Add" and "Job Release" buttons. For a full description of different button types, visit the [Buttons Page](https://github.com/ResgreenGroup/Botway-Documentation/wiki/Buttons). A button must be connected to BotWay to be visible in the button creation dialogue window. click the "Add" button on the top of the dialogue window to create a new button in BotWay. The button creation process will highlight the next field to complete in yellow. Shown below is a sequence of panels showing the progression of button creation. First, select the type of button to create, the device ID, and the button number to assign the new button command to. The next step of the button creation process depends on the button type chosen. Some just require a tag or a route. The Job Add button command requires many parameters to create a job. Visit the buttons page for specific instructions. Once all the fields are filled, click the "Save" button in the toolbar of the dialogue window, then click the "Done" button in the bottom right of the dialogue window. Finally, save changes by clicking the "Save" button in the map display toolbar to exit edit mode. 
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/4eadd75d-c84d-415f-be77-7115da126fd2">
-      <br/><figcaption>Image: Buttons dialogue window.</figcaption>
-   </figure>
-<br/>
-<br/>
-
-Image: Button creation process. When the "Add" button is clicked, the "Button Type" field will be highlighted in yellow. When the type field is filled in, the device name will be highlighted, then the button number, then the button-type-specific information. This example shows a "Job Add" button type.
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/8864efd7-fa0e-4465-a613-4dbb7d116f4f">
-   </figure>
-<br/>
-<br/>
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/ce4f2924-d835-41af-a4fb-c699cadcb4c5">
-   </figure>
-<br/>
-<br/>
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/5508e6e0-4577-4499-9a12-c927c1323d47">
-   </figure>
-
-### 3. Setting up a Virtual Robot.
-
-Virtual robots are a feature of BotWay used to check traffic and routing.
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/3d7695b0-29da-4a79-91b7-f9ff7826cb18">
-      <br/><figcaption>Image: virtualAGV.properties example.</figcaption>
-   </figure>
-<br/>
-<br/>
+BotWay also has a virtual button that can be connected and run just like a virtual robot. Open the VirtualDevice.properties file in a text editor like Notepad++. Input the IP address of the machine running BotWay. The port should be 1883. If the user has changed the MQTT port, then the port should be whatever it was changed to. Save the file and open virtualDevice.jar. Set the name of the device in the "Serial #" box, the click the "connect" button. 
 
 
    <figure>
-      <img src="https://github.com/user-attachments/assets/d4d220c9-50b4-49ac-9396-dd1a5659322b">
-      <br/><figcaption>Image: Image: VirtualAGV.jar example.</figcaption>
+      <img src="https://github.com/user-attachments/assets/6ad4b616-a0de-401a-8668-db29bb963b26">
+      <br/><figcaption>Image: Incomplete buttons dialogue window. </figcaption>
    </figure>
 <br/>
 <br/>
-
-
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/822db58c-0f7c-4dcc-85a7-aa8356afb0ef">
-      <br/><figcaption>Image: Virtual AGV tile in BotWay.</figcaption>
-   </figure>
-<br/>
-<br/>
-
-   <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/b5e34e6f-75fe-4c22-ac77-7b22e46dae72">
-      <br/><figcaption>Image: Robot Popup menu.</figcaption>
-   </figure>
-
-***
