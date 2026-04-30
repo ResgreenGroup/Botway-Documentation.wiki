@@ -84,6 +84,20 @@ In BotWay versions 2.7.0 or later, Job definitions were given their own configur
  - Staged time limit: Number of seconds that a job can be staged before being considered late. Staged jobs appear yellow and late jobs appear red on the RGRobotix jobMonitor tablet application 
 
 When making a job definition. BotWay will highlight the next required Job instances can be added to queues directly by using the add button in the queue toolbar. up to 98 jobs can be added at a time in this way. Alternatively, a job creation button can be defined in BotWay's buttons dialogue window. When this button is pressed, a job will be added to the queue in BotWay.
+
+   <figure>
+      <img src="https://github.com/user-attachments/assets/5b8ca6ff-aa9c-4bc3-b9ee-b57094b16ac3">
+      <br/><figcaption>Image: New job definition. </figcaption>
+   </figure>
+<br/>
+<br/>
+
+   <figure>
+      <img src="https://github.com/user-attachments/assets/870c63a8-52d4-4cb9-a2af-485b7a8346f4">
+      <br/><figcaption>Image: Fully filled out job definition. </figcaption>
+   </figure>
+<br/>
+<br/>
 ***
 ### 4. Adding a Button
 
