@@ -16,7 +16,7 @@ _For information on installing BotWay and supporting software see [BotWay Instal
 Double click on the BotWay.jar file. BotWay should be completely unconfigured and look like the following image.
 
    <figure>
-      <img src="https://github.com/ResgreenGroup/Botway-Documentation/assets/138793687/8ceff8dd-7711-43ce-8539-39cdcfee362e">
+      <img width="887" height="489" alt="BW_Settings" src="https://github.com/user-attachments/assets/593e39d3-c51f-4bb1-ac79-17669639d452" />
       <br/><figcaption>Image: Completely new instance of BotWay</figcaption>
    </figure>
 <br/>
