@@ -1,8 +1,8 @@
-Current Location [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki) -> [Getting Started 2]()
+Current Location [Home](https://github.com/ResgreenGroup/Botway-Documentation/wiki) -> Getting Started 2
 
 ## Summary
 
-This section details some of the more advanced configuration options the user can modify in BotWay like the Job queue and peripheral devices, as well as setting up a virtual robot.
+This section details some of the more advanced configuration options the user can modify in BotWay like job queues, job definitions, button definitions, and peripheral devices
 
 ### 1. Traffic Stops
 
