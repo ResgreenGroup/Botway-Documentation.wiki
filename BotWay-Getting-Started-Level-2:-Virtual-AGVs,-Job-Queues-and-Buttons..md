@@ -98,7 +98,9 @@ When making a job definition. BotWay will highlight the next required Job instan
    </figure>
 <br/>
 <br/>
+
 ***
+
 ### 4. Adding a Button
 
 BotWay Button definitions are used to direct BotWay to do things when a signal from a device is received. Devices can be physical or virtual. Log in as Admin and click the "Edit" button in the map display toolbar, then click the "Buttons" option. This opens the button dialogue window. Click the "Add" button to create a new button definition. Each button requires a type, device ID, and a button number. The button types and what they do are listed below:
