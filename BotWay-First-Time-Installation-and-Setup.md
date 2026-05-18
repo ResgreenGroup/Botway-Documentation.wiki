@@ -99,22 +99,21 @@ In order to change the default password, edit tags, triggers, etc you need to lo
 
 1. Select Login
 
-![BotwayLoginSmall Shadow](https://user-images.githubusercontent.com/90463213/160250524-644c3e52-5540-45a0-8f4d-fed43f40f7b9.png)
+![BotwayLoginSmall Shadow](https://github.com/user-attachments/assets/d7338e75-f01e-4371-b71d-daaaa1dc3d5a)
 
 2. Enter the Admin access level password 
 
-![BotwayLoginDefault Shadow](https://user-images.githubusercontent.com/90463213/160250674-275c388b-bf12-4aa0-8ff6-a7bf9bb75371.png)
+![BotwayLoginDefault Shadow](https://github.com/user-attachments/assets/308e87b4-3c6b-41c6-8c79-14ba425e4404)
 
 3. Check that Settings and Edit menu are now unlocked and accessible
 
-![BotwayLoginAdminSuccess Shadow](https://user-images.githubusercontent.com/90463213/160250809-5b8b791f-5efa-45fb-89f5-dbb115bca84e.png)
+![BotwayLoginAdminSuccess Shadow](https://github.com/user-attachments/assets/b57198dc-5310-46fd-b7b4-13c426eba62c)
 
-![BotwaySettingsMenu Shadow](https://user-images.githubusercontent.com/90463213/160250915-420442ee-fdcb-4d78-bcc6-5fa16d3444bb.png)
+![BotwaySettingsMenu Shadow](https://github.com/user-attachments/assets/f0f90e0d-f028-443e-a261-d9ddb455e5d3)
 
 4. Change the default Admin password by entering and confirming a new password under the Admin Login section and click OK to save it.
 
-![LoginPasswordChange Shadow](https://user-images.githubusercontent.com/90463213/160251012-e8675e9b-69ab-4ac3-b8fe-36c09f209a09.png)
-***
+![LoginPasswordChange Shadow](https://github.com/user-attachments/assets/2b795cfc-2941-4a3a-b1f9-5a29454208a8)***
 
 ### Step 2. Changing Properties and <a name="PropsSettings">Settings</a>
 
