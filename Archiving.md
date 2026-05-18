@@ -3,7 +3,8 @@ Current Location: [Home](https://github.com/ResgreenGroup/Botway-Documentation/w
 # BotWay Archiving
 Botway can create copies of important files and store them in zip files. This process can be customized on the Achiving tab of the BotWay Settings dialog. 
 
-![BotWaySettings Archiving](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/3a082202-6803-4b77-bd64-ad5210d30b0d)
+![BotWaySettings Archiving](https://github.com/user-attachments/assets/38dcb825-8f54-40f5-8b9b-c1b36bfcd205)
+
 
 ### Archives Section
 The top section of the Archiving dialog allows the creation and modifying of Archives. Each Archive has the following properties:
