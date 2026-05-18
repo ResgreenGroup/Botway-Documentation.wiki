@@ -5,7 +5,7 @@ Welcome to ResGreen’s Wiki site! Manuals, tutorials and downloads for BotWay, 
  
 Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at [info@rgrobotix.com](mailto:info@rgrobotix.com) to learn more about our products.
 
-![main](https://github.com/ResgreenGroup/Botway-Documentation/assets/90463213/8c48f145-9070-4a11-b4d6-0432bc026372)
+![main](https://github.com/user-attachments/assets/ffdd5595-4ac1-4000-96bd-2e6f37b65396)
 
 
 ## System Requirements
