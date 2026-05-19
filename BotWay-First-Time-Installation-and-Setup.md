@@ -43,6 +43,7 @@ If you are using a preconfigured Computer Image or Kiosk from RGGI it will be pr
 Image: Screenshot of Services in Windows to confirm Mosquitto Broker is running
 
 ![BW Mosquitto Broker Service](https://user-images.githubusercontent.com/90463213/160257602-b760fd63-b996-4231-9fde-8b247b953edb.png)
+
 ***
 
 ### Step 3. MQTT Explorer Install <a name="Explorer">Instructions</a>
@@ -121,31 +122,28 @@ In order to change the default password, edit tags, triggers, etc you need to lo
 #### BotWay has a graphical settings menu that can safely edit most of the properties stored in "botway.properties".
 Note: A few properties, reserved for advanced settings, can only be change manually in the file. Only a qualified technician should edit the file directly.
 #### 1. Make sure you are logged in as Admin. The Login menu is located under File/Login.
-![BotwayLoginAdminSuccess Shadow](https://user-images.githubusercontent.com/90463213/160250809-5b8b791f-5efa-45fb-89f5-dbb115bca84e.png)
+![BotwayLoginAdminSuccess Shadow](https://github.com/user-attachments/assets/aa562f60-8ecb-4f66-b8c9-435633b713f1)
+
+
 #### 2. Click Settings under File/Settings
-![BotwaySettingsMenu Shadow](https://user-images.githubusercontent.com/90463213/160250915-420442ee-fdcb-4d78-bcc6-5fa16d3444bb.png)
+![BotwaySettingsMenu Shadow](https://github.com/user-attachments/assets/f11a79d2-f25f-4308-af54-a791deb963f9)
+
 #### 3. Change the Settings
 Below is an explanation for each of the settings you can control from the settings menu.
-* Logo Image
-    * You can change the Logo that is displayed in the upper section of BotWay.
-* Map Image
-    * You can change the Map image that is displayed behind your Tags on the Dashboard Tab.
-    * Instructions here: [Changing Map Images](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-3-changing-map-images)
-* Colors
-    * You can change the Color of the text for Vehicles(robots) and Tags
-* Job Queue
-    * Completed Rows represents the number of Completed Jobs to be displayed at the top of the job queue.
-    * Colors can be set for the various Job statuses Queued, Active, Staged or Completed.
-* Monitor
-    * The Monitor Tab can be enabled or disabled by the Show Monitor setting.
-    * Lines controls the maximum number of lines to keep in the monitor window before throwing away the oldest messages (does NOT affect logs)
-* Logs
-    * Status Log Lines and Error Log Lines controls how many lines are visible in the log windows. The actual Log files do NOT truncate.
-* Login
-    * You can change the passwords for each access level under the Login section. You must type the new password and confirm it.
-    * The OK button will be greyed out if the new password and confirmation do NOT match.
-    * More Information: [Setting Access Level Passwords](https://github.com/ResgreenGroup/Botway-Documentation/wiki/BotWay-First-Time-Installation-and-Setup#step-1-setting-access-level-passwords)
-
+* Main tab
+    * Logo image: change the image in the header above the map display. Manually specify the file path or select the file browser icon to select a file from the file explorer.
+    * Map Image: Change the picture displayed in the map display in the center of the BotWay window. Manually specify the file path or select the file browser icon to select a file form the file explorer.
+    * Robot ID color and Tag ID color: change the color of the text in the map display for tag names and robot names. Opens a color picker that allows changing the text color.
+    * Monitor Lines: The show monitor toggle allows or disallows viewing of the monitor window. It takes affect the next time BotWay is launched. When this box is unchecked, the show monitor option in the help menu will be disabled and greyed out. The "Lines" field specifies how many lines are shown in the monitor window at a time. The monitor window is accessed from the "Help" tab in the main toolbar. This does not truncate how many lines are in the monitor.log file.
+    * Logs Lines: Specifies how many lines are allowed to be stored in the robot tile status logs. These logs appear when double clicking a robot tile and 
+* Archiving tab
+* Job Queues tab
+    * Job Queue settings: Allows specifying how many completed jobs are allowed to remain in the Job Queue. By default, this is set to 0. Also allows choosing the colors each job is highlighted in based on its status
+* Security Tab
+    * Login settings: allows changing the operator-level and admin-level passwords
+* Web Tab
+    * Configure BotWay Web buttons for each robot type. Select a robot type in the bottom left menu. Then add, edit or remove commands from the table to the right. Specify the button text and the actual JSON command sent over MQTT. The command must be properly formed JSON enclosed in curly braces. These buttons will show up in BotWay web in the "Buddy View" section. 
+* Staging Tab
 
 #### Changing the "botway.properties" File
 1. "botway.properties" is an XML file used to control the configuration of Botway. Most items are controllable via the File/Settings menu in Botway. <br>**Direct editing of this file should only be done by qualified technicians.**
