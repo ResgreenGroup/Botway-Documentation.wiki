@@ -5,7 +5,7 @@ Welcome to ResGreen’s Wiki site! Manuals, tutorials and downloads for BotWay, 
  
 Visit [www.rgrobotix.com](https://www.rgrobotix.com/) or contact us directly at [info@rgrobotix.com](mailto:info@rgrobotix.com) to learn more about our products.
 
-![main](https://github.com/user-attachments/assets/dcf104e4-6cdf-4d1b-96c8-740b0a1daeb3)
+![main](https://github.com/user-attachments/assets/9818f0e5-5450-48d2-8321-48ac6e9bb308)
 
 ## System Requirements
 - OS: Windows 8.1, 10, or 11, or Ubuntu 18.04+
