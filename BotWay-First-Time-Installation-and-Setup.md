@@ -143,7 +143,6 @@ Below is an explanation for each of the settings you can control from the settin
     * Login settings: allows changing the operator-level and admin-level passwords
 * Web Tab
     * Configure BotWay Web buttons for each robot type. Select a robot type in the bottom left menu. Then add, edit or remove commands from the table to the right. Specify the button text and the actual JSON command sent over MQTT. The command must be properly formed JSON enclosed in curly braces. These buttons will show up in BotWay web in the "Buddy View" section. 
-* Staging Tab
 
 #### Changing the "botway.properties" File
 1. "botway.properties" is an XML file used to control the configuration of Botway. Most items are controllable via the File/Settings menu in Botway. <br>**Direct editing of this file should only be done by qualified technicians.**
