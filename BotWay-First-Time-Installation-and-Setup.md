@@ -114,7 +114,9 @@ In order to change the default password, edit tags, triggers, etc you need to lo
 
 4. Change the default Admin password by entering and confirming a new password under the Admin Login section and click OK to save it.
 
-![LoginPasswordChange Shadow](https://github.com/user-attachments/assets/2b795cfc-2941-4a3a-b1f9-5a29454208a8)***
+![LoginPasswordChange Shadow](https://github.com/user-attachments/assets/2b795cfc-2941-4a3a-b1f9-5a29454208a8)
+
+***
 
 ### Step 2. Changing Properties and <a name="PropsSettings">Settings</a>
 
@@ -221,17 +223,18 @@ Below is an explanation for each of the settings you can control from the settin
 
 ### Step 3. Changing Map <a name="MapImages">Images</a>
 
-1. Create an image of your Tape/Map Layout in .png format.
-    - Recommended resolution for map images should be 1250px x 700px, Botway will resize the image, while preserving its aspect ratio, to best fill the map space.
-    - Example Map Below:
-    -![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
-2. Add the image to the images folder in your Botway<Version Num> folder.
-    - Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\images\
-    -![MapSaveLocation Shadow](https://user-images.githubusercontent.com/90463213/160251672-0fd1fbe8-bb81-4d7c-9984-c7f9cd6575ad.png)
-3. Change the map image under File/Settings in Botway to match your new map file name. 
-    - ![MapSettings Shadow](https://user-images.githubusercontent.com/90463213/160251791-a8be4d87-e8dd-4780-b91f-c9cbee77b5af.png)
-4. Click OK to load your new map file as the background image in Botway.
-    - NOTE: You may need to re-adjust your Tag locations on screen after changing your background image.
+1. Create an image of your Tape/Map Layout in .png format. This can be done easily in paint.net. The recommended resolution for map images should be 1250 x 700; Botway will resize the image to best fill the map space while preserving its aspect ratio. An example is shown below.
+
+![layout-3aWhiteBG Shadow](https://user-images.githubusercontent.com/90463213/160251411-9ddaf09c-bb5f-4225-960f-f8d2fafe2555.png)
+
+2. Save the image to the "images" folder in the Botway folder. Example File Path: C:\Users\RGGI\Desktop\BotWay.V2.4.0\images\. The contents of the "Images" folder are shown below.
+
+![MapSaveLocation Shadow](https://user-images.githubusercontent.com/90463213/160251672-0fd1fbe8-bb81-4d7c-9984-c7f9cd6575ad.png)
+
+3. In Botway, log in and go to the settings menu. In the main tab, use the file browser to select your map image. Click "Open," then click "OK" to save. BotWay will update its map image after you click "Ok" 
+
+![MapSettings Shadow](https://github.com/user-attachments/assets/d2238622-0177-4168-b951-34b8a29607b7)
+
 ***
 
 ### Step 4. Confirming Network/Server <a name="ConfirmNetwork">Communication</a>
